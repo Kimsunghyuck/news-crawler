@@ -1,219 +1,219 @@
 {
   "date": "2026-11-29",
-  "generated_at": "2026-11-29T15:12:51.489537+09:00",
+  "generated_at": "2026-11-29T19:12:39.335079+09:00",
   "daily_top_keywords": [
     {
       "word": "손흥민",
-      "count": 3
-    },
-    {
-      "word": "논란",
-      "count": 2
-    },
-    {
-      "word": "전국",
-      "count": 2
-    },
-    {
-      "word": "시즌",
-      "count": 2
-    },
-    {
-      "word": "구했다",
-      "count": 2
-    },
-    {
-      "word": "김가영",
-      "count": 2
-    },
-    {
-      "word": "드디어",
-      "count": 2
+      "count": 8
     },
     {
       "word": "만에",
-      "count": 2
+      "count": 7
     },
     {
-      "word": "다시",
-      "count": 2
+      "word": "드디어",
+      "count": 5
     },
     {
-      "word": "진짜",
-      "count": 2
+      "word": "시즌",
+      "count": 5
     },
     {
-      "word": "의사",
-      "count": 2
+      "word": "논란",
+      "count": 5
     },
     {
-      "word": "교수",
-      "count": 2
+      "word": "구했다",
+      "count": 4
+    },
+    {
+      "word": "김가영",
+      "count": 4
+    },
+    {
+      "word": "전국",
+      "count": 4
+    },
+    {
+      "word": "검토",
+      "count": 4
     },
     {
       "word": "한동훈",
-      "count": 2
+      "count": 4
     },
     {
       "word": "제명",
-      "count": 2
-    },
-    {
-      "word": "무효",
-      "count": 2
+      "count": 4
     },
     {
       "word": "소송",
-      "count": 2
+      "count": 4
+    },
+    {
+      "word": "교수",
+      "count": 4
+    },
+    {
+      "word": "의사",
+      "count": 4
     },
     {
       "word": "회장",
-      "count": 2
+      "count": 4
     },
     {
-      "word": "월급",
-      "count": 1
+      "word": "연결",
+      "count": 3
     },
     {
-      "word": "통장",
-      "count": 1
+      "word": "터진",
+      "count": 3
     },
     {
-      "word": "년간",
-      "count": 1
+      "word": "멀티골로",
+      "count": 3
+    },
+    {
+      "word": "내달",
+      "count": 3
+    },
+    {
+      "word": "거절",
+      "count": 3
     }
   ],
   "category_keywords": {
     "politics": [
       {
         "word": "한동훈",
-        "count": 2
+        "count": 4
       },
       {
         "word": "제명",
-        "count": 2
-      },
-      {
-        "word": "무효",
-        "count": 2
+        "count": 4
       },
       {
         "word": "소송",
-        "count": 2
+        "count": 4
       },
       {
-        "word": "조작징계",
-        "count": 1
+        "word": "검토",
+        "count": 3
+      },
+      {
+        "word": "무효",
+        "count": 3
       }
     ],
     "sports": [
       {
-        "word": "시즌",
-        "count": 2
+        "word": "손흥민",
+        "count": 5
       },
       {
-        "word": "손흥민",
-        "count": 2
+        "word": "시즌",
+        "count": 5
       },
       {
         "word": "김가영",
-        "count": 2
+        "count": 4
       },
       {
-        "word": "이강인",
-        "count": 1
+        "word": "정수빈",
+        "count": 3
       },
       {
         "word": "일만에",
-        "count": 1
+        "count": 3
       }
     ],
     "economy": [
       {
         "word": "회장",
+        "count": 4
+      },
+      {
+        "word": "시에",
+        "count": 3
+      },
+      {
+        "word": "논란",
+        "count": 3
+      },
+      {
+        "word": "만에",
         "count": 2
       },
       {
-        "word": "볼보",
-        "count": 1
-      },
-      {
-        "word": "제친",
-        "count": 1
-      },
-      {
-        "word": "억짜리",
-        "count": 1
-      },
-      {
-        "word": "국산",
-        "count": 1
+        "word": "공장서",
+        "count": 2
       }
     ],
     "society": [
       {
         "word": "의사",
+        "count": 4
+      },
+      {
+        "word": "사망",
+        "count": 3
+      },
+      {
+        "word": "코리아전담반",
         "count": 2
       },
       {
-        "word": "연봉",
-        "count": 1
+        "word": "신고",
+        "count": 2
       },
       {
-        "word": "시대",
-        "count": 1
-      },
-      {
-        "word": "끝난다",
-        "count": 1
-      },
-      {
-        "word": "의대",
-        "count": 1
+        "word": "급감",
+        "count": 2
       }
     ],
     "international": [
       {
-        "word": "교도관들",
-        "count": 1
+        "word": "드디어",
+        "count": 3
       },
       {
-        "word": "햄버거",
-        "count": 1
+        "word": "터진",
+        "count": 3
       },
       {
-        "word": "사러",
-        "count": 1
+        "word": "손흥민",
+        "count": 3
       },
       {
-        "word": "사이",
-        "count": 1
+        "word": "수퍼",
+        "count": 2
       },
       {
-        "word": "임신한",
-        "count": 1
+        "word": "엘니뇨",
+        "count": 2
       }
     ],
     "culture": [
       {
-        "word": "월급",
-        "count": 1
+        "word": "뮤지컬",
+        "count": 3
       },
       {
-        "word": "통장",
-        "count": 1
+        "word": "최민식",
+        "count": 2
       },
       {
-        "word": "년간",
-        "count": 1
+        "word": "박해일",
+        "count": 2
       },
       {
-        "word": "내줬다",
-        "count": 1
+        "word": "변요한",
+        "count": 2
       },
       {
-        "word": "몸뻬",
-        "count": 1
+        "word": "추석",
+        "count": 2
       }
     ]
   }
