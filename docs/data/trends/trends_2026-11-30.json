@@ -1,13 +1,220 @@
 {
   "date": "2026-11-30",
-  "generated_at": "2026-11-30T09:30:00.417809+09:00",
-  "daily_top_keywords": [],
+  "generated_at": "2026-11-30T15:12:28.006702+09:00",
+  "daily_top_keywords": [
+    {
+      "word": "만에",
+      "count": 9
+    },
+    {
+      "word": "김정은",
+      "count": 4
+    },
+    {
+      "word": "한국",
+      "count": 4
+    },
+    {
+      "word": "젠슨",
+      "count": 3
+    },
+    {
+      "word": "의혹",
+      "count": 3
+    },
+    {
+      "word": "방문",
+      "count": 3
+    },
+    {
+      "word": "통합",
+      "count": 3
+    },
+    {
+      "word": "개월",
+      "count": 3
+    },
+    {
+      "word": "체포",
+      "count": 2
+    },
+    {
+      "word": "결혼",
+      "count": 2
+    },
+    {
+      "word": "번째",
+      "count": 2
+    },
+    {
+      "word": "국빈",
+      "count": 2
+    },
+    {
+      "word": "계약",
+      "count": 2
+    },
+    {
+      "word": "종료",
+      "count": 2
+    },
+    {
+      "word": "실점",
+      "count": 2
+    },
+    {
+      "word": "사우디에",
+      "count": 2
+    },
+    {
+      "word": "역전패",
+      "count": 2
+    },
+    {
+      "word": "선수",
+      "count": 2
+    },
+    {
+      "word": "은퇴",
+      "count": 2
+    },
+    {
+      "word": "손흥민",
+      "count": 2
+    }
+  ],
   "category_keywords": {
-    "politics": [],
-    "sports": [],
-    "economy": [],
-    "society": [],
-    "international": [],
-    "culture": []
+    "politics": [
+      {
+        "word": "김정은",
+        "count": 3
+      },
+      {
+        "word": "만에",
+        "count": 3
+      },
+      {
+        "word": "통합",
+        "count": 2
+      },
+      {
+        "word": "국힘",
+        "count": 2
+      },
+      {
+        "word": "비행기지",
+        "count": 2
+      }
+    ],
+    "sports": [
+      {
+        "word": "한국",
+        "count": 4
+      },
+      {
+        "word": "계약",
+        "count": 2
+      },
+      {
+        "word": "종료",
+        "count": 2
+      },
+      {
+        "word": "실점",
+        "count": 2
+      },
+      {
+        "word": "사우디에",
+        "count": 2
+      }
+    ],
+    "economy": [
+      {
+        "word": "서울",
+        "count": 2
+      },
+      {
+        "word": "집값",
+        "count": 2
+      },
+      {
+        "word": "하락",
+        "count": 2
+      },
+      {
+        "word": "전망",
+        "count": 2
+      },
+      {
+        "word": "개월",
+        "count": 2
+      }
+    ],
+    "society": [
+      {
+        "word": "정원오",
+        "count": 2
+      },
+      {
+        "word": "의혹",
+        "count": 2
+      },
+      {
+        "word": "카메라",
+        "count": 2
+      },
+      {
+        "word": "한양대",
+        "count": 2
+      },
+      {
+        "word": "중학교",
+        "count": 2
+      }
+    ],
+    "international": [
+      {
+        "word": "젠슨",
+        "count": 2
+      },
+      {
+        "word": "부처님",
+        "count": 1
+      },
+      {
+        "word": "말씀",
+        "count": 1
+      },
+      {
+        "word": "전하는",
+        "count": 1
+      },
+      {
+        "word": "태국선",
+        "count": 1
+      }
+    ],
+    "culture": [
+      {
+        "word": "대신",
+        "count": 2
+      },
+      {
+        "word": "이순재",
+        "count": 1
+      },
+      {
+        "word": "윤일봉",
+        "count": 1
+      },
+      {
+        "word": "김지미",
+        "count": 1
+      },
+      {
+        "word": "초기",
+        "count": 1
+      }
+    ]
   }
 }
