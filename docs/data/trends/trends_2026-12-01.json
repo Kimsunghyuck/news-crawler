@@ -1,13 +1,220 @@
 {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T09:40:52.609764+09:00",
-  "daily_top_keywords": [],
+  "generated_at": "2026-12-01T15:11:28.756737+09:00",
+  "daily_top_keywords": [
+    {
+      "word": "김정은",
+      "count": 6
+    },
+    {
+      "word": "최고",
+      "count": 4
+    },
+    {
+      "word": "한국",
+      "count": 4
+    },
+    {
+      "word": "시간",
+      "count": 4
+    },
+    {
+      "word": "함께",
+      "count": 3
+    },
+    {
+      "word": "트럼프",
+      "count": 3
+    },
+    {
+      "word": "만에",
+      "count": 3
+    },
+    {
+      "word": "이강인",
+      "count": 3
+    },
+    {
+      "word": "세계",
+      "count": 3
+    },
+    {
+      "word": "아시아",
+      "count": 3
+    },
+    {
+      "word": "선수",
+      "count": 3
+    },
+    {
+      "word": "연말",
+      "count": 3
+    },
+    {
+      "word": "국빈",
+      "count": 2
+    },
+    {
+      "word": "논란",
+      "count": 2
+    },
+    {
+      "word": "년만에",
+      "count": 2
+    },
+    {
+      "word": "방문",
+      "count": 2
+    },
+    {
+      "word": "앞두고",
+      "count": 2
+    },
+    {
+      "word": "머스크와",
+      "count": 2
+    },
+    {
+      "word": "깜짝",
+      "count": 2
+    },
+    {
+      "word": "결혼",
+      "count": 2
+    }
+  ],
   "category_keywords": {
-    "politics": [],
-    "sports": [],
-    "economy": [],
-    "society": [],
-    "international": [],
-    "culture": []
+    "politics": [
+      {
+        "word": "김정은",
+        "count": 3
+      },
+      {
+        "word": "국힘",
+        "count": 2
+      },
+      {
+        "word": "징계",
+        "count": 2
+      },
+      {
+        "word": "조국당",
+        "count": 2
+      },
+      {
+        "word": "등산화",
+        "count": 2
+      }
+    ],
+    "sports": [
+      {
+        "word": "최고",
+        "count": 4
+      },
+      {
+        "word": "이강인",
+        "count": 3
+      },
+      {
+        "word": "아시아",
+        "count": 3
+      },
+      {
+        "word": "선수",
+        "count": 3
+      },
+      {
+        "word": "세계",
+        "count": 2
+      }
+    ],
+    "economy": [
+      {
+        "word": "연말",
+        "count": 2
+      },
+      {
+        "word": "한국",
+        "count": 2
+      },
+      {
+        "word": "시총",
+        "count": 2
+      },
+      {
+        "word": "삼성",
+        "count": 1
+      },
+      {
+        "word": "년째",
+        "count": 1
+      }
+    ],
+    "society": [
+      {
+        "word": "조작기소",
+        "count": 2
+      },
+      {
+        "word": "특검",
+        "count": 2
+      },
+      {
+        "word": "여기",
+        "count": 1
+      },
+      {
+        "word": "진짜가",
+        "count": 1
+      },
+      {
+        "word": "어딨어",
+        "count": 1
+      }
+    ],
+    "international": [
+      {
+        "word": "함께",
+        "count": 3
+      },
+      {
+        "word": "트럼프",
+        "count": 3
+      },
+      {
+        "word": "국빈",
+        "count": 2
+      },
+      {
+        "word": "김정은",
+        "count": 2
+      },
+      {
+        "word": "년만에",
+        "count": 2
+      }
+    ],
+    "culture": [
+      {
+        "word": "시간",
+        "count": 2
+      },
+      {
+        "word": "강남문화재단",
+        "count": 1
+      },
+      {
+        "word": "유럽",
+        "count": 1
+      },
+      {
+        "word": "개국",
+        "count": 1
+      },
+      {
+        "word": "기관과",
+        "count": 1
+      }
+    ]
   }
 }
