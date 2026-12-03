@@ -1,177 +1,219 @@
 {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T15:03:42.562120+09:00",
+  "generated_at": "2026-12-03T21:22:11.250852+09:00",
   "daily_top_keywords": [
     {
-      "word": "젠슨",
-      "count": 2
+      "word": "시대",
+      "count": 5
     },
     {
-      "word": "승자는",
-      "count": 2
+      "word": "젠슨",
+      "count": 4
     },
     {
       "word": "대박",
-      "count": 2
+      "count": 4
     },
     {
       "word": "만에",
-      "count": 2
+      "count": 4
     },
     {
-      "word": "엄마",
-      "count": 2
+      "word": "구자욱",
+      "count": 4
     },
     {
-      "word": "경찰",
-      "count": 2
+      "word": "삼성",
+      "count": 4
     },
     {
-      "word": "아들",
-      "count": 2
+      "word": "조희대",
+      "count": 4
     },
     {
-      "word": "유네스코",
-      "count": 2
+      "word": "탄핵",
+      "count": 4
     },
     {
-      "word": "배우",
-      "count": 2
+      "word": "사과",
+      "count": 4
     },
     {
       "word": "만원",
-      "count": 2
+      "count": 4
     },
     {
-      "word": "계엄",
-      "count": 2
+      "word": "승자는",
+      "count": 3
     },
     {
-      "word": "확정",
-      "count": 2
+      "word": "버핏",
+      "count": 3
     },
     {
-      "word": "김성태",
-      "count": 2
+      "word": "깜짝",
+      "count": 3
     },
     {
-      "word": "대북송금",
-      "count": 2
+      "word": "이름",
+      "count": 3
     },
     {
-      "word": "뇌물",
-      "count": 2
+      "word": "한국",
+      "count": 3
     },
     {
-      "word": "다시",
-      "count": 2
+      "word": "억원",
+      "count": 3
     },
     {
-      "word": "메타",
-      "count": 2
+      "word": "역대",
+      "count": 3
     },
     {
-      "word": "서울",
-      "count": 2
+      "word": "이유",
+      "count": 3
     },
     {
-      "word": "첫눈",
-      "count": 1
+      "word": "역사",
+      "count": 3
     },
     {
-      "word": "한식",
-      "count": 1
+      "word": "아냐",
+      "count": 3
     }
   ],
   "category_keywords": {
-    "politics": [],
-    "sports": [],
+    "politics": [
+      {
+        "word": "조희대",
+        "count": 3
+      },
+      {
+        "word": "탄핵",
+        "count": 3
+      },
+      {
+        "word": "이기인",
+        "count": 2
+      },
+      {
+        "word": "반대해달라",
+        "count": 2
+      },
+      {
+        "word": "얘기",
+        "count": 2
+      }
+    ],
+    "sports": [
+      {
+        "word": "구자욱",
+        "count": 4
+      },
+      {
+        "word": "삼성",
+        "count": 4
+      },
+      {
+        "word": "억원",
+        "count": 3
+      },
+      {
+        "word": "역대",
+        "count": 3
+      },
+      {
+        "word": "택한",
+        "count": 2
+      }
+    ],
     "economy": [
       {
         "word": "메타",
-        "count": 2
+        "count": 3
+      },
+      {
+        "word": "만원",
+        "count": 3
+      },
+      {
+        "word": "버핏이",
+        "count": 3
       },
       {
         "word": "서울",
         "count": 2
       },
       {
-        "word": "인스타",
-        "count": 1
-      },
-      {
-        "word": "페북",
-        "count": 1
-      },
-      {
-        "word": "표시",
-        "count": 1
+        "word": "대한항공",
+        "count": 2
       }
     ],
     "society": [
       {
-        "word": "계엄",
-        "count": 2
+        "word": "세무사",
+        "count": 3
+      },
+      {
+        "word": "수석",
+        "count": 3
       },
       {
         "word": "확정",
+        "count": 3
+      },
+      {
+        "word": "보행자",
         "count": 2
       },
       {
-        "word": "김성태",
-        "count": 2
-      },
-      {
-        "word": "대북송금",
-        "count": 2
-      },
-      {
-        "word": "뇌물",
+        "word": "소주",
         "count": 2
       }
     ],
     "international": [
       {
-        "word": "엄마",
+        "word": "젠슨",
+        "count": 3
+      },
+      {
+        "word": "이름",
+        "count": 3
+      },
+      {
+        "word": "자리",
         "count": 2
       },
       {
-        "word": "첫눈",
-        "count": 1
+        "word": "미안",
+        "count": 2
       },
       {
-        "word": "한식",
-        "count": 1
-      },
-      {
-        "word": "제네시스",
-        "count": 1
-      },
-      {
-        "word": "하우스",
-        "count": 1
+        "word": "엔비디아",
+        "count": 2
       }
     ],
     "culture": [
+      {
+        "word": "시대",
+        "count": 3
+      },
+      {
+        "word": "배우",
+        "count": 3
+      },
       {
         "word": "유네스코",
         "count": 2
       },
       {
-        "word": "배우",
+        "word": "노희경",
         "count": 2
       },
       {
-        "word": "한국전자출판학회",
-        "count": 1
-      },
-      {
-        "word": "생성형",
-        "count": 1
-      },
-      {
-        "word": "시대",
-        "count": 1
+        "word": "최민식",
+        "count": 2
       }
     ]
   }
