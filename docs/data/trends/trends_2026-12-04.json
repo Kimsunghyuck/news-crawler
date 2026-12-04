@@ -1,13 +1,220 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T09:19:32.953008+09:00",
-  "daily_top_keywords": [],
+  "generated_at": "2026-12-04T15:42:51.313930+09:00",
+  "daily_top_keywords": [
+    {
+      "word": "젠슨",
+      "count": 5
+    },
+    {
+      "word": "한국",
+      "count": 4
+    },
+    {
+      "word": "조희대",
+      "count": 4
+    },
+    {
+      "word": "한준호",
+      "count": 4
+    },
+    {
+      "word": "금지",
+      "count": 3
+    },
+    {
+      "word": "추진",
+      "count": 3
+    },
+    {
+      "word": "인정",
+      "count": 3
+    },
+    {
+      "word": "법원",
+      "count": 3
+    },
+    {
+      "word": "중심",
+      "count": 3
+    },
+    {
+      "word": "잃으면",
+      "count": 3
+    },
+    {
+      "word": "이끈",
+      "count": 2
+    },
+    {
+      "word": "벤투",
+      "count": 2
+    },
+    {
+      "word": "만에",
+      "count": 2
+    },
+    {
+      "word": "깜짝",
+      "count": 2
+    },
+    {
+      "word": "의회",
+      "count": 2
+    },
+    {
+      "word": "중국",
+      "count": 2
+    },
+    {
+      "word": "기술",
+      "count": 2
+    },
+    {
+      "word": "반전",
+      "count": 2
+    },
+    {
+      "word": "않았다",
+      "count": 2
+    },
+    {
+      "word": "의혹",
+      "count": 2
+    }
+  ],
   "category_keywords": {
-    "politics": [],
-    "sports": [],
-    "economy": [],
-    "society": [],
-    "international": [],
-    "culture": []
+    "politics": [
+      {
+        "word": "한준호",
+        "count": 3
+      },
+      {
+        "word": "조희대",
+        "count": 2
+      },
+      {
+        "word": "국힘",
+        "count": 2
+      },
+      {
+        "word": "사퇴",
+        "count": 2
+      },
+      {
+        "word": "오류",
+        "count": 2
+      }
+    ],
+    "sports": [
+      {
+        "word": "한국",
+        "count": 2
+      },
+      {
+        "word": "도전",
+        "count": 1
+      },
+      {
+        "word": "이현중",
+        "count": 1
+      },
+      {
+        "word": "밸리전서",
+        "count": 1
+      },
+      {
+        "word": "위닝샷",
+        "count": 1
+      }
+    ],
+    "economy": [
+      {
+        "word": "서비스",
+        "count": 2
+      },
+      {
+        "word": "임원",
+        "count": 2
+      },
+      {
+        "word": "롯데그룹",
+        "count": 1
+      },
+      {
+        "word": "해군",
+        "count": 1
+      },
+      {
+        "word": "독도함에",
+        "count": 1
+      }
+    ],
+    "society": [
+      {
+        "word": "조희대",
+        "count": 2
+      },
+      {
+        "word": "법원",
+        "count": 2
+      },
+      {
+        "word": "중심",
+        "count": 2
+      },
+      {
+        "word": "잃으면",
+        "count": 2
+      },
+      {
+        "word": "기소",
+        "count": 2
+      }
+    ],
+    "international": [
+      {
+        "word": "젠슨",
+        "count": 5
+      },
+      {
+        "word": "만에",
+        "count": 2
+      },
+      {
+        "word": "의회",
+        "count": 2
+      },
+      {
+        "word": "금지",
+        "count": 2
+      },
+      {
+        "word": "추진",
+        "count": 2
+      }
+    ],
+    "culture": [
+      {
+        "word": "장윤정",
+        "count": 1
+      },
+      {
+        "word": "후배들에",
+        "count": 1
+      },
+      {
+        "word": "쓴소리",
+        "count": 1
+      },
+      {
+        "word": "선배",
+        "count": 1
+      },
+      {
+        "word": "노래를",
+        "count": 1
+      }
+    ]
   }
 }
