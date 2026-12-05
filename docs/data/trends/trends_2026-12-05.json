@@ -1,13 +1,220 @@
 {
   "date": "2026-12-05",
-  "generated_at": "2026-12-05T03:49:48.299581+09:00",
-  "daily_top_keywords": [],
+  "generated_at": "2026-12-05T15:44:18.988298+09:00",
+  "daily_top_keywords": [
+    {
+      "word": "트럼프",
+      "count": 8
+    },
+    {
+      "word": "격추",
+      "count": 3
+    },
+    {
+      "word": "공장",
+      "count": 3
+    },
+    {
+      "word": "관세",
+      "count": 3
+    },
+    {
+      "word": "젠슨",
+      "count": 3
+    },
+    {
+      "word": "감독",
+      "count": 3
+    },
+    {
+      "word": "한준호",
+      "count": 3
+    },
+    {
+      "word": "이란",
+      "count": 2
+    },
+    {
+      "word": "백악관",
+      "count": 2
+    },
+    {
+      "word": "대변인에",
+      "count": 2
+    },
+    {
+      "word": "출신",
+      "count": 2
+    },
+    {
+      "word": "왈츠",
+      "count": 2
+    },
+    {
+      "word": "지명",
+      "count": 2
+    },
+    {
+      "word": "지으면",
+      "count": 2
+    },
+    {
+      "word": "한국도",
+      "count": 2
+    },
+    {
+      "word": "합의",
+      "count": 2
+    },
+    {
+      "word": "호르무즈서",
+      "count": 2
+    },
+    {
+      "word": "격차",
+      "count": 2
+    },
+    {
+      "word": "스스로",
+      "count": 2
+    },
+    {
+      "word": "삼성",
+      "count": 2
+    }
+  ],
   "category_keywords": {
-    "politics": [],
-    "sports": [],
-    "economy": [],
-    "society": [],
-    "international": [],
-    "culture": []
+    "politics": [
+      {
+        "word": "한준호",
+        "count": 3
+      },
+      {
+        "word": "극좌",
+        "count": 2
+      },
+      {
+        "word": "극우",
+        "count": 2
+      },
+      {
+        "word": "선동",
+        "count": 2
+      },
+      {
+        "word": "사익연합",
+        "count": 2
+      }
+    ],
+    "sports": [
+      {
+        "word": "감독",
+        "count": 3
+      },
+      {
+        "word": "격차",
+        "count": 2
+      },
+      {
+        "word": "삼성",
+        "count": 2
+      },
+      {
+        "word": "벤투",
+        "count": 2
+      },
+      {
+        "word": "전북",
+        "count": 2
+      }
+    ],
+    "economy": [
+      {
+        "word": "증가",
+        "count": 2
+      },
+      {
+        "word": "매물",
+        "count": 2
+      },
+      {
+        "word": "비크닉",
+        "count": 2
+      },
+      {
+        "word": "세계식량가격",
+        "count": 1
+      },
+      {
+        "word": "연속",
+        "count": 1
+      }
+    ],
+    "society": [
+      {
+        "word": "카메라",
+        "count": 2
+      },
+      {
+        "word": "수학",
+        "count": 2
+      },
+      {
+        "word": "등급",
+        "count": 2
+      },
+      {
+        "word": "유리",
+        "count": 2
+      },
+      {
+        "word": "결혼문제로",
+        "count": 1
+      }
+    ],
+    "international": [
+      {
+        "word": "트럼프",
+        "count": 8
+      },
+      {
+        "word": "격추",
+        "count": 3
+      },
+      {
+        "word": "공장",
+        "count": 3
+      },
+      {
+        "word": "관세",
+        "count": 3
+      },
+      {
+        "word": "젠슨",
+        "count": 3
+      }
+    ],
+    "culture": [
+      {
+        "word": "삼성화재배",
+        "count": 1
+      },
+      {
+        "word": "우승",
+        "count": 1
+      },
+      {
+        "word": "변상일",
+        "count": 1
+      },
+      {
+        "word": "바둑",
+        "count": 1
+      },
+      {
+        "word": "랭킹",
+        "count": 1
+      }
+    ]
   }
 }
