@@ -6,7 +6,7 @@
     "category": "국제",
     "source": "중앙일보",
     "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/05/c6411638-e477-4ba5-aa40-ce7c0bf6215c.jpg",
-    "scraped_at": "2026-12-06T00:01:34.052709+09:00",
+    "scraped_at": "2026-12-06T03:42:07.414633+09:00",
     "main_category": "국제"
   },
   {
@@ -16,7 +16,7 @@
     "category": "국제",
     "source": "중앙일보",
     "image_url": "https://pds.joongang.co.kr/news/FbMetaImage/202612/c95d23ed-95a7-4a9c-96e1-bd4cbde4add6.jpg",
-    "scraped_at": "2026-12-06T00:01:34.052838+09:00",
+    "scraped_at": "2026-12-06T03:42:07.414775+09:00",
     "main_category": "국제"
   },
   {
@@ -26,7 +26,7 @@
     "category": "국제",
     "source": "중앙일보",
     "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/05/1b302202-f2b9-46a8-baae-945581f88ad6.jpg",
-    "scraped_at": "2026-12-06T00:01:34.052973+09:00",
+    "scraped_at": "2026-12-06T03:42:07.415109+09:00",
     "main_category": "국제"
   },
   {
@@ -35,8 +35,8 @@
     "date": "2026-12-06",
     "category": "국제",
     "source": "중앙일보",
-    "image_url": "",
-    "scraped_at": "2026-12-06T00:01:34.053137+09:00",
+    "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/05/0b19a197-2a5f-460c-af9f-9e9ad82e8951.jpg",
+    "scraped_at": "2026-12-06T03:42:07.414502+09:00",
     "main_category": "국제"
   },
   {
@@ -47,6 +47,16 @@
     "source": "중앙일보",
     "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/05/82f8cf24-8b36-4ecb-98a4-51e3a64fd0e4.jpg",
     "scraped_at": "2026-12-06T00:01:34.053308+09:00",
+    "main_category": "국제"
+  },
+  {
+    "title": "국민배우와 ‘집단 성폭행 혐의’…佛 뒤집은 유명 소설가, 결국",
+    "url": "https://www.joongang.co.kr/article/25484918",
+    "date": "2026-12-06",
+    "category": "국제",
+    "source": "중앙일보",
+    "image_url": "",
+    "scraped_at": "2026-12-06T03:42:07.414932+09:00",
     "main_category": "국제"
   }
 ]

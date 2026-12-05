@@ -1,5 +1,55 @@
 [
   {
+    "title": "국정원 “김주애 오빠 있더라도 후계자 될 상황 아냐”",
+    "url": "https://www.joongang.co.kr/article/25484843",
+    "date": "2026-12-06",
+    "category": "정치",
+    "source": "중앙일보",
+    "image_url": "https://pds.joongang.co.kr/news/FbMetaImage/202612/6c71da9e-6b1b-4202-ba45-a616d78bee9a.jpg",
+    "scraped_at": "2026-12-06T03:38:17.553439+09:00",
+    "main_category": "정치"
+  },
+  {
+    "title": "빌 게이츠가 세운 재단, 서울에 둥지 튼 이유…韓 바이오·AI에 주목",
+    "url": "https://www.joongang.co.kr/article/25484890",
+    "date": "2026-12-06",
+    "category": "정치",
+    "source": "중앙일보",
+    "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/05/0bac3822-5e6e-4bf4-b668-d4adc5f5fb5a.jpg",
+    "scraped_at": "2026-12-06T03:38:17.553276+09:00",
+    "main_category": "정치"
+  },
+  {
+    "title": "나경원·유승민에 한동훈도 “응원”…이기인 천막에 모인 범야권 왜",
+    "url": "https://www.joongang.co.kr/article/25484874",
+    "date": "2026-12-06",
+    "category": "정치",
+    "source": "중앙일보",
+    "image_url": "",
+    "scraped_at": "2026-12-06T03:38:17.553617+09:00",
+    "main_category": "정치"
+  },
+  {
+    "title": "장동혁과 같은 날, TK 찾은 한동훈 “합쳐야 이긴다, 그게 복귀 이유”",
+    "url": "https://www.joongang.co.kr/article/25484912",
+    "date": "2026-12-06",
+    "category": "정치",
+    "source": "중앙일보",
+    "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/05/7380a7b4-b425-4f17-8d5a-ed031d6ee5c1.jpg",
+    "scraped_at": "2026-12-06T03:38:17.552988+09:00",
+    "main_category": "정치"
+  },
+  {
+    "title": "野 “한준호 학력세탁 고발”…연대 동문 與의원은 “자랑스럽다”",
+    "url": "https://www.joongang.co.kr/article/25484915",
+    "date": "2026-12-06",
+    "category": "정치",
+    "source": "중앙일보",
+    "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/05/8f9f2238-537f-47aa-b78d-a9f78a8d2023.jpg",
+    "scraped_at": "2026-12-06T03:38:17.553124+09:00",
+    "main_category": "정치"
+  },
+  {
     "title": "MB, 국힘 내홍에 “분수 모르고 대선 생각…정 안되는 사람 떼고 가야”",
     "url": "https://www.joongang.co.kr/article/25484680",
     "date": "2026-12-05",
@@ -17,36 +67,6 @@
     "source": "중앙일보",
     "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/04/23325895-20b4-4756-8c05-1f121c42b769.jpg",
     "scraped_at": "2026-12-05T23:57:13.473286+09:00",
-    "main_category": "정치"
-  },
-  {
-    "title": "국정원 “김주애 오빠 있더라도 후계자 될 상황 아냐”",
-    "url": "https://www.joongang.co.kr/article/25484843",
-    "date": "2026-12-05",
-    "category": "정치",
-    "source": "중앙일보",
-    "image_url": "https://pds.joongang.co.kr/news/FbMetaImage/202612/6c71da9e-6b1b-4202-ba45-a616d78bee9a.jpg",
-    "scraped_at": "2026-12-05T23:57:13.473422+09:00",
-    "main_category": "정치"
-  },
-  {
-    "title": "빌 게이츠가 세운 재단, 서울에 둥지 튼 이유…韓 바이오·AI에 주목",
-    "url": "https://www.joongang.co.kr/article/25484890",
-    "date": "2026-12-05",
-    "category": "정치",
-    "source": "중앙일보",
-    "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/05/0bac3822-5e6e-4bf4-b668-d4adc5f5fb5a.jpg",
-    "scraped_at": "2026-12-05T23:57:13.473573+09:00",
-    "main_category": "정치"
-  },
-  {
-    "title": "나경원·유승민에 한동훈도 “응원”…이기인 천막에 모인 범야권 왜",
-    "url": "https://www.joongang.co.kr/article/25484874",
-    "date": "2026-12-05",
-    "category": "정치",
-    "source": "중앙일보",
-    "image_url": "",
-    "scraped_at": "2026-12-05T23:57:13.473744+09:00",
     "main_category": "정치"
   }
 ]
