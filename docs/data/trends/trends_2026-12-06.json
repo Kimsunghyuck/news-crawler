@@ -1,13 +1,220 @@
 {
   "date": "2026-12-06",
-  "generated_at": "2026-12-06T03:44:11.231956+09:00",
-  "daily_top_keywords": [],
+  "generated_at": "2026-12-06T15:27:34.763478+09:00",
+  "daily_top_keywords": [
+    {
+      "word": "만에",
+      "count": 5
+    },
+    {
+      "word": "이유",
+      "count": 4
+    },
+    {
+      "word": "시간",
+      "count": 3
+    },
+    {
+      "word": "숨진",
+      "count": 3
+    },
+    {
+      "word": "의혹",
+      "count": 3
+    },
+    {
+      "word": "하루",
+      "count": 3
+    },
+    {
+      "word": "정청래",
+      "count": 3
+    },
+    {
+      "word": "깃발",
+      "count": 3
+    },
+    {
+      "word": "연기",
+      "count": 3
+    },
+    {
+      "word": "젠슨",
+      "count": 3
+    },
+    {
+      "word": "번째",
+      "count": 3
+    },
+    {
+      "word": "이후",
+      "count": 2
+    },
+    {
+      "word": "조원",
+      "count": 2
+    },
+    {
+      "word": "도입",
+      "count": 2
+    },
+    {
+      "word": "김건학",
+      "count": 2
+    },
+    {
+      "word": "쳐다봐",
+      "count": 2
+    },
+    {
+      "word": "차례",
+      "count": 2
+    },
+    {
+      "word": "민영화",
+      "count": 2
+    },
+    {
+      "word": "부당",
+      "count": 2
+    },
+    {
+      "word": "개입",
+      "count": 2
+    }
+  ],
   "category_keywords": {
-    "politics": [],
-    "sports": [],
-    "economy": [],
-    "society": [],
-    "international": [],
-    "culture": []
+    "politics": [
+      {
+        "word": "정청래",
+        "count": 3
+      },
+      {
+        "word": "깃발",
+        "count": 3
+      },
+      {
+        "word": "이유",
+        "count": 3
+      },
+      {
+        "word": "의혹",
+        "count": 2
+      },
+      {
+        "word": "한준호",
+        "count": 2
+      }
+    ],
+    "sports": [
+      {
+        "word": "번째",
+        "count": 3
+      },
+      {
+        "word": "실사단",
+        "count": 2
+      },
+      {
+        "word": "잔류",
+        "count": 2
+      },
+      {
+        "word": "원태인",
+        "count": 2
+      },
+      {
+        "word": "삼성",
+        "count": 2
+      }
+    ],
+    "economy": [
+      {
+        "word": "시간",
+        "count": 2
+      },
+      {
+        "word": "서학개미",
+        "count": 1
+      },
+      {
+        "word": "낮에도",
+        "count": 1
+      },
+      {
+        "word": "주식",
+        "count": 1
+      },
+      {
+        "word": "거래",
+        "count": 1
+      }
+    ],
+    "society": [
+      {
+        "word": "만에",
+        "count": 2
+      },
+      {
+        "word": "김건학",
+        "count": 2
+      },
+      {
+        "word": "숨진",
+        "count": 2
+      },
+      {
+        "word": "쳐다봐",
+        "count": 2
+      },
+      {
+        "word": "차례",
+        "count": 2
+      }
+    ],
+    "international": [
+      {
+        "word": "젠슨",
+        "count": 3
+      },
+      {
+        "word": "총살형",
+        "count": 2
+      },
+      {
+        "word": "집행",
+        "count": 2
+      },
+      {
+        "word": "유튜브",
+        "count": 1
+      },
+      {
+        "word": "만든",
+        "count": 1
+      }
+    ],
+    "culture": [
+      {
+        "word": "연기",
+        "count": 2
+      },
+      {
+        "word": "외길",
+        "count": 2
+      },
+      {
+        "word": "이호재",
+        "count": 2
+      },
+      {
+        "word": "별세",
+        "count": 2
+      },
+      {
+        "word": "무대",
+        "count": 2
+      }
+    ]
   }
 }
