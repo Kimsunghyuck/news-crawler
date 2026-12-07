@@ -1,13 +1,220 @@
 {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T03:39:07.546191+09:00",
-  "daily_top_keywords": [],
+  "generated_at": "2026-12-07T15:59:27.556373+09:00",
+  "daily_top_keywords": [
+    {
+      "word": "탄핵",
+      "count": 4
+    },
+    {
+      "word": "민주",
+      "count": 3
+    },
+    {
+      "word": "취소",
+      "count": 3
+    },
+    {
+      "word": "아들",
+      "count": 3
+    },
+    {
+      "word": "아내",
+      "count": 3
+    },
+    {
+      "word": "만에",
+      "count": 3
+    },
+    {
+      "word": "우즈",
+      "count": 3
+    },
+    {
+      "word": "최대",
+      "count": 3
+    },
+    {
+      "word": "서울중앙지법",
+      "count": 3
+    },
+    {
+      "word": "부당",
+      "count": 3
+    },
+    {
+      "word": "반대",
+      "count": 3
+    },
+    {
+      "word": "한준호",
+      "count": 3
+    },
+    {
+      "word": "젠슨",
+      "count": 2
+    },
+    {
+      "word": "고이즈미",
+      "count": 2
+    },
+    {
+      "word": "경비원",
+      "count": 2
+    },
+    {
+      "word": "주차장",
+      "count": 2
+    },
+    {
+      "word": "사고",
+      "count": 2
+    },
+    {
+      "word": "공식",
+      "count": 2
+    },
+    {
+      "word": "석상",
+      "count": 2
+    },
+    {
+      "word": "출신",
+      "count": 2
+    }
+  ],
   "category_keywords": {
-    "politics": [],
-    "sports": [],
-    "economy": [],
-    "society": [],
-    "international": [],
-    "culture": []
+    "politics": [
+      {
+        "word": "한준호",
+        "count": 3
+      },
+      {
+        "word": "대통령",
+        "count": 2
+      },
+      {
+        "word": "서울중앙지법",
+        "count": 2
+      },
+      {
+        "word": "탄핵",
+        "count": 2
+      },
+      {
+        "word": "조희대",
+        "count": 2
+      }
+    ],
+    "sports": [
+      {
+        "word": "우즈",
+        "count": 3
+      },
+      {
+        "word": "공식",
+        "count": 2
+      },
+      {
+        "word": "석상",
+        "count": 2
+      },
+      {
+        "word": "대기록",
+        "count": 1
+      },
+      {
+        "word": "노리는",
+        "count": 1
+      }
+    ],
+    "economy": [
+      {
+        "word": "마트엔",
+        "count": 1
+      },
+      {
+        "word": "불닭",
+        "count": 1
+      },
+      {
+        "word": "초밥",
+        "count": 1
+      },
+      {
+        "word": "스키장엔",
+        "count": 1
+      },
+      {
+        "word": "신라면",
+        "count": 1
+      }
+    ],
+    "society": [
+      {
+        "word": "부당",
+        "count": 2
+      },
+      {
+        "word": "탄핵",
+        "count": 2
+      },
+      {
+        "word": "정치적",
+        "count": 2
+      },
+      {
+        "word": "시도",
+        "count": 2
+      },
+      {
+        "word": "반대",
+        "count": 2
+      }
+    ],
+    "international": [
+      {
+        "word": "민주",
+        "count": 2
+      },
+      {
+        "word": "아들",
+        "count": 2
+      },
+      {
+        "word": "젠슨",
+        "count": 2
+      },
+      {
+        "word": "고이즈미",
+        "count": 2
+      },
+      {
+        "word": "아내",
+        "count": 2
+      }
+    ],
+    "culture": [
+      {
+        "word": "영진사이버대학교",
+        "count": 1
+      },
+      {
+        "word": "대구시민",
+        "count": 1
+      },
+      {
+        "word": "무료",
+        "count": 1
+      },
+      {
+        "word": "평생교육",
+        "count": 1
+      },
+      {
+        "word": "과정",
+        "count": 1
+      }
+    ]
   }
 }
