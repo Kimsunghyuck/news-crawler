@@ -5,7 +5,7 @@
     "date": "2026-12-08",
     "category": "경제",
     "source": "중앙일보",
-    "scraped_at": "2026-12-08T03:00:32.497193+09:00",
+    "scraped_at": "2026-12-08T08:38:11.297473+09:00",
     "main_category": "경제",
     "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/07/8094f01d-0462-43d9-aa23-873ca8fb1a81.jpg"
   },
@@ -15,7 +15,7 @@
     "date": "2026-12-08",
     "category": "경제",
     "source": "중앙일보",
-    "scraped_at": "2026-12-08T03:00:32.497354+09:00",
+    "scraped_at": "2026-12-08T08:38:11.297250+09:00",
     "main_category": "경제",
     "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/07/3dba75da-4f6d-4f2f-a311-7498682a01fb.jpg"
   },
@@ -25,9 +25,9 @@
     "date": "2026-12-08",
     "category": "경제",
     "source": "중앙일보",
-    "scraped_at": "2026-12-08T03:00:32.497496+09:00",
+    "scraped_at": "2026-12-08T08:38:11.297755+09:00",
     "main_category": "경제",
-    "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/07/12ee6327-083c-468b-9742-9979f1d7a0f5.jpg"
+    "image_url": ""
   },
   {
     "title": "“망한 고시원으로 월 2000 번다” 40세 주부의 매물 감별법",
@@ -48,5 +48,25 @@
     "scraped_at": "2026-12-08T03:00:32.497843+09:00",
     "main_category": "경제",
     "image_url": ""
+  },
+  {
+    "title": "“매년 배당금 2배 올려준다…코스피 폭락 질렸다면 이게 딱”",
+    "url": "https://www.joongang.co.kr/article/25485485",
+    "date": "2026-12-08",
+    "category": "경제",
+    "source": "중앙일보",
+    "scraped_at": "2026-12-08T08:38:11.297356+09:00",
+    "main_category": "경제",
+    "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/08/13531265-430c-46c6-a310-9c24134bd1bc.jpg"
+  },
+  {
+    "title": "“짝퉁은 아니에요”…샤넬 대신 ‘샤넬맛’ 찾는 Z세대, 왜?",
+    "url": "https://www.joongang.co.kr/article/25485494",
+    "date": "2026-12-08",
+    "category": "경제",
+    "source": "중앙일보",
+    "scraped_at": "2026-12-08T08:38:11.297602+09:00",
+    "main_category": "경제",
+    "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/08/97c91169-079b-412f-a060-808e0d07fa44.jpg"
   }
 ]

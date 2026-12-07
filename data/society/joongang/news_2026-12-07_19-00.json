@@ -6,7 +6,7 @@
     "category": "사회",
     "source": "중앙일보",
     "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/07/d7ead017-fc75-4bb1-a2c4-c26012bbc9ee.jpg",
-    "scraped_at": "2026-12-08T03:01:37.488623+09:00",
+    "scraped_at": "2026-12-08T08:39:16.596894+09:00",
     "main_category": "사회"
   },
   {
@@ -15,8 +15,8 @@
     "date": "2026-12-08",
     "category": "사회",
     "source": "중앙일보",
-    "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/07/a3747f8e-d733-4495-9434-de131e2ac66e.jpg",
-    "scraped_at": "2026-12-08T03:01:37.488797+09:00",
+    "image_url": "",
+    "scraped_at": "2026-12-08T08:39:16.597232+09:00",
     "main_category": "사회"
   },
   {
@@ -47,6 +47,36 @@
     "source": "중앙일보",
     "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/07/20396343-41cf-401e-b8a0-70c109de915a.jpg",
     "scraped_at": "2026-12-08T03:01:37.489405+09:00",
+    "main_category": "사회"
+  },
+  {
+    "title": "“AI 대체 어렵다” 기피하던 그 과, 전공의 몰렸다...정원초과 반전",
+    "url": "https://www.joongang.co.kr/article/25485385",
+    "date": "2026-12-08",
+    "category": "사회",
+    "source": "중앙일보",
+    "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/08/3ac4f5cd-79c7-406f-aee1-733007524dfa.jpg",
+    "scraped_at": "2026-12-08T08:39:16.596625+09:00",
+    "main_category": "사회"
+  },
+  {
+    "title": "[오늘의 운세] 12월 8일",
+    "url": "https://www.joongang.co.kr/article/25485424",
+    "date": "2026-12-08",
+    "category": "사회",
+    "source": "중앙일보",
+    "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/08/3c923c87-dc55-4bc5-af1f-d6d5aa4d63d4.jpg",
+    "scraped_at": "2026-12-08T08:39:16.596756+09:00",
+    "main_category": "사회"
+  },
+  {
+    "title": "아버지 무빈소 한다고? “日 무연고자 장례 방식 왜 따르나”",
+    "url": "https://www.joongang.co.kr/article/25485484",
+    "date": "2026-12-08",
+    "category": "사회",
+    "source": "중앙일보",
+    "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/08/8e1da80b-ebc4-4330-84e8-1d29f4b8dcbc.jpg",
+    "scraped_at": "2026-12-08T08:39:16.597048+09:00",
     "main_category": "사회"
   }
 ]

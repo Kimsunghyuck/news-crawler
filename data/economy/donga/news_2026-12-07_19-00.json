@@ -1,5 +1,55 @@
 [
   {
+    "title": "뉴욕증시, 테슬라·엔비디아 급락에 3대 지수 모두 하락 마감…나스닥 1.49%↓",
+    "url": "https://www.donga.com/news/Economy/article/all/20261208/135159723/2",
+    "date": "2026-12-08",
+    "category": "경제",
+    "source": "동아일보",
+    "scraped_at": "2026-12-08T08:38:51.503329+09:00",
+    "main_category": "경제",
+    "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/08/135159722.3.jpg"
+  },
+  {
+    "title": "사이버 테러, 대기업 공장까지 멈춰세웠다",
+    "url": "https://www.donga.com/news/Economy/article/all/20261208/135159252/2",
+    "date": "2026-12-08",
+    "category": "경제",
+    "source": "동아일보",
+    "scraped_at": "2026-12-08T08:38:51.503354+09:00",
+    "main_category": "경제",
+    "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/08/135159426.1.jpg"
+  },
+  {
+    "title": "“공개키 노출된 비트코인 690만개, 암호 뚫리면 다 털릴수도”",
+    "url": "https://www.donga.com/news/Economy/article/all/20261208/135159248/2",
+    "date": "2026-12-08",
+    "category": "경제",
+    "source": "동아일보",
+    "scraped_at": "2026-12-08T08:38:51.503365+09:00",
+    "main_category": "경제",
+    "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/08/135159412.1.png"
+  },
+  {
+    "title": "韓 암호체계 전환 4년 앞당긴다지만… 민간기업 도입 ‘걸음마’",
+    "url": "https://www.donga.com/news/Economy/article/all/20261208/135158971/2",
+    "date": "2026-12-08",
+    "category": "경제",
+    "source": "동아일보",
+    "scraped_at": "2026-12-08T08:38:51.503379+09:00",
+    "main_category": "경제",
+    "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/08/135159483.1.jpg"
+  },
+  {
+    "title": "생산현장 덮친 ‘해킹 공포’… 확산 막으려 전산망 끊고 공장 셧다운",
+    "url": "https://www.donga.com/news/Economy/article/all/20261208/135159240/2",
+    "date": "2026-12-08",
+    "category": "경제",
+    "source": "동아일보",
+    "scraped_at": "2026-12-08T08:38:51.503390+09:00",
+    "main_category": "경제",
+    "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/08/135159391.1.jpg"
+  },
+  {
     "title": "증권사 리딩방, 대표-직원-회원에 앱도 다 사기였다",
     "url": "https://www.donga.com/news/Economy/article/all/20261207/135158145/2",
     "date": "2026-12-07",

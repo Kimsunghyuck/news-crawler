@@ -6,7 +6,7 @@
     "category": "국제",
     "source": "중앙일보",
     "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/07/874d0180-5bbe-488c-9d88-5d7e329981c0.jpg",
-    "scraped_at": "2026-12-08T03:02:13.158732+09:00",
+    "scraped_at": "2026-12-08T08:40:16.301948+09:00",
     "main_category": "국제"
   },
   {
@@ -16,7 +16,7 @@
     "category": "국제",
     "source": "중앙일보",
     "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/07/e6390670-c261-4802-a84b-966e665a6507.jpg",
-    "scraped_at": "2026-12-08T03:02:13.158898+09:00",
+    "scraped_at": "2026-12-08T08:40:16.302380+09:00",
     "main_category": "국제"
   },
   {
@@ -47,6 +47,36 @@
     "source": "중앙일보",
     "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/07/8caf2543-a0f0-438d-b0aa-aa6f25614fab.jpg",
     "scraped_at": "2026-12-08T03:02:13.159504+09:00",
+    "main_category": "국제"
+  },
+  {
+    "title": "러닝머신 뛰었는데 2위…육상계 충격 빠트린 헬스장 훈련",
+    "url": "https://www.joongang.co.kr/article/25485483",
+    "date": "2026-12-08",
+    "category": "국제",
+    "source": "중앙일보",
+    "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/08/42773b73-2d18-4962-a876-508dc53431e0.jpg",
+    "scraped_at": "2026-12-08T08:40:16.302079+09:00",
+    "main_category": "국제"
+  },
+  {
+    "title": "돈·학벌보다 중요했다…22개국 20만명 추적해 찾은 ‘행복의 조건’",
+    "url": "https://www.joongang.co.kr/article/25485288",
+    "date": "2026-12-08",
+    "category": "국제",
+    "source": "중앙일보",
+    "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/07/e6fcfdda-350c-414f-8667-09579cd3cc56.jpg",
+    "scraped_at": "2026-12-08T08:40:16.302226+09:00",
+    "main_category": "국제"
+  },
+  {
+    "title": "美CIA국장 “푸틴, 우크라 전쟁 낙관적 보고…러군 70만명 사망”",
+    "url": "https://www.joongang.co.kr/article/25485473",
+    "date": "2026-12-08",
+    "category": "국제",
+    "source": "중앙일보",
+    "image_url": "",
+    "scraped_at": "2026-12-08T08:40:16.302552+09:00",
     "main_category": "국제"
   }
 ]

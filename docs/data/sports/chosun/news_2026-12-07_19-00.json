@@ -1,11 +1,41 @@
 [
   {
+    "title": "다섯 대회서 금메달 3개… 쇼트트랙 男계주 달라졌다",
+    "url": "https://www.chosun.com/sports/sports_general/2026/12/08/PWFOLYCVMRCL3J7JKVR2KTVQEE/",
+    "date": "2026-12-08",
+    "category": "스포츠",
+    "source": "조선일보",
+    "scraped_at": "2026-12-08T08:38:03.304660+09:00",
+    "image_url": "https://www.chosun.com/resizer/v2/BOULATIF5JIAZMEBJR7UI3NEAA.jpg?auth=7677c33c185b169e17aab1f183a3302e70a568ab0998047b810482e3deaf7d04&width=1200&height=630&smart=true",
+    "main_category": "스포츠"
+  },
+  {
+    "title": "\"트랙 벗어나 부당 이득 취했다\"5초 페널티로 130억 날린 맥라렌",
+    "url": "https://www.chosun.com/sports/sports_general/2026/12/08/GAKL5DUYTZDIPEYJ3JF6FSLBLQ/",
+    "date": "2026-12-08",
+    "category": "스포츠",
+    "source": "조선일보",
+    "scraped_at": "2026-12-08T08:38:03.304687+09:00",
+    "image_url": "https://www.chosun.com/resizer/v2/X6BJF4NQ4ZLYDBYCDHUCYGHHUM.jpg?auth=13f2700b34db69a068375214cd6c7d795bdf40ea5d3a92b1f65a2132ffb63b93&width=1200&height=630&smart=true",
+    "main_category": "스포츠"
+  },
+  {
+    "title": "한국 최초 2년 연속 10-10이동경, K리그 MVP 2연패",
+    "url": "https://www.chosun.com/sports/football/2026/12/08/ZJFLWS6W6NDAJBORC6TQH3J42E/",
+    "date": "2026-12-08",
+    "category": "스포츠",
+    "source": "조선일보",
+    "scraped_at": "2026-12-08T08:38:03.304703+09:00",
+    "image_url": "https://www.chosun.com/resizer/v2/CW3FFC7MIRKNVOON6J2QZ366PE.jpeg?auth=d1cdb863bc9527838520936b8aa90e9b28434e438edc9960aaa8efc39569beaa&width=1200&height=630&focal=2202,647",
+    "main_category": "스포츠"
+  },
+  {
     "title": "\"안녕하십니까, 구자욱입니다\"공식 석상 첫 인사서 뺀 'SSG'",
     "url": "https://www.chosun.com/sports/baseball/2026/12/07/G43TINBTME2WCYZVMVTDENDFGU/",
     "date": "2026-12-07",
     "category": "스포츠",
     "source": "조선일보",
-    "scraped_at": "2026-12-08T03:00:15.080017+09:00",
+    "scraped_at": "2026-12-08T08:38:03.304714+09:00",
     "image_url": "https://www.chosun.com/resizer/v2/MI3LVODW5JKNHLTRJV2QHXEXVM.jpg?auth=ef427df28ca9d6309225b95359027bd054cae5480651c5ffd5677949d64be36f&width=1200&height=630&focal=2299,889",
     "main_category": "스포츠"
   },
@@ -15,7 +45,7 @@
     "date": "2026-12-07",
     "category": "스포츠",
     "source": "조선일보",
-    "scraped_at": "2026-12-08T03:00:15.080047+09:00",
+    "scraped_at": "2026-12-08T08:38:03.304724+09:00",
     "image_url": "https://www.chosun.com/resizer/v2/FMZL7YFBUBHI5FSYHDWFTABLWE.jpg?auth=b9cd4f3c77372e3fe5f84e04cbeefc381400b06e9d9b3ac693b33e4efafc9358&width=1200&height=630&focal=1483,29",
     "main_category": "스포츠"
   },

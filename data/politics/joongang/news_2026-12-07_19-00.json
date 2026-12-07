@@ -6,7 +6,7 @@
     "category": "정치",
     "source": "중앙일보",
     "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/07/203a1343-ff23-4c5e-b74e-f82783b87e68.jpg",
-    "scraped_at": "2026-12-08T02:58:40.047206+09:00",
+    "scraped_at": "2026-12-08T08:36:32.537538+09:00",
     "main_category": "정치"
   },
   {
@@ -47,6 +47,46 @@
     "source": "중앙일보",
     "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/07/849484fa-eaeb-4d32-afef-dfd70ea3f150.jpg",
     "scraped_at": "2026-12-08T02:58:40.047987+09:00",
+    "main_category": "정치"
+  },
+  {
+    "title": "정청래 ‘반분신’ 사과 요구에 김민석 수용…자정 넘어 80분 별도 대화",
+    "url": "https://www.joongang.co.kr/article/25485470",
+    "date": "2026-12-08",
+    "category": "정치",
+    "source": "중앙일보",
+    "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/08/1591b848-614d-4d69-bffd-dae27d238347.jpg",
+    "scraped_at": "2026-12-08T08:36:32.537673+09:00",
+    "main_category": "정치"
+  },
+  {
+    "title": "李, 김민석·정청래 6시간 중재…‘반분신 사과’로 갈등 봉합 국면",
+    "url": "https://www.joongang.co.kr/article/25485472",
+    "date": "2026-12-08",
+    "category": "정치",
+    "source": "중앙일보",
+    "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/08/1591b848-614d-4d69-bffd-dae27d238347.jpg",
+    "scraped_at": "2026-12-08T08:36:32.537812+09:00",
+    "main_category": "정치"
+  },
+  {
+    "title": "[단독] 오세훈의 비대위 주장, 그뒤엔 ‘총선 참패 시나리오’ 있었다",
+    "url": "https://www.joongang.co.kr/article/25485493",
+    "date": "2026-12-08",
+    "category": "정치",
+    "source": "중앙일보",
+    "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/08/deedeeab-371a-4b50-8275-34781f260752.jpg",
+    "scraped_at": "2026-12-08T08:36:32.537966+09:00",
+    "main_category": "정치"
+  },
+  {
+    "title": "한준호, 경선 때도 ‘연세대 서울 수학과 졸업’으로 기재…“실무자 착오”",
+    "url": "https://www.joongang.co.kr/article/25485387",
+    "date": "2026-12-08",
+    "category": "정치",
+    "source": "중앙일보",
+    "image_url": "",
+    "scraped_at": "2026-12-08T08:36:32.538143+09:00",
     "main_category": "정치"
   }
 ]
