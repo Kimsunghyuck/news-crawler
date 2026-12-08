@@ -26,7 +26,7 @@
     "category": "국제",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/HH2ZQP224ZEPGWYZU6JX5XICRI.jpg?auth=c2bc71be8ca480f7eab003f2042e027a779a136bd8aa7449fea4b4e9f9fa6555&width=700&height=367&smart=true",
-    "scraped_at": "2026-12-08T19:17:21.940320+09:00",
+    "scraped_at": "2026-12-09T02:32:54.165842+09:00",
     "main_category": "국제"
   },
   {
@@ -46,7 +46,37 @@
     "category": "국제",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/LARHNUYWINEX5JWYMM4I5ILPSI.tif?auth=604516fed9731ff44ab189eace84321da172e523386d000c6c5ea13ef550c5dd&width=472&height=247&smart=true",
-    "scraped_at": "2026-12-08T19:17:21.940365+09:00",
+    "scraped_at": "2026-12-09T02:32:54.165872+09:00",
+    "main_category": "국제"
+  },
+  {
+    "title": "나치 이후 처음… 독일 강경 우파 주총리 탄생",
+    "url": "https://www.chosun.com/international/europe/2026/12/08/XDJSMNZBXBHGTEZGM4WYMYTWNM/",
+    "date": "2026-12-08",
+    "category": "국제",
+    "source": "조선일보",
+    "image_url": "https://www.chosun.com/resizer/v2/XCUYD5GWOFKMZOSWENIPJ3PM5Y.jpg?auth=df154632f8ac16de6358b7c5e70443cd69c7b0ddc2b4fe265a7132cb14fe1794&width=1200&height=630&focal=3405,1470",
+    "scraped_at": "2026-12-09T02:32:54.165717+09:00",
+    "main_category": "국제"
+  },
+  {
+    "title": "'뉴욕에서 5선' 美강성 좌파AOC, 상원 선거 도전 선언",
+    "url": "https://www.chosun.com/international/us/2026/12/08/H6DMEPBHB5DW7GIPMDGTH5CI6I/",
+    "date": "2026-12-08",
+    "category": "국제",
+    "source": "조선일보",
+    "image_url": "https://www.chosun.com/resizer/v2/Y6MRJXZNKFJXXM47MWJ3VPT5JU.jpg?auth=15b589520429084f2cce42ef6ba2c0e3533ee47aab13e297ea584e8ae378b6fa&width=1200&height=630&focal=1830,898",
+    "scraped_at": "2026-12-09T02:32:54.165773+09:00",
+    "main_category": "국제"
+  },
+  {
+    "title": "유엔에서 경고장이 날아왔다\"조희대 탄핵, 사법독립 위협\"",
+    "url": "https://www.chosun.com/international/us/2026/12/08/OTYYB2RWTNBDTMM2SPVABMJEKA/",
+    "date": "2026-12-08",
+    "category": "국제",
+    "source": "조선일보",
+    "image_url": "https://www.chosun.com/resizer/v2/MY4TCNJUMI4DGZLGMFRDAZDEMI.jpg?auth=89c610fce41c16d37df71ebaceac7136d849f8f2a6e86afe55814def77da5668&width=1200&height=630&focal=1091,754",
+    "scraped_at": "2026-12-09T02:32:54.165811+09:00",
     "main_category": "국제"
   }
 ]

@@ -1,11 +1,11 @@
 [
   {
-    "title": "안세영, 배드민턴 새역사… 첫 '올해의 선수' 4연패",
+    "title": "안세영, 배드민턴 역사 또 썼다사상 첫 '올해의 선수' 4연패",
     "url": "https://www.chosun.com/sports/sports_general/2026/12/08/SBRLYWL3QZE53IQG3XEHRH3B3I/",
     "date": "2026-12-08",
     "category": "스포츠",
     "source": "조선일보",
-    "scraped_at": "2026-12-08T19:14:58.496478+09:00",
+    "scraped_at": "2026-12-09T02:30:47.166740+09:00",
     "image_url": "https://www.chosun.com/resizer/v2/5I45IF24CBASFGTZTBYY67ZEPQ.jpg?auth=06f452947b91576c52bdc42c585cf9c9c0e238e14b142906305b9cfd46aea626&width=1200&height=630&smart=true",
     "main_category": "스포츠"
   },
@@ -15,7 +15,7 @@
     "date": "2026-12-08",
     "category": "스포츠",
     "source": "조선일보",
-    "scraped_at": "2026-12-08T19:14:58.496506+09:00",
+    "scraped_at": "2026-12-09T02:30:47.166757+09:00",
     "image_url": "https://www.chosun.com/resizer/v2/TGZA4KSNI5D5YTZUODWJM4J23A.jpg?auth=043f2d56d5024065b4e645105c11cd4be2652b1c59434910710981e05cd3cd9d&width=559&height=293&smart=true",
     "main_category": "스포츠"
   },
@@ -25,8 +25,18 @@
     "date": "2026-12-08",
     "category": "스포츠",
     "source": "조선일보",
-    "scraped_at": "2026-12-08T19:14:58.496520+09:00",
+    "scraped_at": "2026-12-09T02:30:47.166768+09:00",
     "image_url": "https://www.chosun.com/resizer/v2/GQ4WEZDGG44TIZDBMNRDINZXMM.jpg?auth=61ee5bd636d19e559de6c0ff5e8f0b58e670e3d7565a4ab45cb47f70f0eed882&width=1200&height=630&smart=true",
+    "main_category": "스포츠"
+  },
+  {
+    "title": "김도영, 골든글러브 품었다… MVP·수비상 이어 3관왕",
+    "url": "https://www.chosun.com/sports/baseball/2026/12/08/TQUUCKYP6JFXJGETRT2RVAOX6A/",
+    "date": "2026-12-08",
+    "category": "스포츠",
+    "source": "조선일보",
+    "scraped_at": "2026-12-09T02:30:47.166705+09:00",
+    "image_url": "https://www.chosun.com/resizer/v2/3EGNDQ2YEZHGJGFM5WUCQV77MM.jpg?auth=044b8f6a806aef3cb9e92b8bb86eaaf87021d20804b7b6aaf9100c7d4dcef89b&width=621&height=326&focal=337,140",
     "main_category": "스포츠"
   }
 ]
