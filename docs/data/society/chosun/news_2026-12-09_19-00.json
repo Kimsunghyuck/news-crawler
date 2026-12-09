@@ -1,5 +1,15 @@
 [
   {
+    "title": "철도 노사, 교섭 타결… 오늘 열차 정상 운행",
+    "url": "https://www.chosun.com/national/transport-environment/2026/12/10/TEMVY4NASVCMLE2PEU4GXKEVQU/",
+    "date": "2026-12-10",
+    "category": "사회",
+    "source": "조선일보",
+    "image_url": "https://www.chosun.com/resizer/v2/D4ADRNPAZZIHFD7K37PDDNOB2U.jpg?auth=ad64a5d1e8aabd37caac8d9d03a0da21d4a5d6ce387fced83c6473d587dced0f&width=1200&height=630&smart=true",
+    "scraped_at": "2026-12-10T04:47:44.523833+09:00",
+    "main_category": "사회"
+  },
+  {
     "title": "커피 가져갔다고 수갑 채워… 발달장애인 부모들 분노",
     "url": "https://www.chosun.com/national/national_general/2026/12/09/UOUSQZ4LZFAAZBZPZDIJFXVYIE/",
     "date": "2026-12-09",
@@ -16,7 +26,7 @@
     "category": "사회",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/VDR7EHDPVP3AFVPTOFOCSYWFQY.jpg?auth=380f25d0082064caf88d3be7d4eec51b1f30e761458941fd7433ad84ae3b1446&width=423&height=222&smart=true",
-    "scraped_at": "2026-12-09T19:17:54.757247+09:00",
+    "scraped_at": "2026-12-10T04:47:44.523905+09:00",
     "main_category": "사회"
   },
   {
@@ -46,7 +56,27 @@
     "category": "사회",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/4S76VHSMWNB2JA7RZ43F5IDJKE.png?auth=15ee221a17d6db6b81679e9c8c00d173810a8cf57925fcf3c3fab51bd233ffa8&width=1200&height=630&smart=true",
-    "scraped_at": "2026-12-09T19:17:54.757340+09:00",
+    "scraped_at": "2026-12-10T04:47:44.524009+09:00",
+    "main_category": "사회"
+  },
+  {
+    "title": "'박영수 딸에 11억원 지급'김만배에 징역 2년6개월 구형",
+    "url": "https://www.chosun.com/national/court_law/2026/12/09/6BZE37QXMRHL3CWNUPXHL6ALB4/",
+    "date": "2026-12-09",
+    "category": "사회",
+    "source": "조선일보",
+    "image_url": "https://www.chosun.com/resizer/v2/GQZTQMJZMZSGMNRWMM4TKZDBMU.jpg?auth=9828a6aa7c2ef7b85434755ac16d252cda04fe8ccae307ef765747919452b86d&width=1200&height=630&smart=true",
+    "scraped_at": "2026-12-10T04:47:44.523945+09:00",
+    "main_category": "사회"
+  },
+  {
+    "title": "\"360만원 7개월 무제한 매칭\"결혼정보회사 환불 약관 잘 보세요",
+    "url": "https://www.chosun.com/national/national_general/2026/12/09/MXEJWG3MLVCTVL2E5MND3E6UNE/",
+    "date": "2026-12-09",
+    "category": "사회",
+    "source": "조선일보",
+    "image_url": "https://www.chosun.com/resizer/v2/7ANFUE3XANFIHN3PULHPUORKAQ.jpg?auth=0ce7bc522f06b33fac1b8cba5438955c804b87e45379c78dc53573c293586261&width=801&height=420&smart=true",
+    "scraped_at": "2026-12-10T04:47:44.523977+09:00",
     "main_category": "사회"
   }
 ]
