@@ -1,5 +1,25 @@
 [
   {
+    "title": "민주당이 민주주의 짓밟았다… 첫 대법원장 탄핵소추",
+    "url": "https://www.chosun.com/politics/politics_general/2026/12/11/L4BAFPKEZFEOBHQZ2A2TSGOYQU/",
+    "date": "2026-12-11",
+    "category": "정치",
+    "source": "조선일보",
+    "image_url": "https://www.chosun.com/resizer/v2/XLY2SYG2IBF3JEEMYGDT2CKL3A.jpg?auth=74b14859bc4116d680038d3e987f80a49179b0bcf31d74359d0cbbb842f849b7&width=1200&height=630&smart=true",
+    "scraped_at": "2026-12-11T06:41:08.931930+09:00",
+    "main_category": "정치"
+  },
+  {
+    "title": "靑 만찬 사흘 뒤 국회 가결\"李에 의한, 李를 위한 탄핵\"",
+    "url": "https://www.chosun.com/politics/politics_general/2026/12/11/XWDVNU2JF5FW7NL5ETOXVEA22A/",
+    "date": "2026-12-11",
+    "category": "정치",
+    "source": "조선일보",
+    "image_url": "https://www.chosun.com/resizer/v2/LLZOIPL4GZBOVI5AL2LOWESG2A.JPG?auth=d38bc11d9194730a498c505b9df394af8be2b59b5b7512bd6360f34a2c9e9d50&width=1200&height=630&smart=true",
+    "scraped_at": "2026-12-11T06:41:08.931987+09:00",
+    "main_category": "정치"
+  },
+  {
     "title": "조희대 대법원장 탄핵안 가결대한민국 민주주의 사망 선고",
     "url": "https://www.chosun.com/politics/politics_general/2026/12/10/J3IIOY45CVFGPPTPFGYV5IYXFI/",
     "date": "2026-12-10",
@@ -26,7 +46,7 @@
     "category": "정치",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/GRRDQZDFHFSDQYTDGUZGKNDFME.jpg?auth=baa6e164a3c7501e92f327aed295f0e182fec26f6df762eb7e40d46b3e525c32&width=1200&height=630&smart=true",
-    "scraped_at": "2026-12-10T22:34:11.838812+09:00",
+    "scraped_at": "2026-12-11T06:41:08.932054+09:00",
     "main_category": "정치"
   },
   {
@@ -36,7 +56,17 @@
     "category": "정치",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/GQYTKZDDHAZTEMRZGUYDKYZTG4.jpg?auth=ca2917db9ccc1eb69749822548be71c45046afe255036b760d907a417806ab41&width=720&height=378&focal=355,174",
-    "scraped_at": "2026-12-10T22:34:11.838859+09:00",
+    "scraped_at": "2026-12-11T06:41:08.932080+09:00",
+    "main_category": "정치"
+  },
+  {
+    "title": "한준호 학력 누락 감싼 양부남\"원광보건전문대 영광스러울 것\"",
+    "url": "https://www.chosun.com/politics/assembly/2026/12/10/OP6W4LT35ZDOJG7XKZ5JTWIMXY/",
+    "date": "2026-12-10",
+    "category": "정치",
+    "source": "조선일보",
+    "image_url": "https://www.chosun.com/resizer/v2/HFSTEYZTHBQWIYJXGA2DGOBZMU.jpg?auth=10c3655197e1750c7ec1eee1ea441cd29f601064644440fdcb06952e6f287597&width=1200&height=630&smart=true",
+    "scraped_at": "2026-12-11T06:41:08.932024+09:00",
     "main_category": "정치"
   }
 ]
