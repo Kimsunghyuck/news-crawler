@@ -5,7 +5,7 @@
     "date": "2026-12-11",
     "category": "경제",
     "source": "동아일보",
-    "scraped_at": "2026-12-11T23:07:43.004407+09:00",
+    "scraped_at": "2026-12-12T07:43:08.711291+09:00",
     "main_category": "경제",
     "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/11/135187488.1.jpg"
   },
@@ -48,5 +48,45 @@
     "scraped_at": "2026-12-11T23:07:43.004465+09:00",
     "main_category": "경제",
     "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/11/135185864.1.png"
+  },
+  {
+    "title": "“‘덕업일치’로 제2의 인생? 생각보다 두 배는 더 준비하세요”[은퇴 레시피]",
+    "url": "https://www.donga.com/news/Economy/article/all/20261211/135186641/2",
+    "date": "2026-12-11",
+    "category": "경제",
+    "source": "동아일보",
+    "scraped_at": "2026-12-12T07:43:08.711238+09:00",
+    "main_category": "경제",
+    "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/11/135184834.4.jpg"
+  },
+  {
+    "title": "석유 최고가 반년만에 60원 인하, 휘발유 1724원-경유 1713원",
+    "url": "https://www.donga.com/news/Economy/article/all/20261211/135187454/2",
+    "date": "2026-12-11",
+    "category": "경제",
+    "source": "동아일보",
+    "scraped_at": "2026-12-12T07:43:08.711260+09:00",
+    "main_category": "경제",
+    "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/12/135187724.1.jpg"
+  },
+  {
+    "title": "AI 데이터센터 자금난 우려… 코스피 5%대 하락",
+    "url": "https://www.donga.com/news/Economy/article/all/20261211/135187452/2",
+    "date": "2026-12-11",
+    "category": "경제",
+    "source": "동아일보",
+    "scraped_at": "2026-12-12T07:43:08.711269+09:00",
+    "main_category": "경제",
+    "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/12/135187722.1.jpg"
+  },
+  {
+    "title": "[지표로 보는 경제]12월 12일",
+    "url": "https://www.donga.com/news/Economy/article/all/20261211/135186765/2",
+    "date": "2026-12-11",
+    "category": "경제",
+    "source": "동아일보",
+    "scraped_at": "2026-12-12T07:43:08.711282+09:00",
+    "main_category": "경제",
+    "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/11/135187130.1.jpg"
   }
 ]
