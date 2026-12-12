@@ -1,13 +1,220 @@
 {
   "date": "2026-12-12",
-  "generated_at": "2026-12-12T12:08:08.962890+09:00",
-  "daily_top_keywords": [],
+  "generated_at": "2026-12-12T23:05:51.251365+09:00",
+  "daily_top_keywords": [
+    {
+      "word": "조희대",
+      "count": 6
+    },
+    {
+      "word": "탄핵",
+      "count": 5
+    },
+    {
+      "word": "만원",
+      "count": 5
+    },
+    {
+      "word": "남성",
+      "count": 3
+    },
+    {
+      "word": "체포",
+      "count": 3
+    },
+    {
+      "word": "함께",
+      "count": 3
+    },
+    {
+      "word": "대법원장",
+      "count": 3
+    },
+    {
+      "word": "공장",
+      "count": 2
+    },
+    {
+      "word": "부상",
+      "count": 2
+    },
+    {
+      "word": "사망",
+      "count": 2
+    },
+    {
+      "word": "파타야",
+      "count": 2
+    },
+    {
+      "word": "콘도서",
+      "count": 2
+    },
+    {
+      "word": "여성",
+      "count": 2
+    },
+    {
+      "word": "만에",
+      "count": 2
+    },
+    {
+      "word": "가보니",
+      "count": 2
+    },
+    {
+      "word": "잃은",
+      "count": 2
+    },
+    {
+      "word": "탄핵은",
+      "count": 2
+    },
+    {
+      "word": "실수",
+      "count": 2
+    },
+    {
+      "word": "대회",
+      "count": 2
+    },
+    {
+      "word": "월드컵",
+      "count": 2
+    }
+  ],
   "category_keywords": {
-    "politics": [],
-    "sports": [],
-    "economy": [],
-    "society": [],
-    "international": [],
-    "culture": []
+    "politics": [
+      {
+        "word": "조희대",
+        "count": 4
+      },
+      {
+        "word": "탄핵",
+        "count": 3
+      },
+      {
+        "word": "많이",
+        "count": 2
+      },
+      {
+        "word": "사용할수록",
+        "count": 2
+      },
+      {
+        "word": "똑똑해져",
+        "count": 2
+      }
+    ],
+    "sports": [
+      {
+        "word": "대회",
+        "count": 2
+      },
+      {
+        "word": "월드컵",
+        "count": 2
+      },
+      {
+        "word": "샬케",
+        "count": 2
+      },
+      {
+        "word": "경기",
+        "count": 2
+      },
+      {
+        "word": "데뷔골",
+        "count": 2
+      }
+    ],
+    "economy": [
+      {
+        "word": "이재용",
+        "count": 2
+      },
+      {
+        "word": "장녀",
+        "count": 2
+      },
+      {
+        "word": "구글",
+        "count": 2
+      },
+      {
+        "word": "역대",
+        "count": 2
+      },
+      {
+        "word": "만원",
+        "count": 2
+      }
+    ],
+    "society": [
+      {
+        "word": "만원",
+        "count": 3
+      },
+      {
+        "word": "탄핵",
+        "count": 2
+      },
+      {
+        "word": "직장",
+        "count": 1
+      },
+      {
+        "word": "동료",
+        "count": 1
+      },
+      {
+        "word": "차도로",
+        "count": 1
+      }
+    ],
+    "international": [
+      {
+        "word": "남성",
+        "count": 3
+      },
+      {
+        "word": "체포",
+        "count": 3
+      },
+      {
+        "word": "사망",
+        "count": 2
+      },
+      {
+        "word": "파타야",
+        "count": 2
+      },
+      {
+        "word": "콘도서",
+        "count": 2
+      }
+    ],
+    "culture": [
+      {
+        "word": "최고의",
+        "count": 1
+      },
+      {
+        "word": "영화",
+        "count": 1
+      },
+      {
+        "word": "위에",
+        "count": 1
+      },
+      {
+        "word": "가능한",
+        "count": 1
+      },
+      {
+        "word": "사랑",
+        "count": 1
+      }
+    ]
   }
 }
