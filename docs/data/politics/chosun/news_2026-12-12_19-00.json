@@ -6,7 +6,7 @@
     "category": "정치",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/NHIF7K7ZN5EARLS5ZAQYNMIFNE.JPG?auth=d83a3a3de91c4c1de9727c27013991521e6b73a36ccd46d655226771f15d54e5&width=1200&height=630&smart=true",
-    "scraped_at": "2026-12-12T23:00:41.809300+09:00",
+    "scraped_at": "2026-12-13T06:20:39.760303+09:00",
     "main_category": "정치"
   },
   {
@@ -16,7 +16,7 @@
     "category": "정치",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/HDITNP5HFJPJHNWC6E2SKVATEA.JPG?auth=c5c87815b34193536db2740f2c3b279dc36635978de89718ef8ba6dac7557080&width=1200&height=630&focal=679,549",
-    "scraped_at": "2026-12-12T23:00:41.809369+09:00",
+    "scraped_at": "2026-12-13T06:20:39.760399+09:00",
     "main_category": "정치"
   },
   {
@@ -26,7 +26,7 @@
     "category": "정치",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/GRSDSYRZGQ3TENJWMFSGCYTGG4.jpg?auth=64dffd9d99617e140dbdde2101aece6546010e7aa3c2d4ba705b1edc3aeb0b17&width=1200&height=630&smart=true",
-    "scraped_at": "2026-12-12T23:00:41.809416+09:00",
+    "scraped_at": "2026-12-13T06:20:39.760376+09:00",
     "main_category": "정치"
   },
   {
@@ -46,7 +46,17 @@
     "category": "정치",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/NDRCBRDDKFDOREF4VBVV6JBUZA.JPG?auth=6f0c6bf33922fdfc2ccfd2bdee0677d8f514e6168e5c5026f7667b38c3190e2e&width=1200&height=630&focal=2049,1049",
-    "scraped_at": "2026-12-12T23:00:41.809486+09:00",
+    "scraped_at": "2026-12-13T06:20:39.760420+09:00",
+    "main_category": "정치"
+  },
+  {
+    "title": "고교생들도 동참했다'탄핵 반대' 시국선언 확산",
+    "url": "https://www.chosun.com/politics/politics_general/2026/12/12/XRVO6QQRPBA2RCH4A4QSKI4DFI/",
+    "date": "2026-12-12",
+    "category": "정치",
+    "source": "조선일보",
+    "image_url": "https://www.chosun.com/resizer/v2/A72QMFMN2VHS5OYKYQ3R2C4DQM.JPG?auth=29927ccad7a9424d3a49a928e871ca7875ca4d6cbf1042df8999b1738aae8ae7&width=1200&height=630&smart=true",
+    "scraped_at": "2026-12-13T06:20:39.760347+09:00",
     "main_category": "정치"
   }
 ]

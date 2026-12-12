@@ -6,7 +6,7 @@
     "category": "국제",
     "source": "동아일보",
     "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/12/135188549.1.jpg",
-    "scraped_at": "2026-12-12T23:04:36.218062+09:00",
+    "scraped_at": "2026-12-13T06:25:35.676413+09:00",
     "main_category": "국제"
   },
   {
@@ -16,7 +16,7 @@
     "category": "국제",
     "source": "동아일보",
     "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/12/135188527.1.jpg",
-    "scraped_at": "2026-12-12T23:04:36.218134+09:00",
+    "scraped_at": "2026-12-13T06:25:35.676443+09:00",
     "main_category": "국제"
   },
   {
@@ -26,7 +26,7 @@
     "category": "국제",
     "source": "동아일보",
     "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/12/135188468.1.jpg",
-    "scraped_at": "2026-12-12T23:04:36.218187+09:00",
+    "scraped_at": "2026-12-13T06:25:35.676476+09:00",
     "main_category": "국제"
   },
   {
@@ -36,7 +36,7 @@
     "category": "국제",
     "source": "동아일보",
     "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/12/135188462.1.jpg",
-    "scraped_at": "2026-12-12T23:04:36.218254+09:00",
+    "scraped_at": "2026-12-13T06:25:35.676506+09:00",
     "main_category": "국제"
   },
   {
@@ -47,6 +47,16 @@
     "source": "동아일보",
     "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/12/135188435.1.jpg",
     "scraped_at": "2026-12-12T23:04:36.218309+09:00",
+    "main_category": "국제"
+  },
+  {
+    "title": "中, 미국의 ‘중국산車 금지법’ 추진에 GM 등 美자동차 업체 면담",
+    "url": "https://www.donga.com/news/Inter/article/all/20261212/135188554/1",
+    "date": "2026-12-12",
+    "category": "국제",
+    "source": "동아일보",
+    "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/12/135188555.1.jpg",
+    "scraped_at": "2026-12-13T06:25:35.676368+09:00",
     "main_category": "국제"
   }
 ]
