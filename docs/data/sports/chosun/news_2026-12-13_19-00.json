@@ -5,7 +5,7 @@
     "date": "2026-12-13",
     "category": "스포츠",
     "source": "조선일보",
-    "scraped_at": "2026-12-13T21:14:09.701793+09:00",
+    "scraped_at": "2026-12-14T05:41:09.708890+09:00",
     "image_url": "https://www.chosun.com/resizer/v2/SHGYBSIIOZGGPDDCR2VVBGRLC4.jpg?auth=5dede206ba21f318127065ede6d5d62e0989fa0769f256b26d8472010cc473c8&width=720&height=378&focal=387,79",
     "main_category": "스포츠"
   },
@@ -25,8 +25,18 @@
     "date": "2026-12-13",
     "category": "스포츠",
     "source": "조선일보",
-    "scraped_at": "2026-12-13T21:14:09.701828+09:00",
+    "scraped_at": "2026-12-14T05:41:09.708941+09:00",
     "image_url": "https://www.chosun.com/resizer/v2/G5SGCMBUGE2DKNLEGNRTCZTFMU.png?auth=9c2e6a759c2a4ae35ac693825f7fb9465f499424ca8bb419cdfd6333f3e8316c&width=530&height=278&focal=362,166",
+    "main_category": "스포츠"
+  },
+  {
+    "title": "SK 복덩이 자밀 워니 날자선두 정관장 따돌리고 800승",
+    "url": "https://www.chosun.com/sports/basketball/2026/12/13/M2ZK5MB4F5CKVLKK3ZF62BOKVQ/",
+    "date": "2026-12-13",
+    "category": "스포츠",
+    "source": "조선일보",
+    "scraped_at": "2026-12-14T05:41:09.708924+09:00",
+    "image_url": "https://www.chosun.com/resizer/v2/WYXFELGTMBP7VLFTXUGO6WBQMY.JPG?auth=e4d2830199900a232a33936426d2dfc492d71912b206ade3e5996320ef365f50&width=1200&height=630&focal=1148,2228",
     "main_category": "스포츠"
   }
 ]
