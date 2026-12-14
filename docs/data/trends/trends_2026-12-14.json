@@ -1,13 +1,220 @@
 {
   "date": "2026-12-14",
-  "generated_at": "2026-12-14T10:38:26.945805+09:00",
-  "daily_top_keywords": [],
+  "generated_at": "2026-12-14T22:07:02.627028+09:00",
+  "daily_top_keywords": [
+    {
+      "word": "한준호",
+      "count": 4
+    },
+    {
+      "word": "탄핵",
+      "count": 4
+    },
+    {
+      "word": "정체",
+      "count": 3
+    },
+    {
+      "word": "별세",
+      "count": 3
+    },
+    {
+      "word": "해킹",
+      "count": 3
+    },
+    {
+      "word": "유출",
+      "count": 3
+    },
+    {
+      "word": "준비하라",
+      "count": 2
+    },
+    {
+      "word": "트럼프",
+      "count": 2
+    },
+    {
+      "word": "정상들에",
+      "count": 2
+    },
+    {
+      "word": "새긴",
+      "count": 2
+    },
+    {
+      "word": "골프채",
+      "count": 2
+    },
+    {
+      "word": "선물",
+      "count": 2
+    },
+    {
+      "word": "잃은",
+      "count": 2
+    },
+    {
+      "word": "우크라",
+      "count": 2
+    },
+    {
+      "word": "병사",
+      "count": 2
+    },
+    {
+      "word": "조종",
+      "count": 2
+    },
+    {
+      "word": "매일",
+      "count": 2
+    },
+    {
+      "word": "수학",
+      "count": 2
+    },
+    {
+      "word": "생애",
+      "count": 2
+    },
+    {
+      "word": "스포츠",
+      "count": 2
+    }
+  ],
   "category_keywords": {
-    "politics": [],
-    "sports": [],
-    "economy": [],
-    "society": [],
-    "international": [],
-    "culture": []
+    "politics": [
+      {
+        "word": "한준호",
+        "count": 4
+      },
+      {
+        "word": "대통령",
+        "count": 2
+      },
+      {
+        "word": "장관",
+        "count": 2
+      },
+      {
+        "word": "만에",
+        "count": 2
+      },
+      {
+        "word": "조희대",
+        "count": 2
+      }
+    ],
+    "sports": [
+      {
+        "word": "안세영",
+        "count": 2
+      },
+      {
+        "word": "김도영",
+        "count": 2
+      },
+      {
+        "word": "프로농구",
+        "count": 1
+      },
+      {
+        "word": "삼성",
+        "count": 1
+      },
+      {
+        "word": "연패",
+        "count": 1
+      }
+    ],
+    "economy": [
+      {
+        "word": "중앙일보",
+        "count": 2
+      },
+      {
+        "word": "영림원소프트랩",
+        "count": 2
+      },
+      {
+        "word": "임대료만",
+        "count": 2
+      },
+      {
+        "word": "시대인재",
+        "count": 2
+      },
+      {
+        "word": "기숙학원",
+        "count": 2
+      }
+    ],
+    "society": [
+      {
+        "word": "탄핵",
+        "count": 2
+      },
+      {
+        "word": "가지",
+        "count": 2
+      },
+      {
+        "word": "헌재",
+        "count": 1
+      },
+      {
+        "word": "신속심리",
+        "count": 1
+      },
+      {
+        "word": "매주",
+        "count": 1
+      }
+    ],
+    "international": [
+      {
+        "word": "준비하라",
+        "count": 2
+      },
+      {
+        "word": "트럼프",
+        "count": 2
+      },
+      {
+        "word": "정상들에",
+        "count": 2
+      },
+      {
+        "word": "새긴",
+        "count": 2
+      },
+      {
+        "word": "골프채",
+        "count": 2
+      }
+    ],
+    "culture": [
+      {
+        "word": "별세",
+        "count": 3
+      },
+      {
+        "word": "국가무형유산",
+        "count": 2
+      },
+      {
+        "word": "사나이",
+        "count": 2
+      },
+      {
+        "word": "방탄소년단",
+        "count": 1
+      },
+      {
+        "word": "지민",
+        "count": 1
+      }
+    ]
   }
 }
