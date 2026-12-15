@@ -1,13 +1,220 @@
 {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T09:04:18.150040+09:00",
-  "daily_top_keywords": [],
+  "generated_at": "2026-12-15T16:26:25.092875+09:00",
+  "daily_top_keywords": [
+    {
+      "word": "트럼프",
+      "count": 6
+    },
+    {
+      "word": "혐의",
+      "count": 4
+    },
+    {
+      "word": "다시",
+      "count": 3
+    },
+    {
+      "word": "시진핑",
+      "count": 3
+    },
+    {
+      "word": "외신",
+      "count": 3
+    },
+    {
+      "word": "멜라니아",
+      "count": 3
+    },
+    {
+      "word": "김어준",
+      "count": 3
+    },
+    {
+      "word": "보복",
+      "count": 3
+    },
+    {
+      "word": "조희대",
+      "count": 3
+    },
+    {
+      "word": "한준호",
+      "count": 3
+    },
+    {
+      "word": "뇌물",
+      "count": 3
+    },
+    {
+      "word": "맞아",
+      "count": 2
+    },
+    {
+      "word": "판매",
+      "count": 2
+    },
+    {
+      "word": "돌파",
+      "count": 2
+    },
+    {
+      "word": "만찬",
+      "count": 2
+    },
+    {
+      "word": "꼴찌",
+      "count": 2
+    },
+    {
+      "word": "안병훈",
+      "count": 2
+    },
+    {
+      "word": "선수",
+      "count": 2
+    },
+    {
+      "word": "억대",
+      "count": 2
+    },
+    {
+      "word": "청구",
+      "count": 2
+    }
+  ],
   "category_keywords": {
-    "politics": [],
-    "sports": [],
-    "economy": [],
-    "society": [],
-    "international": [],
-    "culture": []
+    "politics": [
+      {
+        "word": "멜라니아",
+        "count": 3
+      },
+      {
+        "word": "보복",
+        "count": 3
+      },
+      {
+        "word": "트럼프",
+        "count": 2
+      },
+      {
+        "word": "김혜경",
+        "count": 2
+      },
+      {
+        "word": "여사",
+        "count": 2
+      }
+    ],
+    "sports": [
+      {
+        "word": "안병훈",
+        "count": 2
+      },
+      {
+        "word": "선수",
+        "count": 2
+      },
+      {
+        "word": "청구",
+        "count": 2
+      },
+      {
+        "word": "소송",
+        "count": 2
+      },
+      {
+        "word": "안세영",
+        "count": 2
+      }
+    ],
+    "economy": [
+      {
+        "word": "공략",
+        "count": 2
+      },
+      {
+        "word": "국산",
+        "count": 2
+      },
+      {
+        "word": "국내",
+        "count": 2
+      },
+      {
+        "word": "만명",
+        "count": 2
+      },
+      {
+        "word": "지붕위",
+        "count": 1
+      }
+    ],
+    "society": [
+      {
+        "word": "뇌물",
+        "count": 3
+      },
+      {
+        "word": "혐의",
+        "count": 3
+      },
+      {
+        "word": "조희대",
+        "count": 2
+      },
+      {
+        "word": "이종석",
+        "count": 2
+      },
+      {
+        "word": "헌재소장",
+        "count": 2
+      }
+    ],
+    "international": [
+      {
+        "word": "트럼프",
+        "count": 4
+      },
+      {
+        "word": "다시",
+        "count": 2
+      },
+      {
+        "word": "시진핑",
+        "count": 2
+      },
+      {
+        "word": "폭력",
+        "count": 1
+      },
+      {
+        "word": "시위에",
+        "count": 1
+      }
+    ],
+    "culture": [
+      {
+        "word": "무대",
+        "count": 2
+      },
+      {
+        "word": "상상마당",
+        "count": 1
+      },
+      {
+        "word": "부산히든트랙",
+        "count": 1
+      },
+      {
+        "word": "홍대서",
+        "count": 1
+      },
+      {
+        "word": "개최",
+        "count": 1
+      }
+    ]
   }
 }
