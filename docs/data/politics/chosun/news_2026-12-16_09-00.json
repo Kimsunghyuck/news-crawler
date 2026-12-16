@@ -16,7 +16,7 @@
     "category": "정치",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/Q4G6TWYHSRE23FS5MNUGMFP5VM.jpg?auth=2fa3254372aacdf18ace5ab4b5f64def1483ec7045cb061cef5515514890ee51&width=720&height=378&focal=370,211",
-    "scraped_at": "2026-12-16T10:46:06.967252+09:00",
+    "scraped_at": "2026-12-16T13:39:27.568159+09:00",
     "main_category": "정치"
   },
   {
@@ -46,7 +46,37 @@
     "category": "정치",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/YVV63INJBRF4PBM5YN7UNVLMIQ.JPG?auth=aacc5046b20df884b705ceae7f08fd5b78a9234ffac79dac61f0a758f67eb93a&width=1200&height=630&focal=1284,544",
-    "scraped_at": "2026-12-16T10:46:06.967392+09:00",
+    "scraped_at": "2026-12-16T13:39:27.568283+09:00",
+    "main_category": "정치"
+  },
+  {
+    "title": "北 지뢰 60회 보고… 장병 3명 부상 전까지 방치한 軍",
+    "url": "https://www.chosun.com/politics/diplomacy-defense/2026/12/16/BNSFV7VGMRA4VCN7UWIV5G3BYI/",
+    "date": "2026-12-16",
+    "category": "정치",
+    "source": "조선일보",
+    "image_url": "https://www.chosun.com/resizer/v2/GZTGINZRGRRWEZJSMI4DOOBQGU.jpg?auth=84b1aed242ee94f9dafe07a28eaefc5194f247dab9831380cb2d4cc7698c6548&width=1200&height=630&smart=true",
+    "scraped_at": "2026-12-16T13:39:27.568107+09:00",
+    "main_category": "정치"
+  },
+  {
+    "title": "한병도, 장외 투쟁 나선 국힘에\"아스팔트 선동 정치 점입가경\"",
+    "url": "https://www.chosun.com/politics/politics_general/2026/12/16/QBH3V3FG5ZFQ5LTWDAP7SJ6JKY/",
+    "date": "2026-12-16",
+    "category": "정치",
+    "source": "조선일보",
+    "image_url": "https://www.chosun.com/resizer/v2/QBLR3SWKOZPJDDLXLF6AUSJVYQ.jpg?auth=7b8bfba6374ea89ba2700c16159147b4923dcfd28d4c6c634ac4916edef49eb2&width=1200&height=630&smart=true",
+    "scraped_at": "2026-12-16T13:39:27.568195+09:00",
+    "main_category": "정치"
+  },
+  {
+    "title": "與박성준, 曺 변호인단에\"얼마나 두려웠으면\"",
+    "url": "https://www.chosun.com/politics/assembly/2026/12/16/JVENFQLV7ZH4LA6M3LV6ZUJBYA/",
+    "date": "2026-12-16",
+    "category": "정치",
+    "source": "조선일보",
+    "image_url": "https://www.chosun.com/resizer/v2/MQZWGM3BGEZGENLCGA3DSZBYGI.jpg?auth=28feacd47a4bc00a269bdc9b22dddfd0e3cf9be34b282b50bc52d2d7165a328e&width=1200&height=630&smart=true",
+    "scraped_at": "2026-12-16T13:39:27.568236+09:00",
     "main_category": "정치"
   }
 ]

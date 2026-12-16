@@ -5,7 +5,7 @@
     "date": "2026-12-16",
     "category": "경제",
     "source": "조선일보",
-    "scraped_at": "2026-12-16T10:48:51.690719+09:00",
+    "scraped_at": "2026-12-16T13:42:17.211030+09:00",
     "main_category": "경제",
     "image_url": "https://www.chosun.com/resizer/v2/4YZ56G53FZJKXBP7MPWYR2CRHA.jpg?auth=01fe2102e6659c2b5318eb75fca573294b7c54e9e5aca9237f72b54f07059a38&width=1200&height=630&smart=true"
   },
@@ -25,7 +25,7 @@
     "date": "2026-12-16",
     "category": "경제",
     "source": "조선일보",
-    "scraped_at": "2026-12-16T10:48:51.690764+09:00",
+    "scraped_at": "2026-12-16T13:42:17.211071+09:00",
     "main_category": "경제",
     "image_url": "https://www.chosun.com/resizer/v2/IZFUKJXR7JAVFG5ERVEYYVFOBU.png?auth=fca62cab444e3e45582fdd34573c0465eda5e45e65f26fa469fd5d0435113b82&width=480&height=252&smart=true"
   },
@@ -48,5 +48,35 @@
     "scraped_at": "2026-12-16T10:48:51.690791+09:00",
     "main_category": "경제",
     "image_url": "https://www.chosun.com/resizer/v2/GRRDSMLFGFTGCOBSHBRWEMRZHE.jpg?auth=cc61258a4f78c0622a4f1ced663c794f285fe847f21701f6692e0234d85b8807&width=951&height=499&smart=true"
+  },
+  {
+    "title": "경기 침체 경고 시그널? 한미일 금융주 동반 하락",
+    "url": "https://www.chosun.com/economy/stock-finance/2026/12/16/BVNEHV4IIVHLLLNNETYT67CRVA/",
+    "date": "2026-12-16",
+    "category": "경제",
+    "source": "조선일보",
+    "scraped_at": "2026-12-16T13:42:17.211056+09:00",
+    "main_category": "경제",
+    "image_url": "https://www.chosun.com/resizer/v2/W474DT55EVNSHMBGRSN2PND36A.JPG?auth=ed975d2f737f706d6c8929db87fc287029250f732d1e3c83c0dbe7c7e80b931a&width=1200&height=630&smart=true"
+  },
+  {
+    "title": "\"우리 좀 규제해달라\"는 AI 기업, 거부하는 트럼프",
+    "url": "https://www.chosun.com/economy/tech_it/2026/12/16/DM4PM6KKS5FV5PFIW2NGNO5BMA/",
+    "date": "2026-12-16",
+    "category": "경제",
+    "source": "조선일보",
+    "scraped_at": "2026-12-16T13:42:17.211082+09:00",
+    "main_category": "경제",
+    "image_url": "https://www.chosun.com/resizer/v2/GMZDSNLCHA3TSYJRMI4WENRZGA.jpg?auth=00bdadb5c12ee14788fbaf844277ab6e8c115ec85501cedda46bb4f3e6ec9881&width=1200&height=630&smart=true"
+  },
+  {
+    "title": "네이버 AI 비서 '버드' 출시… 미용실 예약에 장보기까지 척척",
+    "url": "https://www.chosun.com/economy/tech_it/2026/12/16/ZBYN42SPWBGZ7LUVJ6OLN3IW4M/",
+    "date": "2026-12-16",
+    "category": "경제",
+    "source": "조선일보",
+    "scraped_at": "2026-12-16T13:42:17.211090+09:00",
+    "main_category": "경제",
+    "image_url": "https://www.chosun.com/resizer/v2/I2EHGZPRKFCS5CBOBLMCWGAQKY.png?auth=1d89326ae408c09638909f057173f0d97487c519c9db070caae03e6a2a85428a&width=1200&height=630&smart=true"
   }
 ]

@@ -6,7 +6,7 @@
     "category": "국제",
     "source": "중앙일보",
     "image_url": "https://pds.joongang.co.kr/news/FbMetaImage/202612/7328592e-c8e5-4afe-ae36-77ea4bdaf2f4.jpg",
-    "scraped_at": "2026-12-16T10:50:08.209054+09:00",
+    "scraped_at": "2026-12-16T13:43:49.119234+09:00",
     "main_category": "국제"
   },
   {
@@ -15,8 +15,8 @@
     "date": "2026-12-16",
     "category": "국제",
     "source": "중앙일보",
-    "image_url": "",
-    "scraped_at": "2026-12-16T10:50:08.209258+09:00",
+    "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/16/dac4e68e-cb3b-4149-9871-63660529ed6e.jpg",
+    "scraped_at": "2026-12-16T13:43:49.119100+09:00",
     "main_category": "국제"
   },
   {
@@ -26,7 +26,7 @@
     "category": "국제",
     "source": "중앙일보",
     "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/16/feff8a24-e2f1-410e-ba49-0fefd1e25aef.jpg",
-    "scraped_at": "2026-12-16T10:50:08.209455+09:00",
+    "scraped_at": "2026-12-16T13:43:49.119385+09:00",
     "main_category": "국제"
   },
   {
@@ -47,6 +47,26 @@
     "source": "중앙일보",
     "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/15/eb775fb7-5f2e-4491-bc8d-2598faa5cf46.jpg",
     "scraped_at": "2026-12-16T10:50:08.209922+09:00",
+    "main_category": "국제"
+  },
+  {
+    "title": "지하에 ‘데이터센터’ 생기자 45도 수돗물 콸콸…日 아파트서 무슨일",
+    "url": "https://www.joongang.co.kr/article/25487994",
+    "date": "2026-12-16",
+    "category": "국제",
+    "source": "중앙일보",
+    "image_url": "",
+    "scraped_at": "2026-12-16T13:43:49.119544+09:00",
+    "main_category": "국제"
+  },
+  {
+    "title": "이창동 감독 ‘가능한 사랑’ 美 아카데미 예비후보 올라",
+    "url": "https://www.joongang.co.kr/article/25487953",
+    "date": "2026-12-16",
+    "category": "국제",
+    "source": "중앙일보",
+    "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/16/d2943513-f056-48d5-a85d-beda535900eb.jpg",
+    "scraped_at": "2026-12-16T13:43:49.119718+09:00",
     "main_category": "국제"
   }
 ]

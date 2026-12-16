@@ -16,7 +16,7 @@
     "category": "국제",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/UP6ZUN44ERP4XERT63GNKZ5BXQ.jpg?auth=390c9e2a642035c29c44b1d6b8c858f41bfacf7d56cd3c7bcb267c3e29652c5f&width=1200&height=630&smart=true",
-    "scraped_at": "2026-12-16T10:49:59.663327+09:00",
+    "scraped_at": "2026-12-16T13:43:22.345829+09:00",
     "main_category": "국제"
   },
   {
@@ -26,7 +26,7 @@
     "category": "국제",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/FXS4HWWLXVBPZICFB2OOHBY6ZY.jpg?auth=2162890ca61fe098432a26efe7d8b5d5d924ac42553b264f72de845027a4f1ca&width=308&height=161&smart=true",
-    "scraped_at": "2026-12-16T10:49:59.663379+09:00",
+    "scraped_at": "2026-12-16T13:43:22.345892+09:00",
     "main_category": "국제"
   },
   {
@@ -47,6 +47,36 @@
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/7SKZKRCGUFFU7KMNWA6ESH5UHU.jpg?auth=833379ddcccf05e3bac8b8653d8ed6d5443558510a0d4fedd5a10877df80d8e1&width=536&height=281&smart=true",
     "scraped_at": "2026-12-16T10:49:59.663465+09:00",
+    "main_category": "국제"
+  },
+  {
+    "title": "싱가포르·인도 언론 \"인종 비하 발언에도 장관 임명\"",
+    "url": "https://www.chosun.com/international/international_general/2026/12/16/X7R7HQBBEBCJVPOVRCRYNXY2RU/",
+    "date": "2026-12-16",
+    "category": "국제",
+    "source": "조선일보",
+    "image_url": "https://www.chosun.com/resizer/v2/S7D3IJM5MRHYZDCQR2WPB6VAV4.png?auth=4e97b0cdf2f13cc9dd20cfdd61f99490caf11358bc8a9230a3868256fb5c4434&width=1200&height=630&focal=893,529",
+    "scraped_at": "2026-12-16T13:43:22.345781+09:00",
+    "main_category": "국제"
+  },
+  {
+    "title": "야스쿠니 'A급 전범' 합사의 배후신사 아닌 옛 日군인들이었다",
+    "url": "https://www.chosun.com/international/international_general/2026/12/16/ICHWEVS24ZHMDJSSP5SDPY6GSY/",
+    "date": "2026-12-16",
+    "category": "국제",
+    "source": "조선일보",
+    "image_url": "https://www.chosun.com/resizer/v2/HFTGCN3CHEYGCMZVGA4TCZRUGE.jpg?auth=d299e6a6f52f0f205a9ceb83a63f2246b60820a4dcec4d6ddd268367690e9dcb&width=600&height=315&smart=true",
+    "scraped_at": "2026-12-16T13:43:22.345864+09:00",
+    "main_category": "국제"
+  },
+  {
+    "title": "닻 올린 '포스트 네타냐후' 시대이스라엘 현지 분위기는 어떨까",
+    "url": "https://www.chosun.com/international/international_general/2026/12/16/HHOTPB2SDJE7HNY5UEQJ26I5GE/",
+    "date": "2026-12-16",
+    "category": "국제",
+    "source": "조선일보",
+    "image_url": "https://www.chosun.com/resizer/v2/M5YBQ77G6FK7XHDWA5FIDWX3E4.jpg?auth=b4df7f4041850a407dcd53ace5c6b5d7a4573f46f762723df51f430ed7fd8b69&width=1200&height=630&smart=true",
+    "scraped_at": "2026-12-16T13:43:22.345919+09:00",
     "main_category": "국제"
   }
 ]

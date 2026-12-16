@@ -5,8 +5,8 @@
     "date": "2026-12-16",
     "category": "스포츠",
     "source": "중앙일보",
-    "scraped_at": "2026-12-16T10:46:57.488193+09:00",
-    "image_url": "",
+    "scraped_at": "2026-12-16T13:40:15.906874+09:00",
+    "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/15/4389890f-2e4a-4682-9fc7-740ce2697227.jpg",
     "main_category": "스포츠"
   },
   {
@@ -15,7 +15,7 @@
     "date": "2026-12-16",
     "category": "스포츠",
     "source": "중앙일보",
-    "scraped_at": "2026-12-16T10:46:57.488337+09:00",
+    "scraped_at": "2026-12-16T13:40:15.906974+09:00",
     "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/15/d8f7a525-f458-4926-b7f7-d386a2105b31.jpg",
     "main_category": "스포츠"
   },
@@ -25,8 +25,8 @@
     "date": "2026-12-16",
     "category": "스포츠",
     "source": "중앙일보",
-    "scraped_at": "2026-12-16T10:46:57.488494+09:00",
-    "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/16/256537d6-847e-42a1-a5ef-1e2018eb618a.jpg",
+    "scraped_at": "2026-12-16T13:40:15.907081+09:00",
+    "image_url": "",
     "main_category": "스포츠"
   },
   {
@@ -45,8 +45,18 @@
     "date": "2026-12-16",
     "category": "스포츠",
     "source": "중앙일보",
-    "scraped_at": "2026-12-16T10:46:57.488887+09:00",
+    "scraped_at": "2026-12-16T13:40:15.907360+09:00",
     "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/16/f9374abd-d698-475c-a504-9080afbacc61.jpg",
+    "main_category": "스포츠"
+  },
+  {
+    "title": "잘 키운 허인서, 잘 데려온 강백호…한화, 육성도 투자도 황금빛 결실",
+    "url": "https://www.joongang.co.kr/article/25487978",
+    "date": "2026-12-16",
+    "category": "스포츠",
+    "source": "중앙일보",
+    "scraped_at": "2026-12-16T13:40:15.907205+09:00",
+    "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/16/719faa7e-8937-417b-8f38-37038b3a987a.jpg",
     "main_category": "스포츠"
   }
 ]
