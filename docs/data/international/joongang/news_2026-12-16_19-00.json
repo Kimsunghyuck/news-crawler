@@ -5,8 +5,8 @@
     "date": "2026-12-17",
     "category": "국제",
     "source": "중앙일보",
-    "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/16/dac4e68e-cb3b-4149-9871-63660529ed6e.jpg",
-    "scraped_at": "2026-12-17T01:33:17.821326+09:00",
+    "image_url": "",
+    "scraped_at": "2026-12-17T04:50:59.379531+09:00",
     "main_category": "국제"
   },
   {
@@ -16,7 +16,7 @@
     "category": "국제",
     "source": "중앙일보",
     "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/16/d2943513-f056-48d5-a85d-beda535900eb.jpg",
-    "scraped_at": "2026-12-17T01:33:17.821460+09:00",
+    "scraped_at": "2026-12-17T04:50:59.379649+09:00",
     "main_category": "국제"
   },
   {
@@ -26,7 +26,7 @@
     "category": "국제",
     "source": "중앙일보",
     "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/16/b088a550-8a82-46d3-8420-ae1b315cd13e.jpg",
-    "scraped_at": "2026-12-17T01:33:17.821081+09:00",
+    "scraped_at": "2026-12-17T04:50:59.379222+09:00",
     "main_category": "국제"
   },
   {
@@ -36,7 +36,7 @@
     "category": "국제",
     "source": "중앙일보",
     "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/17/e245e0ce-2ea1-4c02-b227-9273aea29e5c.jpg",
-    "scraped_at": "2026-12-17T01:33:17.821203+09:00",
+    "scraped_at": "2026-12-17T04:50:59.379323+09:00",
     "main_category": "국제"
   },
   {
@@ -47,6 +47,16 @@
     "source": "중앙일보",
     "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/16/5e2b3908-1c6a-4b4d-ae65-7c2390236c74.jpg",
     "scraped_at": "2026-12-17T01:33:17.821608+09:00",
+    "main_category": "국제"
+  },
+  {
+    "title": "채혈 한 번으로 수십종 암 찾는다…美 FDA 첫 승인",
+    "url": "https://www.joongang.co.kr/article/25488299",
+    "date": "2026-12-17",
+    "category": "국제",
+    "source": "중앙일보",
+    "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/17/b2a5f03a-d4e7-4bb6-893a-279c60cbc776.jpg",
+    "scraped_at": "2026-12-17T04:50:59.379424+09:00",
     "main_category": "국제"
   },
   {
