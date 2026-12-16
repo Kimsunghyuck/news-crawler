@@ -10,13 +10,13 @@
     "main_category": "사회"
   },
   {
-    "title": "'탄핵 찬성' 대학 시국선언마다항상 등장하는 얼굴들, 정체는?",
+    "title": "'탄핵 찬성' 대학 시국선언에 항상 있는 얼굴, 정체는?",
     "url": "https://www.chosun.com/national/national_general/2026/12/16/LNGCKQJGGJHODGLBIY7AGE7Q3I/",
     "date": "2026-12-16",
     "category": "사회",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/GWGDRMGRNZOFFB4XHVSTK5PJBM.JPG?auth=9bc71fea2befad3f9c7a820f69fa069083fcfa436a657b4a8ab5634444067d86&width=1200&height=630&focal=940,1897",
-    "scraped_at": "2026-12-16T20:21:10.383243+09:00",
+    "scraped_at": "2026-12-17T01:32:36.644015+09:00",
     "main_category": "사회"
   },
   {
@@ -26,7 +26,7 @@
     "category": "사회",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/MZRGEYZQMZQTSOJYMQYDQMBZGU.jpg?auth=594da49b9f4f8c30d1c14679c13c2a981a48f8609dbb53627ca5ae0e0594a913&width=1200&height=630&smart=true",
-    "scraped_at": "2026-12-16T20:21:10.383278+09:00",
+    "scraped_at": "2026-12-17T01:32:36.644064+09:00",
     "main_category": "사회"
   },
   {
@@ -37,6 +37,26 @@
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/KZMJZCF7WJNZDGEXORNLMLRFGI.JPG?auth=dbc72ec11509701d4659d65417a42c8aee07d22d794c37fbadbcdb4ccfe7e444&width=1200&height=630&smart=true",
     "scraped_at": "2026-12-16T20:21:10.383307+09:00",
+    "main_category": "사회"
+  },
+  {
+    "title": "대전서 불법 체류자 2명 구속마약 밀수·투약 혐의",
+    "url": "https://www.chosun.com/national/incident/2026/12/16/FS2IQKHGUNHKVARJP4H6GEUHBQ/",
+    "date": "2026-12-16",
+    "category": "사회",
+    "source": "조선일보",
+    "image_url": "https://www.chosun.com/resizer/v2/35U733NO4FNV7ERZ22QAUFBHLM.jpg?auth=5b8fbcaf63d9017bf4b8f4ceb15f40597fa4a00f674ad42b035309a97df0898f&width=1200&height=630&smart=true",
+    "scraped_at": "2026-12-17T01:32:36.644104+09:00",
+    "main_category": "사회"
+  },
+  {
+    "title": "\"아들에 생각하고 말하겠습니다\"말 한마디에 각서까지 쓴 엄마 사연",
+    "url": "https://www.chosun.com/national/incident/2026/12/16/XMLI25LD5FBC5JJREI5647DKUQ/",
+    "date": "2026-12-16",
+    "category": "사회",
+    "source": "조선일보",
+    "image_url": "https://www.chosun.com/resizer/v2/HFRWCZJXMJRGIY3EMVRDONJTGM.jpg?auth=4f726db6f50659e1bea45ced083c54a5fceecdf1ad05ac1e76e5dd9ba485a18a&width=1200&height=630&smart=true",
+    "scraped_at": "2026-12-17T01:32:36.644144+09:00",
     "main_category": "사회"
   }
 ]

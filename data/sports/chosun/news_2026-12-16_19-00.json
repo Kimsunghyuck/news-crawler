@@ -1,11 +1,11 @@
 [
   {
-    "title": "모리야스, 유럽 클럽 감독 될까… 英 2부 왓퍼드 부임설",
+    "title": "모리야스, 유럽 클럽 감독 될까英 2부 왓퍼드 부임설",
     "url": "https://www.chosun.com/sports/world-football/2026/12/16/EBYEQKXFS5GFHPV45G6PTNVORU/",
     "date": "2026-12-16",
     "category": "스포츠",
     "source": "조선일보",
-    "scraped_at": "2026-12-16T20:20:02.714213+09:00",
+    "scraped_at": "2026-12-17T01:31:48.366427+09:00",
     "image_url": "https://www.chosun.com/resizer/v2/MYYDIZTBMI2DSNRXGVTDIMJZME.gif?auth=d4f0af14feef98af7fd4eb7b6a86ebd7390678eb37e9471491796d748b3933ae&width=800&height=420&smart=true",
     "main_category": "스포츠"
   },
@@ -15,7 +15,7 @@
     "date": "2026-12-16",
     "category": "스포츠",
     "source": "조선일보",
-    "scraped_at": "2026-12-16T20:20:02.714240+09:00",
+    "scraped_at": "2026-12-17T01:31:48.366414+09:00",
     "image_url": "https://www.chosun.com/resizer/v2/MM4GIYJRGIZTQMLDGQ3DAMLCME.jpg?auth=dfaae8edd779fda9d0a28665194a6480f1ff0b3078790c1cddf6fcbeac18ea39&width=700&height=367&focal=347,203",
     "main_category": "스포츠"
   },
@@ -35,8 +35,18 @@
     "date": "2026-12-16",
     "category": "스포츠",
     "source": "조선일보",
-    "scraped_at": "2026-12-16T20:20:02.714264+09:00",
+    "scraped_at": "2026-12-17T01:31:48.366436+09:00",
     "image_url": "https://www.chosun.com/resizer/v2/KDC3DMEISZEDBKQNL2KFE76IWU.jpg?auth=aca76c2f64d62b6231516094953d35659aed163f189136c7937b28b990b5744f&width=658&height=345&focal=327,348",
+    "main_category": "스포츠"
+  },
+  {
+    "title": "KCC, 선두 정관장 잡고 전 구단 상대 승리",
+    "url": "https://www.chosun.com/sports/basketball/2026/12/16/VI5SNWAS35DGTMWIYWKZ3OGSWU/",
+    "date": "2026-12-16",
+    "category": "스포츠",
+    "source": "조선일보",
+    "scraped_at": "2026-12-17T01:31:48.366388+09:00",
+    "image_url": "https://www.chosun.com/resizer/v2/TBBPKTGXGFEVDM67RRBKUEE7B4.jpg?auth=6ea5b8a9cf222c2bcc273db898ba09859c96620cbbc915a7ecc04559a9f9639d&width=1200&height=630&smart=true",
     "main_category": "스포츠"
   }
 ]
