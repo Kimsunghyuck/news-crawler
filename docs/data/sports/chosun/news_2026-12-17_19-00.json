@@ -15,7 +15,7 @@
     "date": "2026-12-17",
     "category": "스포츠",
     "source": "조선일보",
-    "scraped_at": "2026-12-17T21:10:08.552519+09:00",
+    "scraped_at": "2026-12-18T01:19:13.789693+09:00",
     "image_url": "https://www.chosun.com/resizer/v2/DBVJSHHDAVFSPHZJ64TWGROZHU.jpg?auth=9a6fe92a5f10dfd1569f2fbf2b1459e67933b08cd30800476d778fff39895fc7&width=1200&height=630&smart=true",
     "main_category": "스포츠"
   },
@@ -25,7 +25,7 @@
     "date": "2026-12-17",
     "category": "스포츠",
     "source": "조선일보",
-    "scraped_at": "2026-12-17T21:10:08.552534+09:00",
+    "scraped_at": "2026-12-18T01:19:13.789706+09:00",
     "image_url": "https://www.chosun.com/resizer/v2/P6HHH6EA6VHAJLEOX7TZVYQ5LY.jpg?auth=57b872157713d2534e6435864899efc65b1c193997b8da28a8a8daa6ff0ed518&width=623&height=327&smart=true",
     "main_category": "스포츠"
   },
@@ -35,7 +35,7 @@
     "date": "2026-12-17",
     "category": "스포츠",
     "source": "조선일보",
-    "scraped_at": "2026-12-17T21:10:08.552544+09:00",
+    "scraped_at": "2026-12-18T01:19:13.789713+09:00",
     "image_url": "https://www.chosun.com/resizer/v2/TWGT7JJ6VREQ5DATYVQRDJNNIM.jpg?auth=b3f034ca47b216012b096768a720306e3bb23eab13acbe4b24da65bc2b753171&width=1200&height=630&smart=true",
     "main_category": "스포츠"
   },
@@ -45,8 +45,18 @@
     "date": "2026-12-17",
     "category": "스포츠",
     "source": "조선일보",
-    "scraped_at": "2026-12-17T21:10:08.552553+09:00",
+    "scraped_at": "2026-12-18T01:19:13.789720+09:00",
     "image_url": "https://www.chosun.com/resizer/v2/MZTGCMRQG43TGMTCGU3GGNLGGQ.jpg?auth=4887b4ed5eb62278bb8fa729fd83787a1a8bc992b3d6ef203708424ece983bdd&width=700&height=367&smart=true",
+    "main_category": "스포츠"
+  },
+  {
+    "title": "'장애인 노르딕 스키' 김윤지, 크로스컨트리 월드컵 1위",
+    "url": "https://www.chosun.com/sports/sports_general/2026/12/17/MPUXQ7TZA5HV5AC6BJLHIGG47Y/",
+    "date": "2026-12-17",
+    "category": "스포츠",
+    "source": "조선일보",
+    "scraped_at": "2026-12-18T01:19:13.789668+09:00",
+    "image_url": "https://www.chosun.com/resizer/v2/HYWPRMEMPBD7TH37VADFBB5N6Y.jpg?auth=6e152352cbf68b84a6b7734138f0b3169506bb6ac707f738eafdc5d20815a4c8&width=1200&height=630&smart=true",
     "main_category": "스포츠"
   }
 ]
