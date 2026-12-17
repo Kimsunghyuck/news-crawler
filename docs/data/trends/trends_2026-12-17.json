@@ -1,13 +1,220 @@
 {
   "date": "2026-12-17",
-  "generated_at": "2026-12-17T14:07:18.787530+09:00",
-  "daily_top_keywords": [],
+  "generated_at": "2026-12-17T21:14:55.801973+09:00",
+  "daily_top_keywords": [
+    {
+      "word": "청년",
+      "count": 5
+    },
+    {
+      "word": "만에",
+      "count": 4
+    },
+    {
+      "word": "탄핵",
+      "count": 4
+    },
+    {
+      "word": "회피",
+      "count": 3
+    },
+    {
+      "word": "연장",
+      "count": 2
+    },
+    {
+      "word": "여성",
+      "count": 2
+    },
+    {
+      "word": "연속",
+      "count": 2
+    },
+    {
+      "word": "트럼프",
+      "count": 2
+    },
+    {
+      "word": "새긴",
+      "count": 2
+    },
+    {
+      "word": "억원",
+      "count": 2
+    },
+    {
+      "word": "기업",
+      "count": 2
+    },
+    {
+      "word": "소송",
+      "count": 2
+    },
+    {
+      "word": "엔비디아",
+      "count": 2
+    },
+    {
+      "word": "트럭째",
+      "count": 2
+    },
+    {
+      "word": "추격전",
+      "count": 2
+    },
+    {
+      "word": "호주",
+      "count": 2
+    },
+    {
+      "word": "한국",
+      "count": 2
+    },
+    {
+      "word": "반대",
+      "count": 2
+    },
+    {
+      "word": "호날두",
+      "count": 2
+    },
+    {
+      "word": "골까지",
+      "count": 2
+    }
+  ],
   "category_keywords": {
-    "politics": [],
-    "sports": [],
-    "economy": [],
-    "society": [],
-    "international": [],
-    "culture": []
+    "politics": [
+      {
+        "word": "탄핵",
+        "count": 3
+      },
+      {
+        "word": "청년",
+        "count": 3
+      },
+      {
+        "word": "지시",
+        "count": 2
+      },
+      {
+        "word": "간담회",
+        "count": 2
+      },
+      {
+        "word": "회피",
+        "count": 2
+      }
+    ],
+    "sports": [
+      {
+        "word": "호날두",
+        "count": 2
+      },
+      {
+        "word": "골까지",
+        "count": 2
+      },
+      {
+        "word": "연속",
+        "count": 1
+      },
+      {
+        "word": "우승뒤",
+        "count": 1
+      },
+      {
+        "word": "고꾸라졌지만",
+        "count": 1
+      }
+    ],
+    "economy": [
+      {
+        "word": "통합",
+        "count": 2
+      },
+      {
+        "word": "대한항공",
+        "count": 2
+      },
+      {
+        "word": "새벽",
+        "count": 1
+      },
+      {
+        "word": "시부터",
+        "count": 1
+      },
+      {
+        "word": "오픈런",
+        "count": 1
+      }
+    ],
+    "society": [
+      {
+        "word": "특검법",
+        "count": 2
+      },
+      {
+        "word": "헌법소원",
+        "count": 2
+      },
+      {
+        "word": "탄핵소추",
+        "count": 1
+      },
+      {
+        "word": "헌재",
+        "count": 1
+      },
+      {
+        "word": "평의",
+        "count": 1
+      }
+    ],
+    "international": [
+      {
+        "word": "연장",
+        "count": 2
+      },
+      {
+        "word": "트럼프",
+        "count": 2
+      },
+      {
+        "word": "억원",
+        "count": 2
+      },
+      {
+        "word": "엔비디아",
+        "count": 2
+      },
+      {
+        "word": "트럭째",
+        "count": 2
+      }
+    ],
+    "culture": [
+      {
+        "word": "청년",
+        "count": 2
+      },
+      {
+        "word": "한류는",
+        "count": 1
+      },
+      {
+        "word": "정부가",
+        "count": 1
+      },
+      {
+        "word": "만든",
+        "count": 1
+      },
+      {
+        "word": "파친코",
+        "count": 1
+      }
+    ]
   }
 }
