@@ -5,7 +5,7 @@
     "date": "2026-12-18",
     "category": "경제",
     "source": "동아일보",
-    "scraped_at": "2026-12-18T20:50:11.193319+09:00",
+    "scraped_at": "2026-12-19T01:05:29.656881+09:00",
     "main_category": "경제",
     "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/18/135228567.2.jpg"
   },
@@ -15,7 +15,7 @@
     "date": "2026-12-18",
     "category": "경제",
     "source": "동아일보",
-    "scraped_at": "2026-12-18T20:50:11.193344+09:00",
+    "scraped_at": "2026-12-19T01:05:29.656910+09:00",
     "main_category": "경제",
     "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/18/135228278.1.jpg"
   },
@@ -25,7 +25,7 @@
     "date": "2026-12-18",
     "category": "경제",
     "source": "동아일보",
-    "scraped_at": "2026-12-18T20:50:11.193352+09:00",
+    "scraped_at": "2026-12-19T01:05:29.656920+09:00",
     "main_category": "경제",
     "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/18/135227988.1.jpg"
   },
@@ -45,8 +45,18 @@
     "date": "2026-12-17",
     "category": "경제",
     "source": "동아일보",
-    "scraped_at": "2026-12-18T20:50:11.193375+09:00",
+    "scraped_at": "2026-12-19T01:05:29.656931+09:00",
     "main_category": "경제",
     "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/17/135220116.1.jpg"
+  },
+  {
+    "title": "4차 산업혁명 시대‘아차, 떨어뜨렸네’ 부품 옮기던 현대차 로봇, 다시 줍더니…",
+    "url": "https://www.donga.com/news/Economy/article/all/20261217/135219951/1",
+    "date": "2026-12-17",
+    "category": "경제",
+    "source": "동아일보",
+    "scraped_at": "2026-12-19T01:05:29.656948+09:00",
+    "main_category": "경제",
+    "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/17/135220239.1.jpg"
   }
 ]

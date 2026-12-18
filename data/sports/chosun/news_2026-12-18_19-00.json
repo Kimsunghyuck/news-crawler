@@ -15,7 +15,7 @@
     "date": "2026-12-18",
     "category": "스포츠",
     "source": "조선일보",
-    "scraped_at": "2026-12-18T20:49:51.176769+09:00",
+    "scraped_at": "2026-12-19T01:04:43.721129+09:00",
     "image_url": "https://www.chosun.com/resizer/v2/6IEVQQNCXVMJHDURNABKHYU35Q.jpg?auth=183c481aa0cbb56abc9de3cf97f7076bd695fef1a124e3cbce237164bd0ebac9&width=1200&height=630&focal=1096,1239",
     "main_category": "스포츠"
   },
@@ -25,8 +25,18 @@
     "date": "2026-12-18",
     "category": "스포츠",
     "source": "조선일보",
-    "scraped_at": "2026-12-18T20:49:51.176783+09:00",
+    "scraped_at": "2026-12-19T01:04:43.721144+09:00",
     "image_url": "https://www.chosun.com/resizer/v2/MM3WKMRVG42DGYTEMM3TCOJVMQ.jpg?auth=bd0fc1c036dc4b4564738c8715959ce081232613d05d4e04766984baca2f1b42&width=650&height=341&smart=true",
+    "main_category": "스포츠"
+  },
+  {
+    "title": "이정현, 3점슛 성공률 70%… 삼성은 5연패 수렁",
+    "url": "https://www.chosun.com/sports/basketball/2026/12/18/OYG7XCZA7FB2HIMJUIV2A44Q44/",
+    "date": "2026-12-18",
+    "category": "스포츠",
+    "source": "조선일보",
+    "scraped_at": "2026-12-19T01:04:43.721099+09:00",
+    "image_url": "https://www.chosun.com/resizer/v2/YSFTWWBD55H3RB6IHOEIS5UYAI.jpg?auth=7072a54d0ea079ef21f25647757b61674510c10cd788b7cebbf64ce087d73508&width=1200&height=630&focal=1287,52",
     "main_category": "스포츠"
   }
 ]

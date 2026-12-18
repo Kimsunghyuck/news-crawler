@@ -1,12 +1,12 @@
 [
   {
-    "title": "\"햄버거로 민주주의 매수\"… 역풍 맞은 與논객의 비판",
+    "title": "고려대 학생총회 햄버거 두고與 \"간식 매수\" \"막걸리 선거\"",
     "url": "https://www.chosun.com/politics/politics_general/2026/12/18/KUVWHDIUUBDGTBKYZPPBKWF6BM/",
     "date": "2026-12-18",
     "category": "정치",
     "source": "조선일보",
-    "image_url": "https://www.chosun.com/resizer/v2/XW3WZARBTVHSTDFWV4JFHVP2TU.jpg?auth=aafeb88ba2470f05150da4acbc3dfde4f09e5091a8d25e860f692a5581cd5b9a&width=1200&height=630&smart=true",
-    "scraped_at": "2026-12-18T20:49:07.047060+09:00",
+    "image_url": "https://www.chosun.com/resizer/v2/MPQB3ZPOMBELZES7NHMRIOOYVU.jpg?auth=97d1ff15f9884625c107446e321e1fe88576c95e319b431a2cf02a3818a2e821&width=1200&height=630&smart=true",
+    "scraped_at": "2026-12-19T01:03:03.650138+09:00",
     "main_category": "정치"
   },
   {
@@ -26,7 +26,7 @@
     "category": "정치",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/HFJU5IXN7ROYZITVCZXFBUZQPQ.jpg?auth=0750526dcea19c4744599488276ce021ba909bf520a41ac6e608f84b4614ffe8&width=1200&height=630&focal=2707,1035",
-    "scraped_at": "2026-12-18T20:49:07.047143+09:00",
+    "scraped_at": "2026-12-19T01:03:03.650206+09:00",
     "main_category": "정치"
   },
   {
@@ -36,7 +36,7 @@
     "category": "정치",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/7R4QDOEDAZHILJ6RNVUQEY6JHA.jpg?auth=29fe5d6554213e37fb5f24a235f3f72cabdf8b1c59f7eac5f3cc476893417d04&width=1200&height=630&focal=2493,1182",
-    "scraped_at": "2026-12-18T20:49:07.047170+09:00",
+    "scraped_at": "2026-12-19T01:03:03.650234+09:00",
     "main_category": "정치"
   },
   {
@@ -47,6 +47,26 @@
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/GQYTKYZUMUZTMYJVMEZDMZRUMY.jpg?auth=d2fe670ad230d901d0b1f1d18baa50931cb1ccfef282452c4b281c383ee5cd01&width=1200&height=630&smart=true",
     "scraped_at": "2026-12-18T20:49:07.047195+09:00",
+    "main_category": "정치"
+  },
+  {
+    "title": "이석연 \"여권, '노무현 팔이' 말 나온 이유 돌아봐야\"",
+    "url": "https://www.chosun.com/politics/assembly/2026/12/18/YZCWBROHKNG2VDYJQRR3DJ3KCI/",
+    "date": "2026-12-18",
+    "category": "정치",
+    "source": "조선일보",
+    "image_url": "https://www.chosun.com/resizer/v2/BXB5GNSU35DWDNN537QPADR474.jpg?auth=d31c5834afa4fda4d3c8631fdce65b4ae715ae366f3239824c2044b33b946bb2&width=1200&height=630&focal=1096,13",
+    "scraped_at": "2026-12-19T01:03:03.650083+09:00",
+    "main_category": "정치"
+  },
+  {
+    "title": "李대통령, 다시 마이애미로 돌아와靑 \"트럼프와 골프회동, 계획 없다\"",
+    "url": "https://www.chosun.com/politics/politics_general/2026/12/18/KNPDQPYUUBC7FMBXVSW2MDK2DE/",
+    "date": "2026-12-18",
+    "category": "정치",
+    "source": "조선일보",
+    "image_url": "https://www.chosun.com/resizer/v2/45BSZP626NGUPC5N73S377AH2I.jpg?auth=44b0b5e1077a14b8578770a4479341442f77a1260df9b1aa3b1ebe40d69522bc&width=1200&height=630&focal=2253,68",
+    "scraped_at": "2026-12-19T01:03:03.650176+09:00",
     "main_category": "정치"
   }
 ]

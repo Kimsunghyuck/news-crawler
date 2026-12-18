@@ -1,12 +1,12 @@
 [
   {
-    "title": "국힘 33%·민주 32%…李정부 출범 후 첫 지지율 역전",
+    "title": "‘국힘 33%-민주 32%’ 李정부 첫 역전…4050 제외 전 연령대 국힘 우위",
     "url": "https://www.donga.com/news/Politics/article/all/20261218/135228638/1",
     "date": "2026-12-18",
     "category": "정치",
     "source": "동아일보",
     "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/18/135228586.1.jpg",
-    "scraped_at": "2026-12-18T20:48:57.749942+09:00",
+    "scraped_at": "2026-12-19T01:02:53.955339+09:00",
     "main_category": "정치"
   },
   {
@@ -16,7 +16,7 @@
     "category": "정치",
     "source": "동아일보",
     "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/18/135223198.1.jpg",
-    "scraped_at": "2026-12-18T20:48:57.750011+09:00",
+    "scraped_at": "2026-12-19T01:02:53.955386+09:00",
     "main_category": "정치"
   },
   {
@@ -26,7 +26,7 @@
     "category": "정치",
     "source": "동아일보",
     "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/18/135228414.1.jpg",
-    "scraped_at": "2026-12-18T20:48:57.750053+09:00",
+    "scraped_at": "2026-12-19T01:02:53.955431+09:00",
     "main_category": "정치"
   },
   {
@@ -47,6 +47,26 @@
     "source": "동아일보",
     "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/18/135228484.1.jpg",
     "scraped_at": "2026-12-18T20:48:57.750137+09:00",
+    "main_category": "정치"
+  },
+  {
+    "title": "MB, ‘트리플 데이’ 만찬서 “이재명 정부에 맞서 총공격 나서달라”",
+    "url": "https://www.donga.com/news/Politics/article/all/20261218/135229007/1",
+    "date": "2026-12-18",
+    "category": "정치",
+    "source": "동아일보",
+    "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/18/135229098.1.jpg",
+    "scraped_at": "2026-12-19T01:02:53.955223+09:00",
+    "main_category": "정치"
+  },
+  {
+    "title": "트럼프 “골프 클럽 가져오셨냐” 물었지만…靑 “정상 라운딩 준비 안 한다”",
+    "url": "https://www.donga.com/news/Politics/article/all/20261218/135228620/1",
+    "date": "2026-12-18",
+    "category": "정치",
+    "source": "동아일보",
+    "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/18/135228625.1.jpg",
+    "scraped_at": "2026-12-19T01:02:53.955291+09:00",
     "main_category": "정치"
   }
 ]

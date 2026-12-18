@@ -6,7 +6,7 @@
     "category": "사회",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/4MOKHWZZQRLVVIGXKAOIWZBDPA.JPG?auth=9dd1c94ac27fc7373b007938b81119dd5fe91cc5d0376e2baba418490934a880&width=1200&height=630&smart=true",
-    "scraped_at": "2026-12-18T20:50:31.976898+09:00",
+    "scraped_at": "2026-12-19T01:05:48.958812+09:00",
     "main_category": "사회"
   },
   {
@@ -16,7 +16,7 @@
     "category": "사회",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/YDGIEEHEQBG3LBHHZ3AKJSWW3M.png?auth=ccac301311dc15e2955acfaed3a73dbecc067077688c6f4eb9a258fca8e3fad6&width=1000&height=525&smart=true",
-    "scraped_at": "2026-12-18T20:50:31.976943+09:00",
+    "scraped_at": "2026-12-19T01:05:48.958862+09:00",
     "main_category": "사회"
   },
   {
@@ -26,7 +26,7 @@
     "category": "사회",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/XATF5CGA6NGRZAOKSQAJTTVSNY.jpg?auth=8714faecb343ad3a3979eaa3b842356d477842098abd68c7972b5ed2d1375e9c&width=1200&height=630&smart=true",
-    "scraped_at": "2026-12-18T20:50:31.976976+09:00",
+    "scraped_at": "2026-12-19T01:05:48.958897+09:00",
     "main_category": "사회"
   },
   {
@@ -47,6 +47,26 @@
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/D4JIAEKOYBGJ5IDPYGCM4SH4JA.JPG?auth=08fb0c90bf695cc689d2a238b90b0ea72983dbed7e2988d13766a827356343c1&width=1200&height=630&smart=true",
     "scraped_at": "2026-12-18T20:50:31.977029+09:00",
+    "main_category": "사회"
+  },
+  {
+    "title": "김지용 중수청장, 첫 회의 소집\"책임수사제 확립 논의\"",
+    "url": "https://www.chosun.com/national/court_law/2026/12/18/7HQA2MSIWZCPLAOTFFARVSZDXE/",
+    "date": "2026-12-18",
+    "category": "사회",
+    "source": "조선일보",
+    "image_url": "https://www.chosun.com/resizer/v2/GBTGGMZYMU4GIYLCGQZTCYRVGU.jpg?auth=a1f8f0b33c1ab01178acaf1cfe57771013683bf2c326ea7457f1700c8d9331e8&width=1200&height=630&smart=true",
+    "scraped_at": "2026-12-19T01:05:48.958926+09:00",
+    "main_category": "사회"
+  },
+  {
+    "title": "경희대 재학생·졸업생 정보 유출학교는 알고도 일주일 후에 알렸다",
+    "url": "https://www.chosun.com/national/incident/2026/12/18/BGCZBOJ3TZFUPLWXYZV3D3AF7M/",
+    "date": "2026-12-18",
+    "category": "사회",
+    "source": "조선일보",
+    "image_url": "https://www.chosun.com/resizer/v2/MYYDKYLDMQYTCN3GGI2GMMTDHE.jpg?auth=4113da5713d270d88d6eae6613b6704e407964d5f09c32fe00bf56c48bbf87df&width=720&height=378&smart=true",
+    "scraped_at": "2026-12-19T01:05:48.958952+09:00",
     "main_category": "사회"
   }
 ]
