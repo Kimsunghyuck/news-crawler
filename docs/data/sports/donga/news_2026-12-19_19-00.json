@@ -6,7 +6,7 @@
     "category": "스포츠",
     "source": "동아일보",
     "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/19/135230350.1.jpg",
-    "scraped_at": "2026-12-19T20:17:03.594676+09:00",
+    "scraped_at": "2026-12-20T00:23:25.388788+09:00",
     "main_category": "스포츠"
   },
   {
@@ -16,7 +16,7 @@
     "category": "스포츠",
     "source": "동아일보",
     "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/19/135230212.1.jpg",
-    "scraped_at": "2026-12-19T20:17:03.594734+09:00",
+    "scraped_at": "2026-12-20T00:23:25.388831+09:00",
     "main_category": "스포츠"
   },
   {
@@ -26,7 +26,7 @@
     "category": "스포츠",
     "source": "동아일보",
     "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/19/135228393.1.jpg",
-    "scraped_at": "2026-12-19T20:17:03.594772+09:00",
+    "scraped_at": "2026-12-20T00:23:25.388879+09:00",
     "main_category": "스포츠"
   },
   {
@@ -36,7 +36,7 @@
     "category": "스포츠",
     "source": "동아일보",
     "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/19/135229297.1.jpg",
-    "scraped_at": "2026-12-19T20:17:03.594813+09:00",
+    "scraped_at": "2026-12-20T00:23:25.388921+09:00",
     "main_category": "스포츠"
   },
   {
@@ -47,6 +47,16 @@
     "source": "동아일보",
     "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/19/135229845.1.jpg",
     "scraped_at": "2026-12-19T20:17:03.594853+09:00",
+    "main_category": "스포츠"
+  },
+  {
+    "title": "쇼트트랙 김길리, 회장배 3000m 우승…최민정과는 계주 은메달 합작",
+    "url": "https://www.donga.com/news/Sports/article/all/20261219/135230416/1",
+    "date": "2026-12-19",
+    "category": "스포츠",
+    "source": "동아일보",
+    "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/19/135230417.1.jpg",
+    "scraped_at": "2026-12-20T00:23:25.388730+09:00",
     "main_category": "스포츠"
   }
 ]

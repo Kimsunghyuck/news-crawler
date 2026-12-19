@@ -6,7 +6,7 @@
     "category": "정치",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/HUL2IDJYMJKCTFPG55QEU7M6CI.jpg?auth=857fdc0bbf904284a9f7207404a974678ea780189b92172690f0f4eeae2dce80&width=1200&height=630&focal=2465,1667",
-    "scraped_at": "2026-12-19T20:16:23.851411+09:00",
+    "scraped_at": "2026-12-20T00:21:55.629646+09:00",
     "main_category": "정치"
   },
   {
@@ -16,7 +16,7 @@
     "category": "정치",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/33COLS6B2FOV5PLUXNRFZ23QJY.jpg?auth=5d52660d980d591d9d12328b0fe4ac63aa9cb2f7ca2a451044c2094430ec29cb&width=1200&height=630&focal=2921,2298",
-    "scraped_at": "2026-12-19T20:16:23.851476+09:00",
+    "scraped_at": "2026-12-20T00:21:55.629732+09:00",
     "main_category": "정치"
   },
   {
@@ -46,7 +46,27 @@
     "category": "정치",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/UKVW57LNFBECBDVO75RWFFJHR4.jpg?auth=2bd2a40d66f314cbdc91497ff2ca80d6fb1bcd6a63e40d5d4af16111f4972dd5&width=1200&height=630&smart=true",
-    "scraped_at": "2026-12-19T20:16:23.851564+09:00",
+    "scraped_at": "2026-12-20T00:21:55.629788+09:00",
+    "main_category": "정치"
+  },
+  {
+    "title": "골프광 트럼프 맞춤형 선물李, 황금빛 드라이버 건넸다",
+    "url": "https://www.chosun.com/politics/politics_general/2026/12/19/U5F67N2MXFABNNUPOYA3WOU3YQ/",
+    "date": "2026-12-19",
+    "category": "정치",
+    "source": "조선일보",
+    "image_url": "https://www.chosun.com/resizer/v2/VAKTKPV2XFEPDLWHRHGD5XD5VE.jpg?auth=66ebb489f7689f03708138a99f6c5d221bacb4c0c32569af92b497726440996d&width=1200&height=630&smart=true",
+    "scraped_at": "2026-12-20T00:21:55.629695+09:00",
+    "main_category": "정치"
+  },
+  {
+    "title": "허위 이력 '파묘' 차단인가…한준호 페북·인스타 비공개",
+    "url": "https://www.chosun.com/politics/politics_general/2026/12/19/HCDLZS36ZBFSLLF2KB66X5UFXE/",
+    "date": "2026-12-19",
+    "category": "정치",
+    "source": "조선일보",
+    "image_url": "https://www.chosun.com/resizer/v2/MUZDKYJRGBSDOY3DGQ4TKOBRMU.jpg?auth=859d3bef356c0b2e56e8f53361da609c163f4bccfd9ebb02b8a3d34452fca58d&width=1200&height=630&smart=true",
+    "scraped_at": "2026-12-20T00:21:55.629762+09:00",
     "main_category": "정치"
   }
 ]
