@@ -1,13 +1,220 @@
 {
   "date": "2026-12-20",
-  "generated_at": "2026-12-20T13:08:54.131158+09:00",
-  "daily_top_keywords": [],
+  "generated_at": "2026-12-20T20:28:59.411804+09:00",
+  "daily_top_keywords": [
+    {
+      "word": "억원",
+      "count": 4
+    },
+    {
+      "word": "계약",
+      "count": 4
+    },
+    {
+      "word": "탄핵",
+      "count": 4
+    },
+    {
+      "word": "이전",
+      "count": 4
+    },
+    {
+      "word": "우승",
+      "count": 3
+    },
+    {
+      "word": "외야수",
+      "count": 3
+    },
+    {
+      "word": "당정",
+      "count": 3
+    },
+    {
+      "word": "연장",
+      "count": 3
+    },
+    {
+      "word": "이렇게",
+      "count": 3
+    },
+    {
+      "word": "올림픽",
+      "count": 2
+    },
+    {
+      "word": "김호령",
+      "count": 2
+    },
+    {
+      "word": "키움",
+      "count": 2
+    },
+    {
+      "word": "막을",
+      "count": 2
+    },
+    {
+      "word": "보수",
+      "count": 2
+    },
+    {
+      "word": "탄식",
+      "count": 2
+    },
+    {
+      "word": "정년",
+      "count": 2
+    },
+    {
+      "word": "보너스",
+      "count": 2
+    },
+    {
+      "word": "아냐",
+      "count": 2
+    },
+    {
+      "word": "지원",
+      "count": 2
+    },
+    {
+      "word": "연속",
+      "count": 2
+    }
+  ],
   "category_keywords": {
-    "politics": [],
-    "sports": [],
-    "economy": [],
-    "society": [],
-    "international": [],
-    "culture": []
+    "politics": [
+      {
+        "word": "탄핵",
+        "count": 4
+      },
+      {
+        "word": "이전",
+        "count": 4
+      },
+      {
+        "word": "당정",
+        "count": 3
+      },
+      {
+        "word": "막을",
+        "count": 2
+      },
+      {
+        "word": "보너스",
+        "count": 2
+      }
+    ],
+    "sports": [
+      {
+        "word": "억원",
+        "count": 4
+      },
+      {
+        "word": "우승",
+        "count": 3
+      },
+      {
+        "word": "외야수",
+        "count": 3
+      },
+      {
+        "word": "계약",
+        "count": 3
+      },
+      {
+        "word": "올림픽",
+        "count": 2
+      }
+    ],
+    "economy": [
+      {
+        "word": "깨진",
+        "count": 1
+      },
+      {
+        "word": "화면",
+        "count": 1
+      },
+      {
+        "word": "테이프",
+        "count": 1
+      },
+      {
+        "word": "감고",
+        "count": 1
+      },
+      {
+        "word": "버틴다",
+        "count": 1
+      }
+    ],
+    "society": [
+      {
+        "word": "만명",
+        "count": 2
+      },
+      {
+        "word": "어린",
+        "count": 1
+      },
+      {
+        "word": "살더니",
+        "count": 1
+      },
+      {
+        "word": "정신",
+        "count": 1
+      },
+      {
+        "word": "나갔다",
+        "count": 1
+      }
+    ],
+    "international": [
+      {
+        "word": "한국계",
+        "count": 2
+      },
+      {
+        "word": "아시아계",
+        "count": 2
+      },
+      {
+        "word": "사람",
+        "count": 2
+      },
+      {
+        "word": "유엔",
+        "count": 2
+      },
+      {
+        "word": "사무총장",
+        "count": 2
+      }
+    ],
+    "culture": [
+      {
+        "word": "최초",
+        "count": 2
+      },
+      {
+        "word": "유럽",
+        "count": 1
+      },
+      {
+        "word": "여행",
+        "count": 1
+      },
+      {
+        "word": "도쿄",
+        "count": 1
+      },
+      {
+        "word": "고종",
+        "count": 1
+      }
+    ]
   }
 }
