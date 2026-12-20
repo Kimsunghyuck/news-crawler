@@ -5,7 +5,7 @@
     "date": "2026-12-20",
     "category": "경제",
     "source": "동아일보",
-    "scraped_at": "2026-12-20T20:27:06.602597+09:00",
+    "scraped_at": "2026-12-21T00:34:37.030694+09:00",
     "main_category": "경제",
     "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/20/135234670.1.jpg"
   },
@@ -15,7 +15,7 @@
     "date": "2026-12-20",
     "category": "경제",
     "source": "동아일보",
-    "scraped_at": "2026-12-20T20:27:06.602622+09:00",
+    "scraped_at": "2026-12-21T00:34:37.030703+09:00",
     "main_category": "경제",
     "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/20/135234652.1.jpg"
   },
@@ -48,5 +48,35 @@
     "scraped_at": "2026-12-20T20:27:06.602651+09:00",
     "main_category": "경제",
     "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/20/135233969.1.jpg"
+  },
+  {
+    "title": "“돈 없다” “자녀 고2라 못 나가” 세입자 울고불고…집주인 “나도 힘들어”",
+    "url": "https://www.donga.com/news/Economy/article/all/20261220/135235130/1",
+    "date": "2026-12-20",
+    "category": "경제",
+    "source": "동아일보",
+    "scraped_at": "2026-12-21T00:34:37.030641+09:00",
+    "main_category": "경제",
+    "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/20/135235131.1.jpg"
+  },
+  {
+    "title": "부산저축은행 부실자산 매각 성공…14년만에 2132억원 회수",
+    "url": "https://www.donga.com/news/Economy/article/all/20261220/135234654/1",
+    "date": "2026-12-20",
+    "category": "경제",
+    "source": "동아일보",
+    "scraped_at": "2026-12-21T00:34:37.030672+09:00",
+    "main_category": "경제",
+    "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/20/135235096.1.jpeg"
+  },
+  {
+    "title": "한수원 임직원 1만7000명 개인정보 유출…7명은 개인 전화번호도",
+    "url": "https://www.donga.com/news/Economy/article/all/20261220/135233968/1",
+    "date": "2026-12-20",
+    "category": "경제",
+    "source": "동아일보",
+    "scraped_at": "2026-12-21T00:34:37.030680+09:00",
+    "main_category": "경제",
+    "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/20/135234729.1.jpg"
   }
 ]
