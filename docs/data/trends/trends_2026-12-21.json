@@ -1,13 +1,220 @@
 {
   "date": "2026-12-21",
-  "generated_at": "2026-12-21T13:41:13.322969+09:00",
-  "daily_top_keywords": [],
+  "generated_at": "2026-12-21T22:57:07.341618+09:00",
+  "daily_top_keywords": [
+    {
+      "word": "탄핵",
+      "count": 4
+    },
+    {
+      "word": "계엄",
+      "count": 3
+    },
+    {
+      "word": "지도부",
+      "count": 3
+    },
+    {
+      "word": "억원",
+      "count": 2
+    },
+    {
+      "word": "홍현지",
+      "count": 2
+    },
+    {
+      "word": "우승",
+      "count": 2
+    },
+    {
+      "word": "두산",
+      "count": 2
+    },
+    {
+      "word": "계약",
+      "count": 2
+    },
+    {
+      "word": "영입",
+      "count": 2
+    },
+    {
+      "word": "박동원",
+      "count": 2
+    },
+    {
+      "word": "회의록",
+      "count": 2
+    },
+    {
+      "word": "내라",
+      "count": 2
+    },
+    {
+      "word": "지지율",
+      "count": 2
+    },
+    {
+      "word": "김규하",
+      "count": 2
+    },
+    {
+      "word": "임명안",
+      "count": 2
+    },
+    {
+      "word": "재가",
+      "count": 2
+    },
+    {
+      "word": "직권남용",
+      "count": 2
+    },
+    {
+      "word": "신임",
+      "count": 2
+    },
+    {
+      "word": "최민희",
+      "count": 2
+    },
+    {
+      "word": "이유",
+      "count": 2
+    }
+  ],
   "category_keywords": {
-    "politics": [],
-    "sports": [],
-    "economy": [],
-    "society": [],
-    "international": [],
-    "culture": []
+    "politics": [
+      {
+        "word": "탄핵",
+        "count": 3
+      },
+      {
+        "word": "계엄",
+        "count": 3
+      },
+      {
+        "word": "지도부",
+        "count": 3
+      },
+      {
+        "word": "회의록",
+        "count": 2
+      },
+      {
+        "word": "내라",
+        "count": 2
+      }
+    ],
+    "sports": [
+      {
+        "word": "억원",
+        "count": 2
+      },
+      {
+        "word": "홍현지",
+        "count": 2
+      },
+      {
+        "word": "우승",
+        "count": 2
+      },
+      {
+        "word": "두산",
+        "count": 2
+      },
+      {
+        "word": "계약",
+        "count": 2
+      }
+    ],
+    "economy": [
+      {
+        "word": "진정한",
+        "count": 1
+      },
+      {
+        "word": "회장님의",
+        "count": 1
+      },
+      {
+        "word": "억짜리",
+        "count": 1
+      },
+      {
+        "word": "움직이는",
+        "count": 1
+      },
+      {
+        "word": "집무실",
+        "count": 1
+      }
+    ],
+    "society": [
+      {
+        "word": "우회전",
+        "count": 2
+      },
+      {
+        "word": "대피",
+        "count": 2
+      },
+      {
+        "word": "심서",
+        "count": 2
+      },
+      {
+        "word": "혐의",
+        "count": 2
+      },
+      {
+        "word": "탄핵",
+        "count": 1
+      }
+    ],
+    "international": [
+      {
+        "word": "다카이치",
+        "count": 2
+      },
+      {
+        "word": "시진핑",
+        "count": 2
+      },
+      {
+        "word": "주한미군",
+        "count": 2
+      },
+      {
+        "word": "트럼프",
+        "count": 2
+      },
+      {
+        "word": "자리",
+        "count": 1
+      }
+    ],
+    "culture": [
+      {
+        "word": "둠스데이",
+        "count": 2
+      },
+      {
+        "word": "유럽",
+        "count": 1
+      },
+      {
+        "word": "여행",
+        "count": 1
+      },
+      {
+        "word": "도쿄",
+        "count": 1
+      },
+      {
+        "word": "고종",
+        "count": 1
+      }
+    ]
   }
 }
