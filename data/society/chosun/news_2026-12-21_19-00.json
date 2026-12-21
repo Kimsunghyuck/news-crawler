@@ -6,7 +6,7 @@
     "category": "사회",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/GY2WCMJWGZRDAM3GGI3WEZLCGI.jpg?auth=3d1c6bb0a7ee9b7943e5e63f823e341facce5fa683547eb61cf8da7dbf2185fd&width=720&height=378&smart=true",
-    "scraped_at": "2026-12-21T22:55:17.581184+09:00",
+    "scraped_at": "2026-12-22T04:43:00.679882+09:00",
     "main_category": "사회"
   },
   {
@@ -26,7 +26,7 @@
     "category": "사회",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/7MSTSKUB2FL53GANXAOJZ33J2E.jpg?auth=ded24bcf0734e7e61085bcb7a51be00d83140d51f19cca39b9eff08e0ad152f4&width=1200&height=630&smart=true",
-    "scraped_at": "2026-12-21T22:55:17.581278+09:00",
+    "scraped_at": "2026-12-22T04:43:00.679986+09:00",
     "main_category": "사회"
   },
   {
@@ -36,7 +36,7 @@
     "category": "사회",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/INS7NTPAIBNRZF3M6XVAA6ZU5A.JPG?auth=88af6e76800a214dcb9aaafe6879af2d74b9aa22bd1a2ebd77f24dc6cc7b3653&width=1200&height=630&smart=true",
-    "scraped_at": "2026-12-21T22:55:17.581312+09:00",
+    "scraped_at": "2026-12-22T04:43:00.680023+09:00",
     "main_category": "사회"
   },
   {
@@ -46,7 +46,17 @@
     "category": "사회",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/GRSTOMJXGNTDAMRUMQZDEZLEMQ.jpg?auth=ff4fb9a9b3c21f327f9597b43d7300da9b782fb9f9bc3b1e0ff459ba3c268a94&width=1200&height=630&smart=true",
-    "scraped_at": "2026-12-21T22:55:17.581341+09:00",
+    "scraped_at": "2026-12-22T04:43:00.680057+09:00",
+    "main_category": "사회"
+  },
+  {
+    "title": "'李모교' 중앙대도, 부산대도밤샘 학총 \"탄핵 규탄\" 결의",
+    "url": "https://www.chosun.com/national/national_general/2026/12/21/AZ5VR4BUSRHCTEWHVBPUUZ47AY/",
+    "date": "2026-12-21",
+    "category": "사회",
+    "source": "조선일보",
+    "image_url": "https://www.chosun.com/resizer/v2/GYFEVHMKXBGKLKHYH5FZ6ZKKKM.gif?auth=cf8fe48e2abdfc6bb7492d246f9a9c20555255b95247fc7ff7b3af20d014583f&width=1200&height=630&smart=true",
+    "scraped_at": "2026-12-22T04:43:00.679942+09:00",
     "main_category": "사회"
   }
 ]
