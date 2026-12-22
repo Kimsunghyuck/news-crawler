@@ -1,11 +1,11 @@
 [
   {
-    "title": "'만년 국내파'의 반란… 인생 대국으로 中 2위 잡았다",
+    "title": "'만년 국내파'의 반란…인생 대국으로 中 2위 잡았다",
     "url": "https://www.chosun.com/sports/sports_general/2026/12/22/NSVHD55LEBFPJOTUTUPVQW3T24/",
     "date": "2026-12-22",
     "category": "스포츠",
     "source": "조선일보",
-    "scraped_at": "2026-12-22T22:15:40.399162+09:00",
+    "scraped_at": "2026-12-23T02:25:11.769195+09:00",
     "image_url": "https://www.chosun.com/resizer/v2/LH3N7BVSNRB3XL7GKO77PQEA5Q.JPG?auth=18c8975df09976ae5c96dff2758edbc68bdcf14a4ae1aa640bb30001d460a7d6&width=1200&height=630&smart=true",
     "main_category": "스포츠"
   },
@@ -15,7 +15,7 @@
     "date": "2026-12-22",
     "category": "스포츠",
     "source": "조선일보",
-    "scraped_at": "2026-12-22T22:15:40.399186+09:00",
+    "scraped_at": "2026-12-23T02:25:11.769166+09:00",
     "image_url": "https://www.chosun.com/resizer/v2/GE3DSNDGGJSDQNTDGE3TEYJYMI.jpg?auth=beacf124468ceebb7c1ba7296d387b13bf8f573dc8e98e52fa6e1e05f6a0fede&width=1200&height=630&smart=true",
     "main_category": "스포츠"
   },
@@ -25,7 +25,7 @@
     "date": "2026-12-22",
     "category": "스포츠",
     "source": "조선일보",
-    "scraped_at": "2026-12-22T22:15:40.399199+09:00",
+    "scraped_at": "2026-12-23T02:25:11.769183+09:00",
     "image_url": "https://www.chosun.com/resizer/v2/GJRDOMLFMVQWMNTEGYZGKNZTMI.jpg?auth=c4ae0a2bf1a4549d26d7ab93b409ef79e680da3e0bb96c396421df712855ee4b&width=700&height=367&focal=279,476",
     "main_category": "스포츠"
   },
@@ -45,8 +45,18 @@
     "date": "2026-12-22",
     "category": "스포츠",
     "source": "조선일보",
-    "scraped_at": "2026-12-22T22:15:40.399216+09:00",
+    "scraped_at": "2026-12-23T02:25:11.769206+09:00",
     "image_url": "https://www.chosun.com/resizer/v2/4BN2U6EFRVJTDOS27R42IAAV7E.jpg?auth=ba8b0c426edc91b7b95cdfc04b29fae7e61e0f2e2836aeef27e5d8e4c84ad506&width=1200&height=630&smart=true",
+    "main_category": "스포츠"
+  },
+  {
+    "title": "종료 1초 전 슛… 포기하지 않은 삼성, 기적의 역전승",
+    "url": "https://www.chosun.com/sports/basketball/2026/12/22/OP3APAG3WRCM7MWP2FCBSHQRUE/",
+    "date": "2026-12-22",
+    "category": "스포츠",
+    "source": "조선일보",
+    "scraped_at": "2026-12-23T02:25:11.769134+09:00",
+    "image_url": "https://www.chosun.com/resizer/v2/DCMPM22BNVH5DOAJOGFRA22ZD4.jpg?auth=20407132425df7b1ec4543f5e7c3dc5640214308c58507ccc1d7014c03c6936a&width=1200&height=630&focal=1179,920",
     "main_category": "스포츠"
   }
 ]
