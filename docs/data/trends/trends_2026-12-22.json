@@ -1,13 +1,220 @@
 {
   "date": "2026-12-22",
-  "generated_at": "2026-12-22T14:57:50.899932+09:00",
-  "daily_top_keywords": [],
+  "generated_at": "2026-12-22T22:18:13.650963+09:00",
+  "daily_top_keywords": [
+    {
+      "word": "탄핵",
+      "count": 6
+    },
+    {
+      "word": "선수",
+      "count": 4
+    },
+    {
+      "word": "이강인",
+      "count": 3
+    },
+    {
+      "word": "올해의",
+      "count": 3
+    },
+    {
+      "word": "국힘",
+      "count": 3
+    },
+    {
+      "word": "장동혁",
+      "count": 3
+    },
+    {
+      "word": "학생총회",
+      "count": 3
+    },
+    {
+      "word": "싶다",
+      "count": 2
+    },
+    {
+      "word": "손흥민",
+      "count": 2
+    },
+    {
+      "word": "연패",
+      "count": 2
+    },
+    {
+      "word": "리그",
+      "count": 2
+    },
+    {
+      "word": "젊은",
+      "count": 2
+    },
+    {
+      "word": "만원",
+      "count": 2
+    },
+    {
+      "word": "영입",
+      "count": 2
+    },
+    {
+      "word": "투수",
+      "count": 2
+    },
+    {
+      "word": "개로",
+      "count": 2
+    },
+    {
+      "word": "가수",
+      "count": 2
+    },
+    {
+      "word": "김무성",
+      "count": 2
+    },
+    {
+      "word": "이재오",
+      "count": 2
+    },
+    {
+      "word": "원로들",
+      "count": 2
+    }
+  ],
   "category_keywords": {
-    "politics": [],
-    "sports": [],
-    "economy": [],
-    "society": [],
-    "international": [],
-    "culture": []
+    "politics": [
+      {
+        "word": "탄핵",
+        "count": 4
+      },
+      {
+        "word": "국힘",
+        "count": 3
+      },
+      {
+        "word": "장동혁",
+        "count": 3
+      },
+      {
+        "word": "김무성",
+        "count": 2
+      },
+      {
+        "word": "이재오",
+        "count": 2
+      }
+    ],
+    "sports": [
+      {
+        "word": "선수",
+        "count": 4
+      },
+      {
+        "word": "이강인",
+        "count": 3
+      },
+      {
+        "word": "올해의",
+        "count": 3
+      },
+      {
+        "word": "손흥민",
+        "count": 2
+      },
+      {
+        "word": "연패",
+        "count": 2
+      }
+    ],
+    "economy": [
+      {
+        "word": "아파트",
+        "count": 2
+      },
+      {
+        "word": "가수",
+        "count": 1
+      },
+      {
+        "word": "이범학",
+        "count": 1
+      },
+      {
+        "word": "롯데",
+        "count": 1
+      },
+      {
+        "word": "투수",
+        "count": 1
+      }
+    ],
+    "society": [
+      {
+        "word": "학생총회",
+        "count": 3
+      },
+      {
+        "word": "탄핵",
+        "count": 2
+      },
+      {
+        "word": "결의",
+        "count": 2
+      },
+      {
+        "word": "서울대",
+        "count": 2
+      },
+      {
+        "word": "뭉뚱그려",
+        "count": 1
+      }
+    ],
+    "international": [
+      {
+        "word": "앞두고",
+        "count": 2
+      },
+      {
+        "word": "시신",
+        "count": 1
+      },
+      {
+        "word": "줄줄이",
+        "count": 1
+      },
+      {
+        "word": "쏟아졌다",
+        "count": 1
+      },
+      {
+        "word": "주택가",
+        "count": 1
+      }
+    ],
+    "culture": [
+      {
+        "word": "전시",
+        "count": 2
+      },
+      {
+        "word": "에일리",
+        "count": 1
+      },
+      {
+        "word": "최시훈",
+        "count": 1
+      },
+      {
+        "word": "년만에",
+        "count": 1
+      },
+      {
+        "word": "결국",
+        "count": 1
+      }
+    ]
   }
 }
