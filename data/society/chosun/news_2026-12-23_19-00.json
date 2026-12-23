@@ -1,12 +1,22 @@
 [
   {
-    "title": "'대통령 재제청 요구 무효'… 국민의힘 권한쟁의 각하",
+    "title": "\"부모와 의절 각오로 나왔다\"전남대도 \"탄핵 규탄\" 의결",
+    "url": "https://www.chosun.com/national/national_general/2026/12/24/H7ANZJJRMNFLLEBCVI3BLPWQBI/",
+    "date": "2026-12-24",
+    "category": "사회",
+    "source": "조선일보",
+    "image_url": "https://www.chosun.com/resizer/v2/3GFTX2ZBE5JF5JOQ4VP726CQ2Q.JPG?auth=9b0ce1aea2c4599286202c5cdde321921de2f1c0c81c4303393d65c38e0e0f4c&width=1200&height=630&smart=true",
+    "scraped_at": "2026-12-24T02:03:59.398908+09:00",
+    "main_category": "사회"
+  },
+  {
+    "title": "'대통령 재제청 요구 무효'국민의힘 권한쟁의 각하",
     "url": "https://www.chosun.com/national/court_law/2026/12/23/AVLHV57OJRH6FBKX4P4URTTPBI/",
     "date": "2026-12-23",
     "category": "사회",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/GMYDONLGGMZWGZDBHEZDCZTBHA.jpg?auth=027c3e0c74e18abcd186c7318565ab14d6afdc6fb564d5b6c92a0ef8082ca11d&width=1200&height=630&smart=true",
-    "scraped_at": "2026-12-23T21:57:12.783198+09:00",
+    "scraped_at": "2026-12-24T02:03:59.398960+09:00",
     "main_category": "사회"
   },
   {
@@ -36,7 +46,7 @@
     "category": "사회",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/Q7RM4NJKSNO53DHSO655OEN2AA.JPG?auth=e46f594b0bba239340b482cfb7b10b9bf34ed90900614b5d8e2d88b50a4a3b90&width=1200&height=630&smart=true",
-    "scraped_at": "2026-12-23T21:57:12.783328+09:00",
+    "scraped_at": "2026-12-24T02:03:59.399005+09:00",
     "main_category": "사회"
   },
   {
@@ -46,7 +56,17 @@
     "category": "사회",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/UMZ2GJNA3IWFHRWZ6CEHR7Q6YM.jpg?auth=569527e9774a2e4eb7697e2312d8494370525e07e0dcacd833d93ef03b6df888&width=1200&height=630&smart=true",
-    "scraped_at": "2026-12-23T21:57:12.783355+09:00",
+    "scraped_at": "2026-12-24T02:03:59.399049+09:00",
+    "main_category": "사회"
+  },
+  {
+    "title": "학생들 앞서고, 시민들 따르고… 8500명 국회 집결",
+    "url": "https://www.chosun.com/national/national_general/2026/12/23/MTWNIFPIEVH2ZPNULE5GYTRVEQ/",
+    "date": "2026-12-23",
+    "category": "사회",
+    "source": "조선일보",
+    "image_url": "https://www.chosun.com/resizer/v2/735PIN7PBVCLTF7KLORPSYK45A.gif?auth=3744528feee1d59c00a31d1603adad991fd8ff8bf1c9067267b7645ff24025db&width=480&height=252&smart=true",
+    "scraped_at": "2026-12-24T02:03:59.398845+09:00",
     "main_category": "사회"
   }
 ]

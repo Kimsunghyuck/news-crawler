@@ -6,7 +6,7 @@
     "category": "국제",
     "source": "동아일보",
     "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/23/135258238.1.jpg",
-    "scraped_at": "2026-12-23T21:58:36.402838+09:00",
+    "scraped_at": "2026-12-24T02:05:49.132254+09:00",
     "main_category": "국제"
   },
   {
@@ -16,17 +16,17 @@
     "category": "국제",
     "source": "동아일보",
     "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/23/135257267.1.jpg",
-    "scraped_at": "2026-12-23T21:58:36.402896+09:00",
+    "scraped_at": "2026-12-24T02:05:49.132318+09:00",
     "main_category": "국제"
   },
   {
-    "title": "日아사히 “탄핵, 보수 사법부 견제 의도”…요미우리 “정치보복 인식 확산”",
+    "title": "日아사히 “탄핵으로 삼권분립 붕괴 우려”…요미우리 “정치보복 인식 확산”",
     "url": "https://www.donga.com/news/Inter/article/all/20261223/135255938/1",
     "date": "2026-12-23",
     "category": "국제",
     "source": "동아일보",
-    "image_url": "",
-    "scraped_at": "2026-12-23T21:58:36.402942+09:00",
+    "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/23/135256801.1.jpg",
+    "scraped_at": "2026-12-24T02:05:49.132387+09:00",
     "main_category": "국제"
   },
   {
@@ -35,8 +35,8 @@
     "date": "2026-12-23",
     "category": "국제",
     "source": "동아일보",
-    "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/23/135255952.3.png",
-    "scraped_at": "2026-12-23T21:58:36.402988+09:00",
+    "image_url": "",
+    "scraped_at": "2026-12-24T02:05:49.132464+09:00",
     "main_category": "국제"
   },
   {
@@ -47,6 +47,16 @@
     "source": "동아일보",
     "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/23/135255766.1.jpg",
     "scraped_at": "2026-12-23T21:58:36.403029+09:00",
+    "main_category": "국제"
+  },
+  {
+    "title": "日참의원, 중의원 비례대표 31석 감축 개편안 통과",
+    "url": "https://www.donga.com/news/Inter/article/all/20261223/135258568/1",
+    "date": "2026-12-23",
+    "category": "국제",
+    "source": "동아일보",
+    "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/23/135259122.1.jpg",
+    "scraped_at": "2026-12-24T02:05:49.132176+09:00",
     "main_category": "국제"
   }
 ]
