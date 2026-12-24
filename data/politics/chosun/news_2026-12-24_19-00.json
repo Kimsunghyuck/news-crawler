@@ -6,7 +6,7 @@
     "category": "정치",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/CAPWK6Z4U5DYRJGTRPY2HTRK4U.png?auth=56c5bdfc6d76094921afc87a8c02b371735322b0925de5a61fa959808e5e5973&width=1000&height=525&smart=true",
-    "scraped_at": "2026-12-24T21:59:30.848847+09:00",
+    "scraped_at": "2026-12-25T02:01:53.691026+09:00",
     "main_category": "정치"
   },
   {
@@ -16,7 +16,7 @@
     "category": "정치",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/SW3CVSSFXJCJJADPIPSFAVGADE.JPG?auth=06428bc4046fa225fe0209c2a6f9b67572a3b364adb42cb8e34b627cdca5cb26&width=1200&height=630&smart=true",
-    "scraped_at": "2026-12-24T21:59:30.848897+09:00",
+    "scraped_at": "2026-12-25T02:01:53.691080+09:00",
     "main_category": "정치"
   },
   {
@@ -26,7 +26,7 @@
     "category": "정치",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/N6G4UZEFONHMBC2BZCZODZYKSQ.jpg?auth=d328b1346d8b138a319d2848d4b9abd4ba90e590d0b6cd60aad74ead576ef793&width=1200&height=630&focal=2448,930",
-    "scraped_at": "2026-12-24T21:59:30.848934+09:00",
+    "scraped_at": "2026-12-25T02:01:53.691113+09:00",
     "main_category": "정치"
   },
   {
@@ -36,7 +36,7 @@
     "category": "정치",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/TBTCY4EIS5KIZLC6EV3Z2FZZ6M.jpg?auth=23a101c3d1de0ddf3a69443e60e98a305e07450f9009e4aeb0de0bf84aaaf046&width=1200&height=630&smart=true",
-    "scraped_at": "2026-12-24T21:59:30.848963+09:00",
+    "scraped_at": "2026-12-25T02:01:53.691137+09:00",
     "main_category": "정치"
   },
   {
@@ -47,6 +47,16 @@
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/G4YTGZTGMYZDCODFGMYTOZTEGA.jpg?auth=65f62d8b347c594252c10b39cd095a253f65b02d403caae9dfd2c215affa36e2&width=1200&height=630&smart=true",
     "scraped_at": "2026-12-24T21:59:30.848991+09:00",
+    "main_category": "정치"
+  },
+  {
+    "title": "김규하 합참의장 첫 현장점검\"의지를 실행으로 보여 달라\"",
+    "url": "https://www.chosun.com/politics/diplomacy-defense/2026/12/24/G3A4YY4DYRGIVAKXT73IACZTWY/",
+    "date": "2026-12-24",
+    "category": "정치",
+    "source": "조선일보",
+    "image_url": "https://www.chosun.com/resizer/v2/ZWM5J6VV4RN43MJX5JICMHOBG4.jpg?auth=974141b4a4a93d7580732a06bfcab182b6b3341638c996488e508707c633b221&width=1200&height=630&smart=true",
+    "scraped_at": "2026-12-25T02:01:53.691160+09:00",
     "main_category": "정치"
   }
 ]

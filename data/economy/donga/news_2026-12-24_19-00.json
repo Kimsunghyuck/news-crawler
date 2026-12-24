@@ -1,5 +1,35 @@
 [
   {
+    "title": "커지는 ‘AI 디바이드’… 20대 이용률, 60대 11배",
+    "url": "https://www.donga.com/news/Economy/article/all/20261225/135265124/2",
+    "date": "2026-12-25",
+    "category": "경제",
+    "source": "동아일보",
+    "scraped_at": "2026-12-25T02:07:20.057957+09:00",
+    "main_category": "경제",
+    "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/25/135265373.1.jpg"
+  },
+  {
+    "title": "정부, 公기관 이전 속도전… 1차때 59%가 교통-의료 등 불만족",
+    "url": "https://www.donga.com/news/Economy/article/all/20261225/135265139/2",
+    "date": "2026-12-25",
+    "category": "경제",
+    "source": "동아일보",
+    "scraped_at": "2026-12-25T02:07:20.057980+09:00",
+    "main_category": "경제",
+    "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/25/135263746.5.jpg"
+  },
+  {
+    "title": "공공기관 이전 반발에… 李 “책임있게 동참해야”",
+    "url": "https://www.donga.com/news/Economy/article/all/20261225/135265135/2",
+    "date": "2026-12-25",
+    "category": "경제",
+    "source": "동아일보",
+    "scraped_at": "2026-12-25T02:07:20.057988+09:00",
+    "main_category": "경제",
+    "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/25/135265304.1.jpg"
+  },
+  {
     "title": "[인사] 우리금융지주, 우리은행",
     "url": "https://www.donga.com/news/Economy/article/all/20261224/135265030/1",
     "date": "2026-12-24",
@@ -48,5 +78,25 @@
     "scraped_at": "2026-12-24T22:01:47.615239+09:00",
     "main_category": "경제",
     "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/24/135263892.1.jpg"
+  },
+  {
+    "title": "금리 뛰고 주가는 ‘뚝’… 소비심리 더 얼어붙었다",
+    "url": "https://www.donga.com/news/Economy/article/all/20261224/135264951/2",
+    "date": "2026-12-24",
+    "category": "경제",
+    "source": "동아일보",
+    "scraped_at": "2026-12-25T02:07:20.057999+09:00",
+    "main_category": "경제",
+    "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/24/135265108.1.jpg"
+  },
+  {
+    "title": "서울 아파트값 4주 연속 하락… 양천-영등포구도 내림세",
+    "url": "https://www.donga.com/news/Economy/article/all/20261224/135264949/2",
+    "date": "2026-12-24",
+    "category": "경제",
+    "source": "동아일보",
+    "scraped_at": "2026-12-25T02:07:20.058006+09:00",
+    "main_category": "경제",
+    "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/24/135265104.1.jpg"
   }
 ]
