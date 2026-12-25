@@ -1,13 +1,220 @@
 {
   "date": "2026-12-25",
-  "generated_at": "2026-12-25T14:08:10.992603+09:00",
-  "daily_top_keywords": [],
+  "generated_at": "2026-12-25T21:57:13.825706+09:00",
+  "daily_top_keywords": [
+    {
+      "word": "탄핵",
+      "count": 5
+    },
+    {
+      "word": "성탄절",
+      "count": 4
+    },
+    {
+      "word": "부부",
+      "count": 4
+    },
+    {
+      "word": "선물",
+      "count": 3
+    },
+    {
+      "word": "세계",
+      "count": 3
+    },
+    {
+      "word": "민주당",
+      "count": 3
+    },
+    {
+      "word": "정체",
+      "count": 2
+    },
+    {
+      "word": "그래서",
+      "count": 2
+    },
+    {
+      "word": "안경",
+      "count": 2
+    },
+    {
+      "word": "이유",
+      "count": 2
+    },
+    {
+      "word": "최고가",
+      "count": 2
+    },
+    {
+      "word": "조원",
+      "count": 2
+    },
+    {
+      "word": "한은",
+      "count": 2
+    },
+    {
+      "word": "계약",
+      "count": 2
+    },
+    {
+      "word": "해킹",
+      "count": 2
+    },
+    {
+      "word": "정보",
+      "count": 2
+    },
+    {
+      "word": "유출",
+      "count": 2
+    },
+    {
+      "word": "시대",
+      "count": 2
+    },
+    {
+      "word": "이상",
+      "count": 2
+    },
+    {
+      "word": "결혼",
+      "count": 2
+    }
+  ],
   "category_keywords": {
-    "politics": [],
-    "sports": [],
-    "economy": [],
-    "society": [],
-    "international": [],
-    "culture": []
+    "politics": [
+      {
+        "word": "탄핵",
+        "count": 2
+      },
+      {
+        "word": "장동혁",
+        "count": 2
+      },
+      {
+        "word": "민주당",
+        "count": 2
+      },
+      {
+        "word": "대통령",
+        "count": 2
+      },
+      {
+        "word": "부부",
+        "count": 2
+      }
+    ],
+    "sports": [
+      {
+        "word": "세계",
+        "count": 2
+      },
+      {
+        "word": "리바키나",
+        "count": 2
+      },
+      {
+        "word": "사발렌카",
+        "count": 2
+      },
+      {
+        "word": "나이키",
+        "count": 2
+      },
+      {
+        "word": "듀랜트와",
+        "count": 2
+      }
+    ],
+    "economy": [
+      {
+        "word": "안경",
+        "count": 2
+      },
+      {
+        "word": "해킹",
+        "count": 2
+      },
+      {
+        "word": "정보",
+        "count": 2
+      },
+      {
+        "word": "유출",
+        "count": 2
+      },
+      {
+        "word": "그때",
+        "count": 1
+      }
+    ],
+    "society": [
+      {
+        "word": "탄핵",
+        "count": 3
+      },
+      {
+        "word": "성탄절",
+        "count": 2
+      },
+      {
+        "word": "규탄",
+        "count": 2
+      },
+      {
+        "word": "졸혼",
+        "count": 1
+      },
+      {
+        "word": "절대",
+        "count": 1
+      }
+    ],
+    "international": [
+      {
+        "word": "사실상",
+        "count": 2
+      },
+      {
+        "word": "크리스마스",
+        "count": 2
+      },
+      {
+        "word": "트럼프",
+        "count": 2
+      },
+      {
+        "word": "이스라엘",
+        "count": 2
+      },
+      {
+        "word": "죽순",
+        "count": 2
+      }
+    ],
+    "culture": [
+      {
+        "word": "결혼",
+        "count": 2
+      },
+      {
+        "word": "같은",
+        "count": 2
+      },
+      {
+        "word": "출산",
+        "count": 1
+      },
+      {
+        "word": "댄서",
+        "count": 1
+      },
+      {
+        "word": "가비",
+        "count": 1
+      }
+    ]
   }
 }
