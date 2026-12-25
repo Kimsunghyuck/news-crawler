@@ -1,5 +1,45 @@
 [
   {
+    "title": "관세청 세관신고 사이트 해킹…입국자 86만명 개인정보 유출",
+    "url": "https://www.donga.com/news/Economy/article/all/20261226/135268343/2",
+    "date": "2026-12-26",
+    "category": "경제",
+    "source": "동아일보",
+    "scraped_at": "2026-12-26T02:06:01.936907+09:00",
+    "main_category": "경제",
+    "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/25/135266960.1.jpg"
+  },
+  {
+    "title": "전기차 ‘캐즘’ 딛고 반등 국내 신차 4대 중 1대꼴",
+    "url": "https://www.donga.com/news/Economy/article/all/20261226/135268345/2",
+    "date": "2026-12-26",
+    "category": "경제",
+    "source": "동아일보",
+    "scraped_at": "2026-12-26T02:06:01.936932+09:00",
+    "main_category": "경제",
+    "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/26/135268607.1.jpg"
+  },
+  {
+    "title": "“은퇴 후에도 월 10만 원 국민연금 납부하면 이익입니다”[은퇴 레시피]",
+    "url": "https://www.donga.com/news/Economy/article/all/20261226/135267867/2",
+    "date": "2026-12-26",
+    "category": "경제",
+    "source": "동아일보",
+    "scraped_at": "2026-12-26T02:06:01.936941+09:00",
+    "main_category": "경제",
+    "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/26/135263283.5.jpg"
+  },
+  {
+    "title": "美오라클, 中과 70억달러 수출계약 이미 취소… “ASML, 매출 10% 타격”",
+    "url": "https://www.donga.com/news/Economy/article/all/20261226/135268477/2",
+    "date": "2026-12-26",
+    "category": "경제",
+    "source": "동아일보",
+    "scraped_at": "2026-12-26T02:06:01.936953+09:00",
+    "main_category": "경제",
+    "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/26/135268631.1.jpg"
+  },
+  {
     "title": "네이버클라우드도 해킹 당해…공공기관용 서비스 관리자 정보 유출",
     "url": "https://www.donga.com/news/Economy/article/all/20261225/135268278/1",
     "date": "2026-12-25",
@@ -48,5 +88,15 @@
     "scraped_at": "2026-12-25T21:54:31.629983+09:00",
     "main_category": "경제",
     "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/25/135266533.1.jpg"
+  },
+  {
+    "title": "외국인 14조 순매도에 사라진 ‘산타 랠리’… 내년 불확실성 이어질듯",
+    "url": "https://www.donga.com/news/Economy/article/all/20261225/135268424/2",
+    "date": "2026-12-25",
+    "category": "경제",
+    "source": "동아일보",
+    "scraped_at": "2026-12-26T02:06:01.936961+09:00",
+    "main_category": "경제",
+    "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/25/135268510.1.jpg"
   }
 ]
