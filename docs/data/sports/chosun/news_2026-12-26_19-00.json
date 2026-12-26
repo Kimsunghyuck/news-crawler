@@ -5,7 +5,7 @@
     "date": "2026-12-26",
     "category": "스포츠",
     "source": "조선일보",
-    "scraped_at": "2026-12-26T21:12:20.552945+09:00",
+    "scraped_at": "2026-12-27T01:02:08.876066+09:00",
     "image_url": "https://www.chosun.com/resizer/v2/Y2FWZLJ2YZGNFPRZJWXKB27EYQ.jpg?auth=f16dd1b8699e388d79caf2b7296dc91da3becd070513d8277d3633a4beac5b37&width=1200&height=630&smart=true",
     "main_category": "스포츠"
   },
@@ -15,7 +15,7 @@
     "date": "2026-12-26",
     "category": "스포츠",
     "source": "조선일보",
-    "scraped_at": "2026-12-26T21:12:20.552975+09:00",
+    "scraped_at": "2026-12-27T01:02:08.876088+09:00",
     "image_url": "https://www.chosun.com/resizer/v2/GMFNOZJ465CRPF35A3OD22ZVT4.jpg?auth=242e10191de8e1f7c76c26fb2226d782f17cd05250b5fcddb95d892e4805e2d4&width=1200&height=630&focal=1014,596",
     "main_category": "스포츠"
   },
@@ -25,7 +25,7 @@
     "date": "2026-12-26",
     "category": "스포츠",
     "source": "조선일보",
-    "scraped_at": "2026-12-26T21:12:20.552995+09:00",
+    "scraped_at": "2026-12-27T01:02:08.876102+09:00",
     "image_url": "https://www.chosun.com/resizer/v2/LW5NP6HRRJN6XEBJ5TF7BQHJJQ.JPG?auth=91736aa38fa9ede10e620a61dd0c429f8fcbfbc4f7c1512b3590395b2e006df5&width=1200&height=630&focal=921,403",
     "main_category": "스포츠"
   },
@@ -45,8 +45,18 @@
     "date": "2026-12-26",
     "category": "스포츠",
     "source": "조선일보",
-    "scraped_at": "2026-12-26T21:12:20.553021+09:00",
+    "scraped_at": "2026-12-27T01:02:08.876128+09:00",
     "image_url": "https://www.chosun.com/resizer/v2/MY4TKNBQG5RDKY3CHA4GGNJZMI.jpg?auth=611203698e13ab77aa2ae3b7fc1a1ccfecb43df8e64fb172bfd759e10211825e&width=650&height=341&smart=true",
+    "main_category": "스포츠"
+  },
+  {
+    "title": "'유일한 야수 창단멤버' 김민혁KT 위즈에 잔류 가능할까?",
+    "url": "https://www.chosun.com/sports/baseball/2026/12/26/MNSDGYRQMFSGKMZXMQZGCMJVGQ/",
+    "date": "2026-12-26",
+    "category": "스포츠",
+    "source": "조선일보",
+    "scraped_at": "2026-12-27T01:02:08.876111+09:00",
+    "image_url": "https://www.chosun.com/resizer/v2/KPCHATURKJEMFJURZKU2H5IADY.jpg?auth=8b8fc447ed41dd96c5507a8b53b8eed8cd4cd69674191b631fb7268150a4b791&width=529&height=277&smart=true",
     "main_category": "스포츠"
   }
 ]

@@ -6,7 +6,7 @@
     "category": "국제",
     "source": "동아일보",
     "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/26/135269325.1.jpg",
-    "scraped_at": "2026-12-26T21:15:40.165370+09:00",
+    "scraped_at": "2026-12-27T01:03:50.161904+09:00",
     "main_category": "국제"
   },
   {
@@ -16,7 +16,7 @@
     "category": "국제",
     "source": "동아일보",
     "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/26/135269321.1.jpg",
-    "scraped_at": "2026-12-26T21:15:40.165450+09:00",
+    "scraped_at": "2026-12-27T01:03:50.161947+09:00",
     "main_category": "국제"
   },
   {
@@ -26,7 +26,7 @@
     "category": "국제",
     "source": "동아일보",
     "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/26/135269318.1.jpg",
-    "scraped_at": "2026-12-26T21:15:40.165529+09:00",
+    "scraped_at": "2026-12-27T01:03:50.161985+09:00",
     "main_category": "국제"
   },
   {
@@ -47,6 +47,26 @@
     "source": "동아일보",
     "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/26/135269302.1.jpg",
     "scraped_at": "2026-12-26T21:15:40.165666+09:00",
+    "main_category": "국제"
+  },
+  {
+    "title": "이란군 “호르무즈 해협서 유조선 4척 기뢰 충돌…화재 발생”",
+    "url": "https://www.donga.com/news/Inter/article/all/20261226/135269355/1",
+    "date": "2026-12-26",
+    "category": "국제",
+    "source": "동아일보",
+    "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/26/135269356.1.jpg",
+    "scraped_at": "2026-12-27T01:03:50.161811+09:00",
+    "main_category": "국제"
+  },
+  {
+    "title": "美 법무부, 엡스타인 문건 추가 제출 거부…민주당 반발",
+    "url": "https://www.donga.com/news/Inter/article/all/20261226/135269333/1",
+    "date": "2026-12-26",
+    "category": "국제",
+    "source": "동아일보",
+    "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/26/135269334.1.jpg",
+    "scraped_at": "2026-12-27T01:03:50.161865+09:00",
     "main_category": "국제"
   }
 ]
