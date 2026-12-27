@@ -6,7 +6,7 @@
     "category": "사회",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/JU64FICRLNCMHD2A735FN2M4XY.jpg?auth=463352d3a7a12721e93f8b1d9430c3ff96857191b8874927b66c3056a3cf6d3d&width=1200&height=630&smart=true",
-    "scraped_at": "2026-12-27T21:26:27.221873+09:00",
+    "scraped_at": "2026-12-28T01:50:39.375722+09:00",
     "main_category": "사회"
   },
   {
@@ -26,7 +26,7 @@
     "category": "사회",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/7QU7UC2HCZHE3MG3OSYCKFFEQI.gif?auth=954f4d344605e7eca7dc6f6bc9ae56f24f316aeb4c9f3506997663c21a918757&width=800&height=420&focal=424,200",
-    "scraped_at": "2026-12-27T21:26:27.221942+09:00",
+    "scraped_at": "2026-12-28T01:50:39.375820+09:00",
     "main_category": "사회"
   },
   {
@@ -36,17 +36,27 @@
     "category": "사회",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/GU3DSYJSGMYDMMRUGI3GGYTFME.jpg?auth=66efd076196f3149fb24701d7158facb2d3791c535de8c508771b81e51a3d2f4&width=1200&height=630&smart=true",
-    "scraped_at": "2026-12-27T21:26:27.221968+09:00",
+    "scraped_at": "2026-12-28T01:50:39.375855+09:00",
     "main_category": "사회"
   },
   {
-    "title": "근로자 데리러 간 경주시 공무원인신매매 혐의로 캄보디아서 구금",
+    "title": "근로자 데리러 캄보디아 간 공무원인신매매 혐의로 구금됐다",
     "url": "https://www.chosun.com/national/regional/2026/12/27/P2N26T3ZTZBRDAGR6AONJN24IQ/",
     "date": "2026-12-27",
     "category": "사회",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/MYYDIYZZMJRTQODCMEZDKYTEMI.jpg?auth=affd0152cfc2aa6b7dba96b9f5061fcdd2d337a11bdb495829c4c066b7f1ad7a&width=1200&height=630&smart=true",
-    "scraped_at": "2026-12-27T21:26:27.221991+09:00",
+    "scraped_at": "2026-12-28T01:50:39.375900+09:00",
+    "main_category": "사회"
+  },
+  {
+    "title": "\"커피차 보내라\" \"왜 침묵하나\"연예인 향한 선결제 요구 논란",
+    "url": "https://www.chosun.com/national/national_general/2026/12/27/ZI7EV3OBONBS7CEZQF7HWON23Y/",
+    "date": "2026-12-27",
+    "category": "사회",
+    "source": "조선일보",
+    "image_url": "https://www.chosun.com/resizer/v2/NTP4RABOUNDB5GKB43CRWFFOXY.png?auth=56cfd4b69b9d307cbb844db275082f8891f3ed5ba1a89a3cdf5fdcced2fd5e19&width=1000&height=525&smart=true",
+    "scraped_at": "2026-12-28T01:50:39.375777+09:00",
     "main_category": "사회"
   }
 ]

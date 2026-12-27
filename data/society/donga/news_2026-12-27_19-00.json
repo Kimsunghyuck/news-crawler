@@ -1,12 +1,32 @@
 [
   {
-    "title": "오늘 눈은 수분 적고 가벼운 ‘건설’…도로 쌓이면 빙판길 된다",
+    "title": "화성 삼존리서 눈길에 미끄러진 SUV 가압장 ‘쾅’…100여 가구 단수",
+    "url": "https://www.donga.com/news/Society/article/all/20261228/135273610/1",
+    "date": "2026-12-28",
+    "category": "사회",
+    "source": "동아일보",
+    "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/28/135273611.1.jpg",
+    "scraped_at": "2026-12-28T01:51:30.220371+09:00",
+    "main_category": "사회"
+  },
+  {
+    "title": "투썸플레이스, 전·현직 임직원 개인정보 유출…주민번호·급여 등 포함",
+    "url": "https://www.donga.com/news/Society/article/all/20261228/135273581/1",
+    "date": "2026-12-28",
+    "category": "사회",
+    "source": "동아일보",
+    "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/28/135273582.1.jpg",
+    "scraped_at": "2026-12-28T01:51:30.220455+09:00",
+    "main_category": "사회"
+  },
+  {
+    "title": "서울에 6cm 가까이 쌓인 눈…새벽에 또 내린다",
     "url": "https://www.donga.com/news/Society/article/all/20261227/135273078/1",
     "date": "2026-12-27",
     "category": "사회",
     "source": "동아일보",
     "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/27/135273083.1.jpg",
-    "scraped_at": "2026-12-27T21:26:46.679305+09:00",
+    "scraped_at": "2026-12-28T01:51:30.220617+09:00",
     "main_category": "사회"
   },
   {
@@ -47,6 +67,26 @@
     "source": "동아일보",
     "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/27/135272471.1.jpg",
     "scraped_at": "2026-12-27T21:26:46.679474+09:00",
+    "main_category": "사회"
+  },
+  {
+    "title": "한파 뚫고 1840명 결집…동아대 학생총회 ‘조희대 탄핵 규탄안’ 가결",
+    "url": "https://www.donga.com/news/Society/article/all/20261227/135273431/1",
+    "date": "2026-12-27",
+    "category": "사회",
+    "source": "동아일보",
+    "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/28/135273619.1.jpg",
+    "scraped_at": "2026-12-28T01:51:30.220509+09:00",
+    "main_category": "사회"
+  },
+  {
+    "title": "17분 만에 정족수 충족…한동대도 대법원장 탄핵 규탄 가결 93.3%",
+    "url": "https://www.donga.com/news/Society/article/all/20261227/135273416/1",
+    "date": "2026-12-27",
+    "category": "사회",
+    "source": "동아일보",
+    "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/27/135273417.1.jpg",
+    "scraped_at": "2026-12-28T01:51:30.220566+09:00",
     "main_category": "사회"
   }
 ]

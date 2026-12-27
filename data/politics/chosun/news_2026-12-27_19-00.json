@@ -6,7 +6,7 @@
     "category": "정치",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/AQLF6P74FNB37NL2PLJV35ZNPQ.jpg?auth=62514a86f97bf7cf99ef9de8a7d720ad4e521c8dd8abb3a38989db249b319545&width=1200&height=630&smart=true",
-    "scraped_at": "2026-12-27T21:25:07.173817+09:00",
+    "scraped_at": "2026-12-28T01:47:50.081725+09:00",
     "main_category": "정치"
   },
   {
@@ -16,7 +16,7 @@
     "category": "정치",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/VLR7B3SIL5B3VFTO444BDOKKKM.jpg?auth=74c3652e6d927bd586dcedbfbe9a620129e77a45053fef043c1285997ebda5de&width=1200&height=630&smart=true",
-    "scraped_at": "2026-12-27T21:25:07.173863+09:00",
+    "scraped_at": "2026-12-28T01:47:50.081832+09:00",
     "main_category": "정치"
   },
   {
@@ -26,7 +26,7 @@
     "category": "정치",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/ZCX5JF7AXBHK3POVCXMQGXELIQ.jpg?auth=69146c4450ae24f30dbbc9c43f86bfe891613e752ca9bf42dff1f07cfa55361f&width=1200&height=630&smart=true",
-    "scraped_at": "2026-12-27T21:25:07.173896+09:00",
+    "scraped_at": "2026-12-28T01:47:50.081867+09:00",
     "main_category": "정치"
   },
   {
@@ -37,6 +37,16 @@
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/IGOULH7ZKVHUBPY5QBNVR6B2N4.JPG?auth=4c119ad04ac848a14432041f494399ed35a663a3bf860e114c6c39fe6f6f0c01&width=1200&height=630&smart=true",
     "scraped_at": "2026-12-27T21:25:07.173923+09:00",
+    "main_category": "정치"
+  },
+  {
+    "title": "마리오·나루토 된 F-35 조종사들비행단장 지시에 사비로 '코스프레'",
+    "url": "https://www.chosun.com/politics/diplomacy-defense/2026/12/27/ZRNLGV6FBZAEDNHWRNQCON7AFI/",
+    "date": "2026-12-27",
+    "category": "정치",
+    "source": "조선일보",
+    "image_url": "https://www.chosun.com/resizer/v2/YYXDFCCFPRM4TOTVMXUSBKPIQQ.jpg?auth=5ac1babe3a0b236b6283ed1706b30bffe03a41ed7d2a202bbe0d8c69aba76c5d&width=1200&height=630&smart=true",
+    "scraped_at": "2026-12-28T01:47:50.081789+09:00",
     "main_category": "정치"
   }
 ]
