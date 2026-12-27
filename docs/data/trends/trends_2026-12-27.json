@@ -1,13 +1,220 @@
 {
   "date": "2026-12-27",
-  "generated_at": "2026-12-27T13:55:26.836024+09:00",
-  "daily_top_keywords": [],
+  "generated_at": "2026-12-27T21:27:57.059979+09:00",
+  "daily_top_keywords": [
+    {
+      "word": "탄핵",
+      "count": 4
+    },
+    {
+      "word": "곽상언",
+      "count": 3
+    },
+    {
+      "word": "민심의",
+      "count": 3
+    },
+    {
+      "word": "쿠바",
+      "count": 3
+    },
+    {
+      "word": "행진",
+      "count": 2
+    },
+    {
+      "word": "사발렌카",
+      "count": 2
+    },
+    {
+      "word": "영입",
+      "count": 2
+    },
+    {
+      "word": "거리",
+      "count": 2
+    },
+    {
+      "word": "장동혁",
+      "count": 2
+    },
+    {
+      "word": "한동훈",
+      "count": 2
+    },
+    {
+      "word": "칼이",
+      "count": 2
+    },
+    {
+      "word": "베어버릴지도",
+      "count": 2
+    },
+    {
+      "word": "취소해야",
+      "count": 2
+    },
+    {
+      "word": "교과서",
+      "count": 2
+    },
+    {
+      "word": "삼권분립",
+      "count": 2
+    },
+    {
+      "word": "지켜내자",
+      "count": 2
+    },
+    {
+      "word": "집값",
+      "count": 2
+    },
+    {
+      "word": "시장",
+      "count": 2
+    },
+    {
+      "word": "개입",
+      "count": 2
+    },
+    {
+      "word": "않겠다",
+      "count": 2
+    }
+  ],
   "category_keywords": {
-    "politics": [],
-    "sports": [],
-    "economy": [],
-    "society": [],
-    "international": [],
-    "culture": []
+    "politics": [
+      {
+        "word": "곽상언",
+        "count": 3
+      },
+      {
+        "word": "민심의",
+        "count": 3
+      },
+      {
+        "word": "탄핵",
+        "count": 3
+      },
+      {
+        "word": "장동혁",
+        "count": 2
+      },
+      {
+        "word": "한동훈",
+        "count": 2
+      }
+    ],
+    "sports": [
+      {
+        "word": "사발렌카",
+        "count": 2
+      },
+      {
+        "word": "영입",
+        "count": 2
+      },
+      {
+        "word": "일본",
+        "count": 1
+      },
+      {
+        "word": "제친",
+        "count": 1
+      },
+      {
+        "word": "몸값",
+        "count": 1
+      }
+    ],
+    "economy": [
+      {
+        "word": "맛없어도",
+        "count": 1
+      },
+      {
+        "word": "괜찮다",
+        "count": 1
+      },
+      {
+        "word": "디저트",
+        "count": 1
+      },
+      {
+        "word": "하나",
+        "count": 1
+      },
+      {
+        "word": "먹으려",
+        "count": 1
+      }
+    ],
+    "society": [
+      {
+        "word": "된다",
+        "count": 2
+      },
+      {
+        "word": "죽은",
+        "count": 2
+      },
+      {
+        "word": "유출",
+        "count": 2
+      },
+      {
+        "word": "고졸이어도",
+        "count": 1
+      },
+      {
+        "word": "의사",
+        "count": 1
+      }
+    ],
+    "international": [
+      {
+        "word": "쿠바",
+        "count": 3
+      },
+      {
+        "word": "대통령",
+        "count": 2
+      },
+      {
+        "word": "항복",
+        "count": 2
+      },
+      {
+        "word": "핀란드",
+        "count": 2
+      },
+      {
+        "word": "다시",
+        "count": 2
+      }
+    ],
+    "culture": [
+      {
+        "word": "송원섭의",
+        "count": 2
+      },
+      {
+        "word": "와칭",
+        "count": 2
+      },
+      {
+        "word": "좋은",
+        "count": 2
+      },
+      {
+        "word": "한파",
+        "count": 1
+      },
+      {
+        "word": "개월",
+        "count": 1
+      }
+    ]
   }
 }
