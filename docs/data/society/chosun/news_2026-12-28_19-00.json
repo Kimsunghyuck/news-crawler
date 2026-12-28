@@ -16,7 +16,7 @@
     "category": "사회",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/X6K5VOMWEVHSHMF2IGVJXLFB6M.jpg?auth=3bc5dace9049e3c807d77c078833884cf9fc397087fb2d6ba7e4c12ef04e1d97&width=1200&height=630&smart=true",
-    "scraped_at": "2026-12-29T00:15:11.499350+09:00",
+    "scraped_at": "2026-12-29T05:40:24.660509+09:00",
     "main_category": "사회"
   },
   {
@@ -36,7 +36,37 @@
     "category": "사회",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/MU4WEMLBGI3WGNZSGRSDEZBYMU.jpg?auth=cd725766fe7b70bf9b2af2cf8463e028c0d86ef18321d24b3408d3f2fdb6b040&width=1200&height=630&smart=true",
-    "scraped_at": "2026-12-29T00:15:11.499449+09:00",
+    "scraped_at": "2026-12-29T05:40:24.660588+09:00",
+    "main_category": "사회"
+  },
+  {
+    "title": "경북대 학생총회에 5746명… 정족수 3배 가까이 모여",
+    "url": "https://www.chosun.com/national/regional/2026/12/28/QDHUIV5LXVEPPOR7MLOZJA7AWA/",
+    "date": "2026-12-28",
+    "category": "사회",
+    "source": "조선일보",
+    "image_url": "https://www.chosun.com/resizer/v2/7MBTA5Y2EBI57BGXPG3CU2WJPU.JPG?auth=e288cfb735f50f7794b58d3a2d5ad8f5e71f825078e1ab495ea72acd8fb9c228&width=1200&height=630&focal=2685,971",
+    "scraped_at": "2026-12-29T05:40:24.660451+09:00",
+    "main_category": "사회"
+  },
+  {
+    "title": "'前경기도지사' 남경필 장남전연인 폭행 혐의로 재판행",
+    "url": "https://www.chosun.com/national/national_general/2026/12/28/DDQCHZ445BDIVBH7VNI5UQSVLY/",
+    "date": "2026-12-28",
+    "category": "사회",
+    "source": "조선일보",
+    "image_url": "https://www.chosun.com/resizer/v2/ME4DKOJZG42DOZBSGMZWCYTFG4.jpg?auth=12eb52d82f1241fd3afb988cfce1fa5655ae6e409887db92f34eb837a9ee80ba&width=1200&height=630&smart=true",
+    "scraped_at": "2026-12-29T05:40:24.660552+09:00",
+    "main_category": "사회"
+  },
+  {
+    "title": "생존확률 0.1% 255g 아기17배 쑥 커서 엄마 품으로",
+    "url": "https://www.chosun.com/national/welfare-medical/2026/12/28/AEXSQRTVAJGEVDOTTEFLR6LFT4/",
+    "date": "2026-12-28",
+    "category": "사회",
+    "source": "조선일보",
+    "image_url": "https://www.chosun.com/resizer/v2/FZ2OZIHE7REQTJRMJ7YZ5CXZ2E.png?auth=1bafa572c2c5490753996bcd176cdf0085f43b3704423315068deb5a04ab3216&width=1096&height=575&focal=314,385",
+    "scraped_at": "2026-12-29T05:40:24.660621+09:00",
     "main_category": "사회"
   }
 ]

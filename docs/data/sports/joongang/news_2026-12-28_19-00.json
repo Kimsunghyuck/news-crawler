@@ -5,7 +5,7 @@
     "date": "2026-12-29",
     "category": "스포츠",
     "source": "중앙일보",
-    "scraped_at": "2026-12-29T00:13:42.213774+09:00",
+    "scraped_at": "2026-12-29T05:38:23.315100+09:00",
     "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/28/de328215-354c-4647-875c-ef15e05795e1.jpg",
     "main_category": "스포츠"
   },
@@ -15,7 +15,7 @@
     "date": "2026-12-29",
     "category": "스포츠",
     "source": "중앙일보",
-    "scraped_at": "2026-12-29T00:13:42.213923+09:00",
+    "scraped_at": "2026-12-29T05:38:23.315404+09:00",
     "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/28/b9f58dc8-4dcc-4ad9-93be-ca15cb1c9300.jpg",
     "main_category": "스포츠"
   },
@@ -25,7 +25,7 @@
     "date": "2026-12-29",
     "category": "스포츠",
     "source": "중앙일보",
-    "scraped_at": "2026-12-29T00:13:42.214104+09:00",
+    "scraped_at": "2026-12-29T05:38:23.315260+09:00",
     "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/27/0058b865-6fd7-49e5-8a5f-e01288b98201.jpg",
     "main_category": "스포츠"
   },
@@ -35,8 +35,8 @@
     "date": "2026-12-29",
     "category": "스포츠",
     "source": "중앙일보",
-    "scraped_at": "2026-12-29T00:13:42.214292+09:00",
-    "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/28/a0ffcbfc-3fd3-4b2e-8c3a-b9b7508557a1.jpg",
+    "scraped_at": "2026-12-29T05:38:23.315568+09:00",
+    "image_url": "",
     "main_category": "스포츠"
   },
   {
@@ -47,6 +47,16 @@
     "source": "중앙일보",
     "scraped_at": "2026-12-29T00:13:42.214502+09:00",
     "image_url": "",
+    "main_category": "스포츠"
+  },
+  {
+    "title": "수퍼 루키 이주영 돌풍, 대구가 들썩인다",
+    "url": "https://www.joongang.co.kr/article/25491431",
+    "date": "2026-12-29",
+    "category": "스포츠",
+    "source": "중앙일보",
+    "scraped_at": "2026-12-29T05:38:23.315759+09:00",
+    "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/29/106f4820-44d1-411a-b341-04771db7fbc9.jpg",
     "main_category": "스포츠"
   }
 ]

@@ -1,12 +1,12 @@
 [
   {
-    "title": "美공군의 한국인 선원 구조 작전… 한국계 하사의 결단",
+    "title": "美공군의 한국인 선원 구조 작전한국계 하사 결단, 성공 이끌었다",
     "url": "https://www.chosun.com/international/international_general/2026/12/28/NNQCJOZCNJGYRDEZW2LAU75PVA/",
     "date": "2026-12-28",
     "category": "국제",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/YQ7OWMKGQBEWLAIILICWTKKLO4.png?auth=0961f9e2049ea07e0dfc82f19dd9a778dd02008f3d5fe5ac8ba6b112569df984&width=1200&height=630&smart=true",
-    "scraped_at": "2026-12-29T00:15:52.937218+09:00",
+    "scraped_at": "2026-12-29T05:41:27.271492+09:00",
     "main_category": "국제"
   },
   {
@@ -16,7 +16,7 @@
     "category": "국제",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/MTSLYICUDBCDVALFGZDVM4WVCM.gif?auth=be17317f5d7812070d2e3c2e697f081473b1be0dd25bbf022056351e27e51ecf&width=1000&height=525&smart=true",
-    "scraped_at": "2026-12-29T00:15:52.937288+09:00",
+    "scraped_at": "2026-12-29T05:41:27.271413+09:00",
     "main_category": "국제"
   },
   {
@@ -36,7 +36,7 @@
     "category": "국제",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/TUIFJFUZXVJ6PPESAORNB5TVVM.jpg?auth=13b4dd8be16b9d433ca2def05c6d41d32cbb505bbf0d9859e314c7320b8fcdbf&width=1200&height=630&focal=1854,1650",
-    "scraped_at": "2026-12-29T00:15:52.937389+09:00",
+    "scraped_at": "2026-12-29T05:41:27.271456+09:00",
     "main_category": "국제"
   },
   {
@@ -46,7 +46,17 @@
     "category": "국제",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/P3EKPZSRF5AZBBZVVQDEPA63MU.jpg?auth=93175c90d8fc5d70361dd31c050f4f52053e471c37140fad8d44460d18e11dc5&width=210&height=110&smart=true",
-    "scraped_at": "2026-12-29T00:15:52.937432+09:00",
+    "scraped_at": "2026-12-29T05:41:27.271525+09:00",
+    "main_category": "국제"
+  },
+  {
+    "title": "\"이번 공습, 쿠바 자유의 시작\"…환호한 '리틀 아바나'",
+    "url": "https://www.chosun.com/international/mideast-africa-latin/2026/12/28/GMRD67NGJZGTFPI45O5REAWGOU/",
+    "date": "2026-12-28",
+    "category": "국제",
+    "source": "조선일보",
+    "image_url": "https://www.chosun.com/resizer/v2/KQHS34ES5NMTNPEF6RNWGRDQVI.jpg?auth=bf0731c4110afabc4de8c5cecc774ee3c18bb2c5ee5472d76774b3b4f1a4739e&width=1200&height=630&focal=2935,1824",
+    "scraped_at": "2026-12-29T05:41:27.271355+09:00",
     "main_category": "국제"
   }
 ]

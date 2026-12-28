@@ -5,7 +5,7 @@
     "date": "2026-12-29",
     "category": "경제",
     "source": "중앙일보",
-    "scraped_at": "2026-12-29T00:14:25.945023+09:00",
+    "scraped_at": "2026-12-29T05:39:23.761032+09:00",
     "main_category": "경제",
     "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/28/862c49fd-c86b-4b34-9ffd-90c5d4d195eb.jpg"
   },
@@ -25,7 +25,7 @@
     "date": "2026-12-29",
     "category": "경제",
     "source": "중앙일보",
-    "scraped_at": "2026-12-29T00:14:25.945335+09:00",
+    "scraped_at": "2026-12-29T05:39:23.761347+09:00",
     "main_category": "경제",
     "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/28/9479838d-235a-4948-ae02-15bf0f1f39cd.jpg"
   },
@@ -35,7 +35,7 @@
     "date": "2026-12-29",
     "category": "경제",
     "source": "중앙일보",
-    "scraped_at": "2026-12-29T00:14:25.945517+09:00",
+    "scraped_at": "2026-12-29T05:39:23.761197+09:00",
     "main_category": "경제",
     "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/28/ff3b013b-9a9e-4836-8bd7-20dc640cc719.jpg"
   },
@@ -48,5 +48,25 @@
     "scraped_at": "2026-12-29T00:14:25.945723+09:00",
     "main_category": "경제",
     "image_url": ""
+  },
+  {
+    "title": "1500억 버는 짤 올렸다…37세 아정당 대표 폰번호 깐 이유",
+    "url": "https://www.joongang.co.kr/article/25491512",
+    "date": "2026-12-29",
+    "category": "경제",
+    "source": "중앙일보",
+    "scraped_at": "2026-12-29T05:39:23.761512+09:00",
+    "main_category": "경제",
+    "image_url": ""
+  },
+  {
+    "title": "“한국인 아무도 모르더라” 62만 유튜버 김단테의 대박주",
+    "url": "https://www.joongang.co.kr/article/25491510",
+    "date": "2026-12-29",
+    "category": "경제",
+    "source": "중앙일보",
+    "scraped_at": "2026-12-29T05:39:23.761699+09:00",
+    "main_category": "경제",
+    "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/29/f88369f6-71af-4b97-bc68-165af15161f7.jpg"
   }
 ]

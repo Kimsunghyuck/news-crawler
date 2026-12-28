@@ -6,7 +6,7 @@
     "category": "국제",
     "source": "중앙일보",
     "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/28/a2cf3894-45a9-4e89-8374-4ecedb3a3744.jpg",
-    "scraped_at": "2026-12-29T00:15:59.942945+09:00",
+    "scraped_at": "2026-12-29T05:41:45.916893+09:00",
     "main_category": "국제"
   },
   {
@@ -16,7 +16,7 @@
     "category": "국제",
     "source": "중앙일보",
     "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/28/020e7967-90fd-4b6d-a51e-b5407cdaa2b5.jpg",
-    "scraped_at": "2026-12-29T00:15:59.943153+09:00",
+    "scraped_at": "2026-12-29T05:41:45.916299+09:00",
     "main_category": "국제"
   },
   {
@@ -26,7 +26,7 @@
     "category": "국제",
     "source": "중앙일보",
     "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/28/3573de97-f86c-447d-bfa3-e9fbf4b4c1f5.jpg",
-    "scraped_at": "2026-12-29T00:15:59.943354+09:00",
+    "scraped_at": "2026-12-29T05:41:45.916476+09:00",
     "main_category": "국제"
   },
   {
@@ -35,8 +35,8 @@
     "date": "2026-12-29",
     "category": "국제",
     "source": "중앙일보",
-    "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/28/54c103c3-a073-485a-a5ea-9327216380f2.jpg",
-    "scraped_at": "2026-12-29T00:15:59.943576+09:00",
+    "image_url": "",
+    "scraped_at": "2026-12-29T05:41:45.916671+09:00",
     "main_category": "국제"
   },
   {
@@ -47,6 +47,16 @@
     "source": "중앙일보",
     "image_url": "",
     "scraped_at": "2026-12-29T00:15:59.943825+09:00",
+    "main_category": "국제"
+  },
+  {
+    "title": "“물건 그냥 집어갔다”…170년된 파리 백화점, 폐점 날 무슨 일",
+    "url": "https://www.joongang.co.kr/article/25491411",
+    "date": "2026-12-29",
+    "category": "국제",
+    "source": "중앙일보",
+    "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/28/6b3af79e-ee0f-4be7-8188-4ce319406f3e.jpg",
+    "scraped_at": "2026-12-29T05:41:45.916102+09:00",
     "main_category": "국제"
   }
 ]

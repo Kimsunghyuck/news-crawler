@@ -6,7 +6,7 @@
     "category": "사회",
     "source": "중앙일보",
     "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/28/9992ad5c-127e-4a98-a327-5be1299561ce.jpg",
-    "scraped_at": "2026-12-29T00:15:18.035837+09:00",
+    "scraped_at": "2026-12-29T05:40:35.345460+09:00",
     "main_category": "사회"
   },
   {
@@ -26,7 +26,7 @@
     "category": "사회",
     "source": "중앙일보",
     "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/28/b41b466c-b664-417d-9f39-88b4b42f0361.jpg",
-    "scraped_at": "2026-12-29T00:15:18.036265+09:00",
+    "scraped_at": "2026-12-29T05:40:35.345628+09:00",
     "main_category": "사회"
   },
   {
@@ -36,7 +36,7 @@
     "category": "사회",
     "source": "중앙일보",
     "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/28/fe2d165a-0d70-4004-8a76-c66ef4cdcf71.jpg",
-    "scraped_at": "2026-12-29T00:15:18.036489+09:00",
+    "scraped_at": "2026-12-29T05:40:35.346247+09:00",
     "main_category": "사회"
   },
   {
@@ -47,6 +47,26 @@
     "source": "중앙일보",
     "image_url": "",
     "scraped_at": "2026-12-29T00:15:18.036737+09:00",
+    "main_category": "사회"
+  },
+  {
+    "title": "[오늘의 운세] 12월 29일",
+    "url": "https://www.joongang.co.kr/article/25491446",
+    "date": "2026-12-29",
+    "category": "사회",
+    "source": "중앙일보",
+    "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/29/3c923c87-dc55-4bc5-af1f-d6d5aa4d63d4.jpg",
+    "scraped_at": "2026-12-29T05:40:35.345803+09:00",
+    "main_category": "사회"
+  },
+  {
+    "title": "경찰, ‘AI 부정행위’ 혐의로 관세사 수석 합격자 이어 남편도 입건",
+    "url": "https://www.joongang.co.kr/article/25491403",
+    "date": "2026-12-29",
+    "category": "사회",
+    "source": "중앙일보",
+    "image_url": "",
+    "scraped_at": "2026-12-29T05:40:35.346004+09:00",
     "main_category": "사회"
   }
 ]

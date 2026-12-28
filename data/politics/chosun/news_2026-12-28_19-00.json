@@ -1,22 +1,22 @@
 [
   {
-    "title": "李, 한준호 논란 의식했나… 당일 오전 공지해 '임명장'",
+    "title": "李, 한준호 논란 의식했나당일 오전 공지해 '임명장'",
     "url": "https://www.chosun.com/politics/politics_general/2026/12/28/ELIY2USXKBGGLKAOHCMPTUM6ZA/",
     "date": "2026-12-28",
     "category": "정치",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/W7WD4DBAAJGG3ADVYTMXYWOXPQ.JPG?auth=8d9efe55c8c4cd3e98e1c108caff0dc0ab04faa7f424c5f193ddd1c91aa819b4&width=1200&height=630&smart=true",
-    "scraped_at": "2026-12-29T00:13:00.808380+09:00",
+    "scraped_at": "2026-12-29T05:37:33.158427+09:00",
     "main_category": "정치"
   },
   {
-    "title": "김민석 '신천지' 징계 기각민주당 계파 갈등 격화 할듯",
+    "title": "김민석 '신천지'는 징계 기각…與 계파 갈등 격화할 듯",
     "url": "https://www.chosun.com/politics/assembly/2026/12/28/7QNBK2YJV5H6HCRRALI3ZNDN4M/",
     "date": "2026-12-28",
     "category": "정치",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/YNRKVCPPDZATJJ7ESYYAVV3NCI.jpg?auth=82c6ae7eb4659792e208f281d639283fe60eb0771b8284271d39e3c24b36a27d&width=1200&height=630&focal=2941,1329",
-    "scraped_at": "2026-12-29T00:13:00.808457+09:00",
+    "scraped_at": "2026-12-29T05:37:33.158361+09:00",
     "main_category": "정치"
   },
   {
@@ -26,7 +26,7 @@
     "category": "정치",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/7IO4STJ4EZBILIEQOKDUICBU24.jpg?auth=a7555ab32696ef147bd6190abca42c749ef8d028e9732800361b3311d618717c&width=1200&height=630&smart=true",
-    "scraped_at": "2026-12-29T00:13:00.808513+09:00",
+    "scraped_at": "2026-12-29T05:37:33.158476+09:00",
     "main_category": "정치"
   },
   {
@@ -46,7 +46,17 @@
     "category": "정치",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/53PYOI7F5JOXHNCEIRVNWCG2UM.jpg?auth=86b45daf7f24f50c9c696e985e21cd742b5872bb015f9ea14a634df3bb27fe99&width=1200&height=630&smart=true",
-    "scraped_at": "2026-12-29T00:13:00.808607+09:00",
+    "scraped_at": "2026-12-29T05:37:33.158560+09:00",
+    "main_category": "정치"
+  },
+  {
+    "title": "\"모두의 AI, 열 클로드 안 부러워\"정작 AI수석은 성능 차이 인정",
+    "url": "https://www.chosun.com/politics/politics_general/2026/12/28/KCO35PNX4BBQVGNATJJ6BXHHDA/",
+    "date": "2026-12-28",
+    "category": "정치",
+    "source": "조선일보",
+    "image_url": "https://www.chosun.com/resizer/v2/A2PVIO7DSRPHLM7JP6QDEL5MEU.jpg?auth=2ff80b676b507d4fc9e2bc089f31053d5f064a822ce23b8fb5553516e09490a6&width=1200&height=630&smart=true",
+    "scraped_at": "2026-12-29T05:37:33.158519+09:00",
     "main_category": "정치"
   }
 ]

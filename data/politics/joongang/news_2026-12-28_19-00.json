@@ -16,7 +16,7 @@
     "category": "정치",
     "source": "중앙일보",
     "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/28/74629157-d0ae-4cfb-a0ad-6cf828853662.jpg",
-    "scraped_at": "2026-12-29T00:13:07.056243+09:00",
+    "scraped_at": "2026-12-29T05:37:41.766899+09:00",
     "main_category": "정치"
   },
   {
@@ -26,7 +26,7 @@
     "category": "정치",
     "source": "중앙일보",
     "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/28/7b803c75-dd25-49a4-bdd7-4c3675518f3c.jpg",
-    "scraped_at": "2026-12-29T00:13:07.056444+09:00",
+    "scraped_at": "2026-12-29T05:37:41.767096+09:00",
     "main_category": "정치"
   },
   {
@@ -35,8 +35,8 @@
     "date": "2026-12-29",
     "category": "정치",
     "source": "중앙일보",
-    "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/28/c6bd77a3-0aa7-4856-9e21-e8d12db61720.jpg",
-    "scraped_at": "2026-12-29T00:13:07.056666+09:00",
+    "image_url": "",
+    "scraped_at": "2026-12-29T05:37:41.767332+09:00",
     "main_category": "정치"
   },
   {
@@ -47,6 +47,26 @@
     "source": "중앙일보",
     "image_url": "",
     "scraped_at": "2026-12-29T00:13:07.056915+09:00",
+    "main_category": "정치"
+  },
+  {
+    "title": "홍준표 “이준석은 누명 씌워 쫓아내…사과하고 다시 영입해야”",
+    "url": "https://www.joongang.co.kr/article/25491417",
+    "date": "2026-12-29",
+    "category": "정치",
+    "source": "중앙일보",
+    "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/28/3c1086d8-2d2f-49ae-8c2b-dab5966f8c66.jpg",
+    "scraped_at": "2026-12-29T05:37:41.766551+09:00",
+    "main_category": "정치"
+  },
+  {
+    "title": "‘신천지 3자 연합’ 김민석 징계 청원 기각…정청래 “민주당은 공정한가”",
+    "url": "https://www.joongang.co.kr/article/25491409",
+    "date": "2026-12-29",
+    "category": "정치",
+    "source": "중앙일보",
+    "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/28/af2518a1-208f-4d6e-a402-05fb54bd36be.jpg",
+    "scraped_at": "2026-12-29T05:37:41.766722+09:00",
     "main_category": "정치"
   }
 ]
