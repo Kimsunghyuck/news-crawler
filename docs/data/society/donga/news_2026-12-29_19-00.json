@@ -1,12 +1,22 @@
 [
   {
+    "title": "“안주 없이 술만 홀짝” 살 안찐다?…한 잔의 ‘배신’",
+    "url": "https://www.donga.com/news/Society/article/all/20261230/135288230/1",
+    "date": "2026-12-30",
+    "category": "사회",
+    "source": "동아일보",
+    "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/30/135288231.1.jpg",
+    "scraped_at": "2026-12-30T02:47:07.346433+09:00",
+    "main_category": "사회"
+  },
+  {
     "title": "먹이로 비둘기 유인해 날개깃 잘랐다…60대 “스트레스 때문에”",
     "url": "https://www.donga.com/news/Society/article/all/20261229/135287996/2",
     "date": "2026-12-29",
     "category": "사회",
     "source": "동아일보",
     "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/29/135287994.3.jpg",
-    "scraped_at": "2026-12-29T23:25:16.190974+09:00",
+    "scraped_at": "2026-12-30T02:47:07.346571+09:00",
     "main_category": "사회"
   },
   {
@@ -16,7 +26,7 @@
     "category": "사회",
     "source": "동아일보",
     "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/29/135287983.1.jpg",
-    "scraped_at": "2026-12-29T23:25:16.191051+09:00",
+    "scraped_at": "2026-12-30T02:47:07.346632+09:00",
     "main_category": "사회"
   },
   {
@@ -26,7 +36,7 @@
     "category": "사회",
     "source": "동아일보",
     "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/29/135287804.3.jpg",
-    "scraped_at": "2026-12-29T23:25:16.191117+09:00",
+    "scraped_at": "2026-12-30T02:47:07.346687+09:00",
     "main_category": "사회"
   },
   {
@@ -47,6 +57,16 @@
     "source": "동아일보",
     "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/29/135284526.1.jpg",
     "scraped_at": "2026-12-29T23:25:16.191251+09:00",
+    "main_category": "사회"
+  },
+  {
+    "title": "서울 벗어나 지방 찾는 외국인들, 예약 77% 급증",
+    "url": "https://www.donga.com/news/Society/article/all/20261229/135286705/2",
+    "date": "2026-12-29",
+    "category": "사회",
+    "source": "동아일보",
+    "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/29/135284937.1.jpg",
+    "scraped_at": "2026-12-30T02:47:07.346515+09:00",
     "main_category": "사회"
   }
 ]
