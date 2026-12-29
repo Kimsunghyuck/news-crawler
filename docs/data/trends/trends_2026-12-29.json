@@ -1,13 +1,49 @@
 {
   "date": "2026-12-29",
-  "generated_at": "2026-12-29T15:24:01.178981+09:00",
+  "generated_at": "2026-12-29T23:29:25.087395+09:00",
   "daily_top_keywords": [
     {
       "word": "쿠바",
-      "count": 9
+      "count": 15
     },
     {
       "word": "대응",
+      "count": 6
+    },
+    {
+      "word": "논란",
+      "count": 6
+    },
+    {
+      "word": "탄핵",
+      "count": 6
+    },
+    {
+      "word": "국민",
+      "count": 5
+    },
+    {
+      "word": "한준호에",
+      "count": 5
+    },
+    {
+      "word": "최대",
+      "count": 4
+    },
+    {
+      "word": "아들",
+      "count": 4
+    },
+    {
+      "word": "시간",
+      "count": 4
+    },
+    {
+      "word": "세계",
+      "count": 4
+    },
+    {
+      "word": "전쟁",
       "count": 4
     },
     {
@@ -15,142 +51,110 @@
       "count": 4
     },
     {
+      "word": "가짜뉴스",
+      "count": 4
+    },
+    {
+      "word": "이유",
+      "count": 3
+    },
+    {
+      "word": "만에",
+      "count": 3
+    },
+    {
+      "word": "운영",
+      "count": 3
+    },
+    {
       "word": "연봉",
       "count": 3
     },
     {
-      "word": "논란",
+      "word": "지킨",
       "count": 3
     },
     {
-      "word": "한준호에",
+      "word": "총상금",
       "count": 3
     },
     {
-      "word": "가짜뉴스",
+      "word": "억원",
       "count": 3
-    },
-    {
-      "word": "국민",
-      "count": 3
-    },
-    {
-      "word": "트럼프",
-      "count": 3
-    },
-    {
-      "word": "이유",
-      "count": 2
-    },
-    {
-      "word": "일본",
-      "count": 2
-    },
-    {
-      "word": "세계",
-      "count": 2
-    },
-    {
-      "word": "최대",
-      "count": 2
-    },
-    {
-      "word": "황희찬",
-      "count": 2
-    },
-    {
-      "word": "샬케",
-      "count": 2
-    },
-    {
-      "word": "분데스리가",
-      "count": 2
-    },
-    {
-      "word": "이달의",
-      "count": 2
-    },
-    {
-      "word": "기부",
-      "count": 2
-    },
-    {
-      "word": "전쟁",
-      "count": 2
-    },
-    {
-      "word": "다시",
-      "count": 2
     }
   ],
   "category_keywords": {
     "politics": [
       {
-        "word": "한준호에",
-        "count": 3
+        "word": "논란",
+        "count": 5
       },
       {
-        "word": "가짜뉴스",
-        "count": 3
+        "word": "한준호에",
+        "count": 5
       },
       {
         "word": "대응",
+        "count": 5
+      },
+      {
+        "word": "가짜뉴스",
+        "count": 4
+      },
+      {
+        "word": "장동혁",
         "count": 3
-      },
-      {
-        "word": "총선",
-        "count": 2
-      },
-      {
-        "word": "허위",
-        "count": 2
       }
     ],
     "sports": [
       {
-        "word": "일본",
-        "count": 2
-      },
-      {
-        "word": "연봉",
-        "count": 2
-      },
-      {
         "word": "세계",
-        "count": 2
+        "count": 4
+      },
+      {
+        "word": "총상금",
+        "count": 3
+      },
+      {
+        "word": "억원",
+        "count": 3
       },
       {
         "word": "황희찬",
-        "count": 2
+        "count": 3
       },
       {
         "word": "샬케",
-        "count": 2
+        "count": 3
       }
     ],
     "economy": [
+      {
+        "word": "운영",
+        "count": 3
+      },
       {
         "word": "소득세",
         "count": 2
       },
       {
-        "word": "운영",
+        "word": "금리",
         "count": 2
       },
       {
-        "word": "버는",
-        "count": 1
+        "word": "인상에",
+        "count": 2
       },
       {
-        "word": "올렸다",
-        "count": 1
-      },
-      {
-        "word": "아정당",
-        "count": 1
+        "word": "강달러",
+        "count": 2
       }
     ],
     "society": [
+      {
+        "word": "탄핵",
+        "count": 3
+      },
       {
         "word": "새해",
         "count": 2
@@ -160,22 +164,18 @@
         "count": 2
       },
       {
+        "word": "시간",
+        "count": 2
+      },
+      {
         "word": "취업률",
         "count": 2
-      },
-      {
-        "word": "때는",
-        "count": 2
-      },
-      {
-        "word": "남편",
-        "count": 1
       }
     ],
     "international": [
       {
         "word": "쿠바",
-        "count": 8
+        "count": 13
       },
       {
         "word": "공습",
@@ -186,34 +186,34 @@
         "count": 3
       },
       {
-        "word": "위협",
-        "count": 2
+        "word": "아들",
+        "count": 3
       },
       {
-        "word": "치명적",
-        "count": 1
+        "word": "위협",
+        "count": 2
       }
     ],
     "culture": [
       {
-        "word": "한파",
-        "count": 1
+        "word": "최민식",
+        "count": 2
       },
       {
-        "word": "개월",
-        "count": 1
+        "word": "박해일",
+        "count": 2
       },
       {
-        "word": "아들",
-        "count": 1
+        "word": "변요한",
+        "count": 2
       },
       {
-        "word": "반바지",
-        "count": 1
+        "word": "추석",
+        "count": 2
       },
       {
-        "word": "차림",
-        "count": 1
+        "word": "극장가",
+        "count": 2
       }
     ]
   }
