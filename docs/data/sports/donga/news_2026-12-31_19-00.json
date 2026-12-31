@@ -1,5 +1,45 @@
 [
   {
+    "title": "유도 김미정, 스포츠윤리센터 이사장에",
+    "url": "https://www.donga.com/news/Sports/article/all/20270101/135300652/2",
+    "date": "2027-01-01",
+    "category": "스포츠",
+    "source": "동아일보",
+    "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2027/01/01/135299568.5.jpg",
+    "scraped_at": "2027-01-01T02:43:42.520444+09:00",
+    "main_category": "스포츠"
+  },
+  {
+    "title": "울산, 첫 외국인 감독 포포비치 선임",
+    "url": "https://www.donga.com/news/Sports/article/all/20270101/135300650/2",
+    "date": "2027-01-01",
+    "category": "스포츠",
+    "source": "동아일보",
+    "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2027/01/01/135301092.1.jpg",
+    "scraped_at": "2027-01-01T02:43:42.520621+09:00",
+    "main_category": "스포츠"
+  },
+  {
+    "title": "프로야구 ‘FA 1000억 시대’ 열렸다",
+    "url": "https://www.donga.com/news/Sports/article/all/20270101/135300654/2",
+    "date": "2027-01-01",
+    "category": "스포츠",
+    "source": "동아일보",
+    "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2027/01/01/135299575.4.jpg",
+    "scraped_at": "2027-01-01T02:43:42.520781+09:00",
+    "main_category": "스포츠"
+  },
+  {
+    "title": "2003년 양띠 황금세대… “붉은 양의 해, 우리가 간다”",
+    "url": "https://www.donga.com/news/Sports/article/all/20270101/135300656/2",
+    "date": "2027-01-01",
+    "category": "스포츠",
+    "source": "동아일보",
+    "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2027/01/01/135301082.1.png",
+    "scraped_at": "2027-01-01T02:43:42.520964+09:00",
+    "main_category": "스포츠"
+  },
+  {
     "title": "2026년 마지막 날 열린 1000억원 시대…프로야구 FA 시장 새 역사",
     "url": "https://www.donga.com/news/Sports/article/all/20261231/135298574/1",
     "date": "2026-12-31",
@@ -47,6 +87,16 @@
     "source": "동아일보",
     "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/31/135296461.1.jpg",
     "scraped_at": "2026-12-31T22:43:39.585253+09:00",
+    "main_category": "스포츠"
+  },
+  {
+    "title": "두드려도 열리지 않는 NBA… “지치지 않고 계속 도전할 것”",
+    "url": "https://www.donga.com/news/Sports/article/all/20261231/135300660/2",
+    "date": "2026-12-31",
+    "category": "스포츠",
+    "source": "동아일보",
+    "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/12/31/135301068.1.png",
+    "scraped_at": "2027-01-01T02:43:42.521124+09:00",
     "main_category": "스포츠"
   }
 ]

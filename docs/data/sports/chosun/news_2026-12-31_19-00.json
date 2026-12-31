@@ -1,21 +1,21 @@
 [
   {
-    "title": "'KT 창단 멤버' 김민혁, 4년 최대 20억원에 잔류",
+    "title": "'KT 창단 멤버' 김민혁4년 최대 20억원에 잔류",
     "url": "https://www.chosun.com/sports/baseball/2026/12/31/HK7MLDS22REOHBZEM6YSDSJN3A/",
     "date": "2026-12-31",
     "category": "스포츠",
     "source": "조선일보",
-    "scraped_at": "2026-12-31T22:43:48.767822+09:00",
+    "scraped_at": "2027-01-01T02:43:53.930239+09:00",
     "image_url": "https://www.chosun.com/resizer/v2/GFRDOMDDHFTDMZJTG5TDINLEMQ.jpg?auth=7300b5d8b0c2bb4aef14095999bdaaa763f1fdfb715858601e9f17081a3f2883&width=1200&height=630&smart=true",
     "main_category": "스포츠"
   },
   {
-    "title": "김민수, 이적 후 첫 멀티골4경기 연속 물오른 득점력",
+    "title": "김민수, 이적 후 첫 연속골4경기 연속 물오른 득점력",
     "url": "https://www.chosun.com/sports/world-football/2026/12/31/JEVSOPDNUVBY7NLTI4LPHAC6UY/",
     "date": "2026-12-31",
     "category": "스포츠",
     "source": "조선일보",
-    "scraped_at": "2026-12-31T22:43:48.767847+09:00",
+    "scraped_at": "2027-01-01T02:43:53.930271+09:00",
     "image_url": "https://www.chosun.com/resizer/v2/OSLIKKCIRZBPDHHW7TVRO5CXVQ.png?auth=1e885cb208ed04956bc867d5800bb2b43f29f3128a84da31fed09b157e6809ac&width=743&height=390&focal=371,222",
     "main_category": "스포츠"
   },
@@ -35,8 +35,28 @@
     "date": "2026-12-31",
     "category": "스포츠",
     "source": "조선일보",
-    "scraped_at": "2026-12-31T22:43:48.767867+09:00",
+    "scraped_at": "2027-01-01T02:43:53.930318+09:00",
     "image_url": "https://www.chosun.com/resizer/v2/ZLJIFXEVPJK7BIO3AREFVDZEFI.jpeg?auth=102cd23a80bd3d35071d44848d506cda3d5a63b3faba59b7442110bab8a79d53&width=1200&height=630&focal=1337,969",
+    "main_category": "스포츠"
+  },
+  {
+    "title": "'농구영신' 빛낸 정관장, 삼성 100대64로 대파",
+    "url": "https://www.chosun.com/sports/basketball/2026/12/31/CMIC2UQPEVGVXIQKCU64NIUSJM/",
+    "date": "2026-12-31",
+    "category": "스포츠",
+    "source": "조선일보",
+    "scraped_at": "2027-01-01T02:43:53.930192+09:00",
+    "image_url": "https://www.chosun.com/resizer/v2/HIFR2MHFBZEVJIQT5JSMWJMW2E.jpg?auth=e206e5fa1cda456cd2d1af156317d69767c4a70a1462ac4301949d6136cbbf07&width=1200&height=630&focal=3929,1469",
+    "main_category": "스포츠"
+  },
+  {
+    "title": "\"많이 힘들었다\"던 손흥민시장가치 3분의 1 깎였다",
+    "url": "https://www.chosun.com/sports/world-football/2026/12/31/ME4GGZDFG5SGKYJVGJQTIZTFME/",
+    "date": "2026-12-31",
+    "category": "스포츠",
+    "source": "조선일보",
+    "scraped_at": "2027-01-01T02:43:53.930295+09:00",
+    "image_url": "https://www.chosun.com/resizer/v2/3E6F7NCQPBGATC53H6C5XOEW6U.jpg?auth=c343e539407ac7b8e0cef18e22232cef417ced620892ea36055e31169e4db66f&width=463&height=243&focal=217,132",
     "main_category": "스포츠"
   }
 ]

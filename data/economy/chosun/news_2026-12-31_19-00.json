@@ -15,7 +15,7 @@
     "date": "2026-12-31",
     "category": "경제",
     "source": "조선일보",
-    "scraped_at": "2026-12-31T22:44:28.977022+09:00",
+    "scraped_at": "2027-01-01T02:44:55.924820+09:00",
     "main_category": "경제",
     "image_url": "https://www.chosun.com/resizer/v2/GYZTIMLCMY3DAZJRG43GCNDGGQ.jpg?auth=6ce834b42d971d7cb5677595fce58875e55c9eda89a17307680370420f4eb481&width=1200&height=630&smart=true"
   },
@@ -25,7 +25,7 @@
     "date": "2026-12-31",
     "category": "경제",
     "source": "조선일보",
-    "scraped_at": "2026-12-31T22:44:28.977036+09:00",
+    "scraped_at": "2027-01-01T02:44:55.924840+09:00",
     "main_category": "경제",
     "image_url": "https://www.chosun.com/resizer/v2/I7LDBIAVYE7677U4LW7AKEFRAU.jpg?auth=d41ac3f917b86b820e5b477a17a350382ba7212c9dc6561ef49737084482f6f8&width=1200&height=630&focal=888,589"
   },
@@ -35,7 +35,7 @@
     "date": "2026-12-31",
     "category": "경제",
     "source": "조선일보",
-    "scraped_at": "2026-12-31T22:44:28.977048+09:00",
+    "scraped_at": "2027-01-01T02:44:55.924855+09:00",
     "main_category": "경제",
     "image_url": "https://www.chosun.com/resizer/v2/VONMJWRSNVB5PCN53HKMZTSNZ4.jfif?auth=dc6f218b1af0d7190cdf967d5bd51e733d7a2dd65e9b93664f98db8753304902&width=620&height=325&focal=388,492"
   },
@@ -45,8 +45,18 @@
     "date": "2026-12-31",
     "category": "경제",
     "source": "조선일보",
-    "scraped_at": "2026-12-31T22:44:28.977055+09:00",
+    "scraped_at": "2027-01-01T02:44:55.924867+09:00",
     "main_category": "경제",
     "image_url": "https://www.chosun.com/resizer/v2/FNOTIBRQMZDEHDOELPORCYI4TM.jpg?auth=75a70ee8d283966248644cf04ddd0b2b928ef2d8ca8020d58782daaf3431d0e3&width=1200&height=630&smart=true"
+  },
+  {
+    "title": "98주 연속 오른 서울 전세, 상승세 멈춰… 연내 하락 전환 실패",
+    "url": "https://www.chosun.com/economy/real_estate/2026/12/31/M7IGO6GZ7VFM3J5ODXQNMR5OWI/",
+    "date": "2026-12-31",
+    "category": "경제",
+    "source": "조선일보",
+    "scraped_at": "2027-01-01T02:44:55.924777+09:00",
+    "main_category": "경제",
+    "image_url": "https://www.chosun.com/resizer/v2/P7RVH4AQGZMQ7I3IJVDKD7SEQI.jpg?auth=bfec61156e8fb5447d7cb4bf5ee0b63d4f2e8f91e72842ce298682f1ac6067b8&width=1200&height=630&smart=true"
   }
 ]

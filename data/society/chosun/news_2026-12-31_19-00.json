@@ -1,5 +1,15 @@
 [
   {
+    "title": "\"새해 복 많이 받으세요!\" 영하 15도, 광화문에 1만명",
+    "url": "https://www.chosun.com/national/national_general/2027/01/01/CBLG6JELOZCQFGFNYTX22R5H5U/",
+    "date": "2027-01-01",
+    "category": "사회",
+    "source": "조선일보",
+    "image_url": "https://www.chosun.com/resizer/v2/UBE6U5G7OFOTZOOM6WS7BQBT7A.jpg?auth=9ce86b7780302ea53396d4ec3e1155354880d05581801374fb436c4b434de881&width=1200&height=630&focal=2737,2283",
+    "scraped_at": "2027-01-01T02:45:04.299783+09:00",
+    "main_category": "사회"
+  },
+  {
     "title": "캄보디아 구금 18일 만에… 경주 공무원· 통역사 석방",
     "url": "https://www.chosun.com/national/national_general/2026/12/31/6DQFWNW57JDZVOB76NL5DOAXGE/",
     "date": "2026-12-31",
@@ -16,7 +26,7 @@
     "category": "사회",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/MUZDIZDGGQZWIZBYHBRTQOJYMU.jpg?auth=6559fd6a3ac29a58b819d9e2f347e1068fa38b4ede180416fafe1ac77628df64&width=1200&height=630&smart=true",
-    "scraped_at": "2026-12-31T22:44:38.303585+09:00",
+    "scraped_at": "2027-01-01T02:45:04.299911+09:00",
     "main_category": "사회"
   },
   {
@@ -26,7 +36,7 @@
     "category": "사회",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/MDS3EZ77DBB7JHLFW7MAAGSSBA.jpg?auth=607ce804b27dce8e3c1592d442eede6856c25bbd1588ab983b6ccb19fbe9d59c&width=1200&height=630&smart=true",
-    "scraped_at": "2026-12-31T22:44:38.303614+09:00",
+    "scraped_at": "2027-01-01T02:45:04.300014+09:00",
     "main_category": "사회"
   },
   {
@@ -46,7 +56,17 @@
     "category": "사회",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/MSYX7CU5ZNBU7NGUTKYWRMGJTM.jpg?auth=d8ea046a4bc55748ec074c11fa51ebf0ebf3a71305249f1184d34862775545f5&width=1200&height=630&smart=true",
-    "scraped_at": "2026-12-31T22:44:38.303656+09:00",
+    "scraped_at": "2027-01-01T02:45:04.300184+09:00",
+    "main_category": "사회"
+  },
+  {
+    "title": "'보안관리 부실 실태 은폐' 혐의선관위 직원 2명 구속영장 기각",
+    "url": "https://www.chosun.com/national/court_law/2026/12/31/YUI2BIHRXFBAPBT7US4RHCYIM4/",
+    "date": "2026-12-31",
+    "category": "사회",
+    "source": "조선일보",
+    "image_url": "https://www.chosun.com/resizer/v2/5COGB3GKTFPG3LQY2PYJAI3EXM.jpg?auth=853367d5360216382daa8f5915176af8e999fbdae698d0a91c03e02d094887b4&width=1200&height=630&focal=1409,732",
+    "scraped_at": "2027-01-01T02:45:04.300101+09:00",
     "main_category": "사회"
   }
 ]

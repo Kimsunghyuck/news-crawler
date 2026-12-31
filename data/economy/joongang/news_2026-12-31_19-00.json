@@ -1,5 +1,55 @@
 [
   {
+    "title": "새해 혼인신고 부부에 100만원…프리랜서도 육아수당 150만원",
+    "url": "https://www.joongang.co.kr/article/25492357",
+    "date": "2027-01-01",
+    "category": "경제",
+    "source": "중앙일보",
+    "scraped_at": "2027-01-01T02:44:02.910253+09:00",
+    "main_category": "경제",
+    "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/31/793ff988-fa18-42fd-9532-9d138868d180.jpg"
+  },
+  {
+    "title": "시험장에 ‘벽돌 노트북’까지 등장…하버드마저 AI에 흔들린다 [팩플]",
+    "url": "https://www.joongang.co.kr/article/25492284",
+    "date": "2027-01-01",
+    "category": "경제",
+    "source": "중앙일보",
+    "scraped_at": "2027-01-01T02:44:02.910012+09:00",
+    "main_category": "경제",
+    "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/31/f263a2ce-a588-42f5-a8b2-c89daf40f325.jpg"
+  },
+  {
+    "title": "곰팡이 핀 두부에 30년된 무?…후덕죽 셰프도 반한 中발효의 맛",
+    "url": "https://www.joongang.co.kr/article/25492288",
+    "date": "2027-01-01",
+    "category": "경제",
+    "source": "중앙일보",
+    "scraped_at": "2027-01-01T02:44:02.910533+09:00",
+    "main_category": "경제",
+    "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/31/4d326987-e5de-4063-a4b6-c2dbcce117db.jpg"
+  },
+  {
+    "title": "[삶과 추억] 94세 현역으로 떠난 ‘K조선 대부’",
+    "url": "https://www.joongang.co.kr/article/25492572",
+    "date": "2027-01-01",
+    "category": "경제",
+    "source": "중앙일보",
+    "scraped_at": "2027-01-01T02:44:02.910881+09:00",
+    "main_category": "경제",
+    "image_url": ""
+  },
+  {
+    "title": "“남편 병원비 급해서”…연 4600% 불법사채까지 손 대는 서민들",
+    "url": "https://www.joongang.co.kr/article/25492277",
+    "date": "2027-01-01",
+    "category": "경제",
+    "source": "중앙일보",
+    "scraped_at": "2027-01-01T02:44:02.911263+09:00",
+    "main_category": "경제",
+    "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/31/91240f20-e936-4e72-af44-6c8b3888d8e6.jpg"
+  },
+  {
     "title": "5억 빌라, 33억 됐다…재개발 고수가 찍은 ‘서울 빌라’ 19곳",
     "url": "https://www.joongang.co.kr/article/25492157",
     "date": "2026-12-31",
@@ -20,16 +70,6 @@
     "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/30/52c7807e-d59f-45b3-a7f2-02aa72839ad1.jpg"
   },
   {
-    "title": "새해 혼인신고 부부에 100만원…프리랜서도 육아수당 150만원",
-    "url": "https://www.joongang.co.kr/article/25492357",
-    "date": "2026-12-31",
-    "category": "경제",
-    "source": "중앙일보",
-    "scraped_at": "2026-12-31T22:44:00.021008+09:00",
-    "main_category": "경제",
-    "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/31/793ff988-fa18-42fd-9532-9d138868d180.jpg"
-  },
-  {
     "title": "5억 빌라, 33억 됐다…재개발 고수가 찍은 ‘서울 빌라’ 19곳",
     "url": "https://www.joongang.co.kr/article/25492050",
     "date": "2026-12-31",
@@ -38,15 +78,5 @@
     "scraped_at": "2026-12-31T22:44:00.021100+09:00",
     "main_category": "경제",
     "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/30/02c32880-1525-463c-b05f-c7ea7e1ded3c.jpg"
-  },
-  {
-    "title": "시험장에 ‘벽돌 노트북’까지 등장…하버드마저 AI에 흔들린다 [팩플]",
-    "url": "https://www.joongang.co.kr/article/25492284",
-    "date": "2026-12-31",
-    "category": "경제",
-    "source": "중앙일보",
-    "scraped_at": "2026-12-31T22:44:00.021215+09:00",
-    "main_category": "경제",
-    "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/31/f263a2ce-a588-42f5-a8b2-c89daf40f325.jpg"
   }
 ]
