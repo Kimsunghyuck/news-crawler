@@ -1,13 +1,220 @@
 {
   "date": "2027-01-01",
-  "generated_at": "2027-01-01T14:56:30.332457+09:00",
-  "daily_top_keywords": [],
+  "generated_at": "2027-01-01T23:18:02.641421+09:00",
+  "daily_top_keywords": [
+    {
+      "word": "새해",
+      "count": 10
+    },
+    {
+      "word": "첫날",
+      "count": 4
+    },
+    {
+      "word": "만원",
+      "count": 4
+    },
+    {
+      "word": "중앙일보",
+      "count": 3
+    },
+    {
+      "word": "신년",
+      "count": 3
+    },
+    {
+      "word": "여론조사",
+      "count": 3
+    },
+    {
+      "word": "장동혁",
+      "count": 3
+    },
+    {
+      "word": "무서운데",
+      "count": 3
+    },
+    {
+      "word": "쿠바",
+      "count": 3
+    },
+    {
+      "word": "인상",
+      "count": 3
+    },
+    {
+      "word": "트럼프",
+      "count": 3
+    },
+    {
+      "word": "경기",
+      "count": 2
+    },
+    {
+      "word": "폭발",
+      "count": 2
+    },
+    {
+      "word": "창단",
+      "count": 2
+    },
+    {
+      "word": "연승",
+      "count": 2
+    },
+    {
+      "word": "만에",
+      "count": 2
+    },
+    {
+      "word": "유격수",
+      "count": 2
+    },
+    {
+      "word": "계약",
+      "count": 2
+    },
+    {
+      "word": "프리미어",
+      "count": 2
+    },
+    {
+      "word": "올림픽",
+      "count": 2
+    }
+  ],
   "category_keywords": {
-    "politics": [],
-    "sports": [],
-    "economy": [],
-    "society": [],
-    "international": [],
-    "culture": []
+    "politics": [
+      {
+        "word": "중앙일보",
+        "count": 3
+      },
+      {
+        "word": "신년",
+        "count": 3
+      },
+      {
+        "word": "여론조사",
+        "count": 3
+      },
+      {
+        "word": "장동혁",
+        "count": 3
+      },
+      {
+        "word": "탄핵",
+        "count": 2
+      }
+    ],
+    "sports": [
+      {
+        "word": "폭발",
+        "count": 2
+      },
+      {
+        "word": "창단",
+        "count": 2
+      },
+      {
+        "word": "연승",
+        "count": 2
+      },
+      {
+        "word": "새해",
+        "count": 2
+      },
+      {
+        "word": "첫날",
+        "count": 2
+      }
+    ],
+    "economy": [
+      {
+        "word": "새해",
+        "count": 2
+      },
+      {
+        "word": "테슬라",
+        "count": 2
+      },
+      {
+        "word": "만원",
+        "count": 2
+      },
+      {
+        "word": "호황인데",
+        "count": 1
+      },
+      {
+        "word": "지갑은",
+        "count": 1
+      }
+    ],
+    "society": [
+      {
+        "word": "새해",
+        "count": 2
+      },
+      {
+        "word": "서울역",
+        "count": 2
+      },
+      {
+        "word": "진입하던",
+        "count": 2
+      },
+      {
+        "word": "사상사고로",
+        "count": 2
+      },
+      {
+        "word": "정차",
+        "count": 2
+      }
+    ],
+    "international": [
+      {
+        "word": "트럼프",
+        "count": 3
+      },
+      {
+        "word": "쿠바",
+        "count": 2
+      },
+      {
+        "word": "만원",
+        "count": 2
+      },
+      {
+        "word": "공습",
+        "count": 1
+      },
+      {
+        "word": "역풍에",
+        "count": 1
+      }
+    ],
+    "culture": [
+      {
+        "word": "새해",
+        "count": 2
+      },
+      {
+        "word": "시청률",
+        "count": 2
+      },
+      {
+        "word": "문무",
+        "count": 2
+      },
+      {
+        "word": "정통",
+        "count": 2
+      },
+      {
+        "word": "대하사극",
+        "count": 2
+      }
+    ]
   }
 }
