@@ -2,31 +2,51 @@
   {
     "title": "발매 7년 지났는데 또 1위…새해 첫날마다 소환되는 이 노래",
     "url": "https://www.joongang.co.kr/article/25492676",
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "category": "문화",
     "source": "중앙일보",
     "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202701/01/8a84a60e-1542-4b70-bf00-d195eeac19b8.jpg",
-    "scraped_at": "2027-01-01T23:17:40.140638+09:00",
+    "scraped_at": "2027-01-02T03:01:28.974851+09:00",
     "main_category": "문화"
   },
   {
     "title": "시청률 5%대 ‘문무’…정통 대하사극 시대 끝났나",
     "url": "https://www.joongang.co.kr/article/25492209",
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "category": "문화",
     "source": "중앙일보",
     "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/31/da66ff0d-afdd-408c-9268-f0ea2e68586d.jpg",
-    "scraped_at": "2027-01-01T23:17:40.140752+09:00",
+    "scraped_at": "2027-01-02T03:01:28.974981+09:00",
     "main_category": "문화"
   },
   {
     "title": "복합형 돔구장 후보지에 부산, 인천 선정…2034년 완공 목표",
     "url": "https://www.joongang.co.kr/article/25492368",
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "category": "문화",
     "source": "중앙일보",
     "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/31/811aa623-ff54-4cf4-b4b4-8f84b0c7f24a.jpg",
-    "scraped_at": "2027-01-01T23:17:40.140888+09:00",
+    "scraped_at": "2027-01-02T03:01:28.975254+09:00",
+    "main_category": "문화"
+  },
+  {
+    "title": "‘군부 미화’ 미얀마 공연 논란에…비 “특정 세력 연관 사실 아냐”",
+    "url": "https://www.joongang.co.kr/article/25492635",
+    "date": "2027-01-02",
+    "category": "문화",
+    "source": "중앙일보",
+    "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202701/01/9c1cacec-f35a-456c-93cc-84a070803923.jpg",
+    "scraped_at": "2027-01-02T03:01:28.975110+09:00",
+    "main_category": "문화"
+  },
+  {
+    "title": "‘취급 주의’에 ‘화기 엄금’...일본 직장 젊은 후배들의 미묘한 특징[BOOK]",
+    "url": "https://www.joongang.co.kr/article/25492658",
+    "date": "2027-01-02",
+    "category": "문화",
+    "source": "중앙일보",
+    "image_url": "",
+    "scraped_at": "2027-01-02T03:01:28.975453+09:00",
     "main_category": "문화"
   },
   {
@@ -37,16 +57,6 @@
     "source": "중앙일보",
     "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202612/30/da66ff0d-afdd-408c-9268-f0ea2e68586d.jpg",
     "scraped_at": "2027-01-01T23:17:40.141027+09:00",
-    "main_category": "문화"
-  },
-  {
-    "title": "‘군부 미화’ 미얀마 공연 논란에…비 “특정 세력 연관 사실 아냐”",
-    "url": "https://www.joongang.co.kr/article/25492635",
-    "date": "2027-01-01",
-    "category": "문화",
-    "source": "중앙일보",
-    "image_url": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202701/01/9c1cacec-f35a-456c-93cc-84a070803923.jpg",
-    "scraped_at": "2027-01-01T23:17:40.141177+09:00",
     "main_category": "문화"
   }
 ]

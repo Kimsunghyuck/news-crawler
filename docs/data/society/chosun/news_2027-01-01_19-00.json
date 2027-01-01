@@ -6,27 +6,27 @@
     "category": "사회",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/MM3DEMRTGMYGCMJWGYZDONRRGY.jpg?auth=063727753d38210a9c779447b3161052168459589d1e7b27926b6a8280b0aaa8&width=1200&height=630&smart=true",
-    "scraped_at": "2027-01-01T23:16:35.759825+09:00",
+    "scraped_at": "2027-01-02T02:59:26.464465+09:00",
     "main_category": "사회"
   },
   {
-    "title": "현직 검사 \"이정현 총장공소취소 의사 있어도 못할 것\"",
+    "title": "현직 검사 \"이정현 총장 후보,공소취소 의사 있지만 못할 것\"",
     "url": "https://www.chosun.com/national/court_law/2027/01/01/DRSUTHXLLZCKPE7R2SWWNTUSFI/",
     "date": "2027-01-01",
     "category": "사회",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/MU2TIYRUHA3TGMJWMQ4DSMRYMM.jpg?auth=88b08e82c299309b357129b06969fe7358c7ade09cadfad79b14cc2e88c269dd&width=1200&height=630&focal=1219,379",
-    "scraped_at": "2027-01-01T23:16:35.759881+09:00",
+    "scraped_at": "2027-01-02T02:59:26.464543+09:00",
     "main_category": "사회"
   },
   {
-    "title": "나흘 기다리고, 해 넘기고…부산 동명대 등 '학총 분투기'",
+    "title": "나흘 기다리고, 해 넘기고전국 대학가 '학총 분투기'",
     "url": "https://www.chosun.com/national/regional/2027/01/01/42TT3GX52FEI3KVQ6KO73DKTCY/",
     "date": "2027-01-01",
     "category": "사회",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/G42DIOLCMY3DEZLCGRSTEY3CG4.jpg?auth=2010b622e8597d1d2203de1b6723b663c597b73b6fc914afdeed3cba19d7e332&width=1200&height=630&smart=true",
-    "scraped_at": "2027-01-01T23:16:35.759912+09:00",
+    "scraped_at": "2027-01-02T02:59:26.464570+09:00",
     "main_category": "사회"
   },
   {
@@ -46,7 +46,17 @@
     "category": "사회",
     "source": "조선일보",
     "image_url": "https://www.chosun.com/resizer/v2/4UVAUUQXZBK5TIM3UEWAA56KTQ.jpg?auth=d75c32c54075ff65a295b1b4975a6a28684576e0ad3fd92565224770c8a7bb5c&width=1200&height=630&focal=1868,1146",
-    "scraped_at": "2027-01-01T23:16:35.759962+09:00",
+    "scraped_at": "2027-01-02T02:59:26.464597+09:00",
+    "main_category": "사회"
+  },
+  {
+    "title": "서울역으로 들어오던 KTX무단 진입자와 충돌 사고",
+    "url": "https://www.chosun.com/national/national_general/2027/01/01/XLJTXUTPBFHQ5CHYWPOP2HA6HM/",
+    "date": "2027-01-01",
+    "category": "사회",
+    "source": "조선일보",
+    "image_url": "https://www.chosun.com/resizer/v2/ME4DSMRRGQYWCMRYGU2GIMRTGM.jpg?auth=e9af57c746f94c49e025946fc44c076d687d3468e364f5f38f2ad82ec2c60e96&width=1200&height=630&smart=true",
+    "scraped_at": "2027-01-02T02:59:26.464509+09:00",
     "main_category": "사회"
   }
 ]
