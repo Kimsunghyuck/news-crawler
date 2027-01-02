@@ -1,13 +1,220 @@
 {
   "date": "2027-01-02",
-  "generated_at": "2027-01-02T14:23:27.042413+09:00",
-  "daily_top_keywords": [],
+  "generated_at": "2027-01-02T21:56:44.912120+09:00",
+  "daily_top_keywords": [
+    {
+      "word": "새해",
+      "count": 8
+    },
+    {
+      "word": "이란",
+      "count": 8
+    },
+    {
+      "word": "트럼프",
+      "count": 5
+    },
+    {
+      "word": "첫날",
+      "count": 4
+    },
+    {
+      "word": "공습",
+      "count": 4
+    },
+    {
+      "word": "탄핵",
+      "count": 4
+    },
+    {
+      "word": "회장",
+      "count": 3
+    },
+    {
+      "word": "신년",
+      "count": 3
+    },
+    {
+      "word": "만에",
+      "count": 3
+    },
+    {
+      "word": "장동혁",
+      "count": 3
+    },
+    {
+      "word": "모즈타바",
+      "count": 3
+    },
+    {
+      "word": "아내",
+      "count": 2
+    },
+    {
+      "word": "떠난",
+      "count": 2
+    },
+    {
+      "word": "서울",
+      "count": 2
+    },
+    {
+      "word": "수사",
+      "count": 2
+    },
+    {
+      "word": "검토",
+      "count": 2
+    },
+    {
+      "word": "정용진",
+      "count": 2
+    },
+    {
+      "word": "머스크",
+      "count": 2
+    },
+    {
+      "word": "월세",
+      "count": 2
+    },
+    {
+      "word": "사람",
+      "count": 2
+    }
+  ],
   "category_keywords": {
-    "politics": [],
-    "sports": [],
-    "economy": [],
-    "society": [],
-    "international": [],
-    "culture": []
+    "politics": [
+      {
+        "word": "탄핵",
+        "count": 4
+      },
+      {
+        "word": "장동혁",
+        "count": 3
+      },
+      {
+        "word": "입고",
+        "count": 2
+      },
+      {
+        "word": "존재감",
+        "count": 2
+      },
+      {
+        "word": "중앙일보",
+        "count": 2
+      }
+    ],
+    "sports": [
+      {
+        "word": "선두",
+        "count": 2
+      },
+      {
+        "word": "아니면",
+        "count": 1
+      },
+      {
+        "word": "정말",
+        "count": 1
+      },
+      {
+        "word": "끝이겠더라고요",
+        "count": 1
+      },
+      {
+        "word": "미국으로",
+        "count": 1
+      }
+    ],
+    "economy": [
+      {
+        "word": "새해",
+        "count": 3
+      },
+      {
+        "word": "정용진",
+        "count": 2
+      },
+      {
+        "word": "트럼프",
+        "count": 2
+      },
+      {
+        "word": "회장",
+        "count": 2
+      },
+      {
+        "word": "머스크",
+        "count": 2
+      }
+    ],
+    "society": [
+      {
+        "word": "수사",
+        "count": 2
+      },
+      {
+        "word": "대법원장",
+        "count": 1
+      },
+      {
+        "word": "바뀌고",
+        "count": 1
+      },
+      {
+        "word": "대법관",
+        "count": 1
+      },
+      {
+        "word": "줄줄이",
+        "count": 1
+      }
+    ],
+    "international": [
+      {
+        "word": "이란",
+        "count": 6
+      },
+      {
+        "word": "모즈타바",
+        "count": 3
+      },
+      {
+        "word": "공습",
+        "count": 3
+      },
+      {
+        "word": "트럼프",
+        "count": 3
+      },
+      {
+        "word": "이란에",
+        "count": 2
+      }
+    ],
+    "culture": [
+      {
+        "word": "만에",
+        "count": 2
+      },
+      {
+        "word": "노래",
+        "count": 2
+      },
+      {
+        "word": "한국",
+        "count": 2
+      },
+      {
+        "word": "현대",
+        "count": 1
+      },
+      {
+        "word": "며느리",
+        "count": 1
+      }
+    ]
   }
 }
