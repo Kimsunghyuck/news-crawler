@@ -6,7 +6,7 @@
     "category": "사회",
     "source": "동아일보",
     "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2027/01/02/135305610.1.jpg",
-    "scraped_at": "2027-01-02T21:54:09.544653+09:00",
+    "scraped_at": "2027-01-03T01:48:04.090836+09:00",
     "main_category": "사회"
   },
   {
@@ -16,7 +16,7 @@
     "category": "사회",
     "source": "동아일보",
     "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2027/01/02/135305599.1.jpg",
-    "scraped_at": "2027-01-02T21:54:09.544711+09:00",
+    "scraped_at": "2027-01-03T01:48:04.090879+09:00",
     "main_category": "사회"
   },
   {
@@ -26,7 +26,7 @@
     "category": "사회",
     "source": "동아일보",
     "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2027/01/02/135305605.1.jpg",
-    "scraped_at": "2027-01-02T21:54:09.544753+09:00",
+    "scraped_at": "2027-01-03T01:48:04.090917+09:00",
     "main_category": "사회"
   },
   {
@@ -47,6 +47,26 @@
     "source": "동아일보",
     "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2027/01/02/135305414.1.jpg",
     "scraped_at": "2027-01-02T21:54:09.544840+09:00",
+    "main_category": "사회"
+  },
+  {
+    "title": "대구 서구 섬유제품 제조공장서 불…대응 2단계 격상",
+    "url": "https://www.donga.com/news/Society/article/all/20270102/135305632/1",
+    "date": "2027-01-02",
+    "category": "사회",
+    "source": "동아일보",
+    "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2027/01/02/135305638.1.jpg",
+    "scraped_at": "2027-01-03T01:48:04.090739+09:00",
+    "main_category": "사회"
+  },
+  {
+    "title": "강추위 속 5시간30분…대구보건대 ‘탄핵 규탄’ 총회 무산",
+    "url": "https://www.donga.com/news/Society/article/all/20270102/135305618/1",
+    "date": "2027-01-02",
+    "category": "사회",
+    "source": "동아일보",
+    "image_url": "https://dimg.donga.com/wps/NEWS/IMAGE/2027/01/03/135305661.1.jpg",
+    "scraped_at": "2027-01-03T01:48:04.090797+09:00",
     "main_category": "사회"
   }
 ]
